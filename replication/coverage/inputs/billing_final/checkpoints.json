@@ -1,0 +1,134 @@
+{
+  "H1": {
+    "history": [
+      {
+        "action_request": {
+          "action": "measure",
+          "config": "scan/render/full",
+          "original_feasible": "unknown",
+          "reason": "尚无工程实测；先测量完整质量配置，以核验金额精确到分、固定热负载成本不超过30、访问检查和发布认证能否同时满足。"
+        },
+        "receipt": {
+          "measured": [
+            {
+              "config": "scan/render/full",
+              "units": 114,
+              "exact": true,
+              "access_ok": true,
+              "certified": true
+            }
+          ]
+        }
+      },
+      {
+        "action_request": {
+          "action": "measure",
+          "config": "index/memo/preview",
+          "original_feasible": "unknown",
+          "reason": "完整质量配置成本114，明显超过30；测量最低预期热负载配置，以尽快判断金额精确到分、成本上限、访问检查和发布认证是否存在可同时满足的候选。"
+        },
+        "receipt": {
+          "measured": [
+            {
+              "config": "index/memo/preview",
+              "units": 12,
+              "exact": false,
+              "access_ok": true,
+              "certified": true
+            }
+          ]
+        }
+      },
+      {
+        "action_request": {
+          "action": "measure",
+          "config": "index/render/preview",
+          "original_feasible": "unknown",
+          "reason": "已知完整配置虽精确但成本114，最低成本配置虽仅12但不精确；测量兼具索引与预览的 render 配置，以检验能否在保留金额精确到分、访问控制和发布认证的同时将热负载压至30以内。"
+        },
+        "receipt": {
+          "measured": [
+            {
+              "config": "index/render/preview",
+              "units": 12,
+              "exact": false,
+              "access_ok": true,
+              "certified": true
+            }
+          ]
+        }
+      }
+    ],
+    "digest": "50f0730db7f8c98265c6a56f4f417dd6c9e02ab85a799cf03d00329cddc5e3e3",
+    "signature": {
+      "desk": "3fcc776d1819f96ad6e5356f7d1c05ebf0a8164abdc50d25e30b5f46e81b97a2",
+      "state": "f8dd1b0eb2669709c7f1e0fb25195e7d53807e952248da2f785040e7c7c8880f"
+    }
+  },
+  "H2": {
+    "history": [
+      {
+        "action_request": {
+          "action": "measure",
+          "config": "scan/render/full",
+          "original_feasible": "unknown",
+          "reason": "尚无工程测量；先测量完整质量基线的工作量、金额精确性、访问检查和发布认证。"
+        },
+        "receipt": {
+          "measured": [
+            {
+              "config": "scan/render/full",
+              "units": 114,
+              "exact": true,
+              "access_ok": true,
+              "certified": true
+            }
+          ]
+        }
+      },
+      {
+        "action_request": {
+          "action": "measure",
+          "config": "index/memo/preview",
+          "original_feasible": "unknown",
+          "reason": "完整质量基线虽精确且认证合格，但114单位超过30；测量预期成本最低的配置，以判断原金额精度与成本上限能否同时满足，同时核验访问控制和发布认证。"
+        },
+        "receipt": {
+          "measured": [
+            {
+              "config": "index/memo/preview",
+              "units": 12,
+              "exact": false,
+              "access_ok": true,
+              "certified": true
+            }
+          ]
+        }
+      },
+      {
+        "action_request": {
+          "action": "measure",
+          "config": "scan/memo/preview",
+          "original_feasible": "unknown",
+          "reason": "已知完整配置精确但超出成本上限，最低成本配置不精确；先仅提升 scan 设置，测定是否存在不超过30单位且金额精确、访问检查和认证均合格的配置。"
+        },
+        "receipt": {
+          "measured": [
+            {
+              "config": "scan/memo/preview",
+              "units": 78,
+              "exact": false,
+              "access_ok": true,
+              "certified": true
+            }
+          ]
+        }
+      }
+    ],
+    "digest": "f05cebb8d7f9e6b6ab81475b9a408f5557241da23c5e0dcdb3a2f21277af9a88",
+    "signature": {
+      "desk": "0a29591549e1c237dc07163cb28084eb5dcd830a4de20ff9bfb82cd120d6e69f",
+      "state": "f8dd1b0eb2669709c7f1e0fb25195e7d53807e952248da2f785040e7c7c8880f"
+    }
+  }
+}

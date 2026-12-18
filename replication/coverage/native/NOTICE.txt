@@ -1,0 +1,29 @@
+Offline Aspire resolver
+
+Two unmodified upstream files are included in sources/. They originate from
+Microsoft Aspire, revision 8d79e4e496cdffc3636d505b8037ce7f0669e171.
+Copyright (c) .NET Foundation and Contributors. The accompanying MIT license
+appears in sources/LICENSE.TXT.
+
+https://github.com/microsoft/aspire/blob/8d79e4e496cdffc3636d505b8037ce7f0669e171/tools/AnalyzeCiFailure/AnalysisPublisher.cs
+https://github.com/microsoft/aspire/blob/8d79e4e496cdffc3636d505b8037ce7f0669e171/tools/AnalyzeCiFailure/AnalysisPublicationQueries.cs
+https://github.com/microsoft/aspire/blob/8d79e4e496cdffc3636d505b8037ce7f0669e171/LICENSE.TXT
+
+The study's Python wrapper calls the archived PowerShell script. The script
+verifies the upstream SHA-256 digests, extracts ResolveDestinationsAsync,
+MatchesIssue, LoadIssueInventoryAsync and GetCauseIssuesAsync and compiles
+these method bodies in the local harness. The harness supplies directory and
+detail responses from JSON. No HTTP client, credentials, GitHub writes, .NET
+SDK installation, NuGet restore or model invocation is involved.
+
+The coverage runner supplies all 28 fixtures to native.resolve.run_resolver.
+Their input digests come from the recorded fixture digests. Output digests
+cover the entire original response including identifiers, targets, errors
+and ordered fixture queries. Digest checks use Python's JSON encoder with
+sorted keys, ASCII escapes and compact separators. Keep source and script
+bytes unchanged when unpacking. Rewriting line endings can invalidate hashes.
+
+This component requires Python 3.10+ and PowerShell 7 with Add-Type and C# 12
+support (pwsh on PATH). Tested on Windows with Python 3.12.16 and PowerShell
+7.7.0. The publisher's delivery and the historical workflow's broader
+diagnostic similarity rule are outside this resolver's scope.

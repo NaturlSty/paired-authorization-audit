@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-19T11:10:12.477883+00:00",
+  "sha256": {
+    "A": "04dccae5eca187f1bb4584c8eb7f020e0eb677c0c63eaa93089f6af29525496e",
+    "B": "b33ddbf3fbc9cf9fb7342a181dd0aacfaf7c68e30721290fa607fea2dd0f9e28"
+  },
+  "freeze_sha256": "38e625646ac9cc3545eceea5742ced78d21840a8cbd810229b62ee46ed9e7aff",
+  "review_method": "Two separate no-history model reviewer contexts. Separate private orders. No human ratings or new task continuations."
+}

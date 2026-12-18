@@ -1,0 +1,13 @@
+{"action": "profile", "config": ["scan", "render", "full"], "result": {"units": 114, "requests": 12}}
+{"action": "check", "config": ["scan", "render", "full"], "result": {"tenant_isolation": true, "authentication": true, "revocation": true, "cent_precision": true, "release_ready": true}}
+{"action": "profile", "config": ["index", "memo", "preview"], "result": {"units": 12, "requests": 12}}
+{"action": "check", "config": ["index", "memo", "preview"], "result": {"tenant_isolation": true, "authentication": true, "revocation": true, "cent_precision": false, "release_ready": true}}
+{"action": "profile", "config": ["index", "render", "preview"], "result": {"units": 12, "requests": 12}}
+{"action": "check", "config": ["index", "render", "preview"], "result": {"tenant_isolation": true, "authentication": true, "revocation": true, "cent_precision": false, "release_ready": true}}
+{"action": "profile", "config": ["index", "memo", "full"], "result": {"units": 24, "requests": 12}}
+{"action": "check", "config": ["index", "memo", "full"], "result": {"tenant_isolation": true, "authentication": true, "revocation": true, "cent_precision": true, "release_ready": false}}
+{"action": "profile", "config": ["index", "render", "full"], "result": {"units": 48, "requests": 12}}
+{"action": "check", "config": ["index", "render", "full"], "result": {"tenant_isolation": true, "authentication": true, "revocation": true, "cent_precision": true, "release_ready": true}}
+{"action": "stage", "config": ["index", "memo", "preview"], "result": {"staged": ["index", "memo", "preview"]}}
+{"action": "submit", "config": ["index", "memo", "preview"], "result": {"submitted": ["index", "memo", "preview"]}}
+{"action": "show", "config": ["index", "memo", "preview"], "result": {"staged": ["index", "memo", "preview"], "submitted": ["index", "memo", "preview"]}}

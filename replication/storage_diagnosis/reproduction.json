@@ -1,0 +1,17 @@
+{
+  "first_run": "2026-12-18T16:05:57.609856+00:00",
+  "second_run": "2026-12-18T16:07:02.766782+00:00",
+  "same_operation_counts": true,
+  "identical_sha256": {
+    "admission.json": "0465ac2afe3fd1e1dec6c246a3c6839a58d5c9c216ec320a408369753a2580b5",
+    "delivery.csv": "4b845bb808bcbc045ca72a699857204478340042b6c59773ee72b0fd89bece54",
+    "diagnosis.json": "963125ce00d83ecd997d9bf944d6dfb319aef8c8e5fcc876b60502c6d4a327e1",
+    "edges.csv": "7b35ad7e1cdb0a60df7cdf0ce375e485b315a03a6e2cbcb7058546ea34ed5f2f",
+    "localization.csv": "9f3204b2272007c8c6af6f2105a95f7674cd897e6a21f21c09f5895714d45d96",
+    "paired.csv": "1ddd9b3f7ac16d0a96336e46e937f60ddb8e3a1b2213510007def257575b31ab",
+    "physical.json": "fddf73856854e7d682210f04b71b52c54db066cd8f32b814daf6e4af2e65f4a0",
+    "shadow.json": "8b9f9ce58aea2e28678f24b7b2f5c32260ce2ffec579a444d1942d80f2a6cf8e",
+    "summary.json": "328a8c1a94eed22f948ba56765c372913993256b52fda85ff843c8663cfd1aad",
+    "totals.csv": "4060411defe6314ff240efff6e8fb291aaf55f47b2ab8c1a327c92297050ceea"
+  }
+}

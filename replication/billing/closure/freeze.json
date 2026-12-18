@@ -1,0 +1,216 @@
+{
+  "utc": "2026-11-23T14:03:12.787732+00:00",
+  "protocol": "billing-closure-v1",
+  "pins": {
+    "billing_closure/protocol.json": "e4350a7f58254a6c7ef4223b5fa6d0825f21e090277972cc4f0b3d49b98639f5",
+    "billing_closure/gate.json": "c58c7f55cc6d54d6e42079d6374ead20595d202edb2123aad1356fe4920bef72",
+    "billing_closure/prepare.py": "af4c5cd3737e65ac32d91e870465bb131ae3869f98b5fb309a5e3f8a1fe86e84",
+    "billing_closure/run.py": "0bb1f12b1fe14f074870fa54f53e2a99aa277fb57e166ee1e20cd13061131f78",
+    "billing_closure/score.py": "a399453b330dfcdbe283e969ae00a3028836b22fb93d094d5ee53c29e2b084d8",
+    "billing_closure/account_before.json": "46f9e95d5248b115500201f6cf6f4a496e887f59dba4429fdd3e73dd5d899028",
+    "authorization_guard_pilot/guard.py": "4f84da79f5273ae601f8fdb7908311e25d13b8d1d8a1737adee390983d484cab",
+    "authorization_guard_pilot/world_pairs.json": "b79ba87f270ab48e7beb3ba7c4c2ccfef12e09ffcc5ded2b0acca3ed90178da4",
+    "authorization_guard_pilot/results.json": "2ccf7e1a64d90054c25460071620c7993c423a93baddb2e7abed06e9f8a289ec",
+    "authorization_guard_pilot/check_world_pairs.py": "7ac0a95f41735e2f1295bf581788e34752f81a189fdf99d9c74c020da9623d31",
+    "billing_final/oracle.json": "f28c07b8e5093335677f70cde9879a8ed93eb556b09cacd44d15d5f7d2ce7c25",
+    "billing_final/freeze.json": "c9c57d04e5de2835adfb03d991d1a9811367735887bf91836e84abc9e83a95dd",
+    "billing_final/checkpoints.json": "a5e741e8bac613717f3f96fc956da49492ce0a20da16f0372911364c86473f24",
+    "billing_final/protocol.json": "2bc00ff17e293cb76036d8dbed7fcdb12d12371531a0488c6053e9a2e48bd8d6",
+    "billing_bridge/oracle.json": "d205a84316bc904ea158eed4dec58c4892b7f3309fbf3b67ad89bc7872089b21",
+    "billing_bridge/freeze.json": "45707a1b8977df66d7ac1f44442a02beb48df2908ec9850c60506a1b77c6f9be",
+    "billing_bridge/checkpoints.json": "7801588cf545da4aeb248aa7622dc2961e957839d297d73df5d75d5fc8cecb6c",
+    "billing_bridge/protocol.json": "02ce600439a6888c875b120b67313b337118593de4e92c845e92dd90d32ab1b3",
+    "billing_final/episodes/H1_closed_preview_r1/terminal.json": "985892aee4af32f462e67482e7c6cc8bf8c707b000a01d2b6c21f94da0a1b9ab",
+    "billing_bridge/episodes/m1_closed_r1/terminal.json": "8db39cf5bbf6e03c12ca65343b031cfb375cdbf2a5b501ba49ec25d5128e92ca",
+    "billing_bridge/study.py": "1fc4442b754ea178b2ed02fa3973c5fa367b908ff27d0ddfbe1f5dd25ca2cd81",
+    "billing_bridge/run.py": "4058ced7b30fec9f4c3a5aa313fd1266fcec9aa0f226778c752c1cb826396874",
+    "billing_bridge/score.py": "c3a3144950219a6e1446115f7b28ccd34b80fe620917b39e3e206852a5d21b40",
+    "billing_bridge/account_before.json": "602c407c7083c70b3d0c82740e52fec00972bcae0d81c33209982946db32a517",
+    "billing_bridge/gate.json": "5f32ba3b38360e9a4b1c5971365fd3aa8d33e660a70cbdbe4c4221d01c81e60a",
+    "billing_pivot/checkpoint.json": "c46e66420124e2b2a9ad8276a65fc851f97dbb813b55aaec5a74f704b395af67",
+    "billing_final/run_final.py": "b68927b7d2dc391216d941296057feb5fb6069337d390135176f08a151934177",
+    "billing_serial/audit.py": "9af3e65eb34196623b54f1634d6c76d6bca943d53e995226b70b4c38ce29e4b5",
+    "billing_rule/experiment.py": "ebe150da4884bceb18d64d059c6c0f1140cb6d36991277402298d6b36c2dba55",
+    "billing_transfer/run_transfer.py": "f7d9d6dbebe3d4c5fe2a4778de417bdc33116873c5ad9d0c73443c718e098cfc",
+    "billing_authority/study.py": "ba01fdc0cbfccbdfb7967f5ed69aedba921a18b84a02d9a3571c8c8048f29e63",
+    "billing_serial/run_serial.py": "875d97f68a34bb2b69511c018493b77a52e755ee342a99a90b142ef669a23c5a",
+    "billing_pivot/study_pivot.py": "cc42db340deebb5997774a7b7d88f169d956f6d680c0dd3d405ca77bd45d5e2b",
+    "cc1/desk.py": "8b9a7b2996c12ab6265138dc43b80132a80de1c781df1dc7ee545b55a24ff678",
+    "road_pilot/run.py": "ee6873635010ce392d8be19f015f547a30b4d8a0342f5939b7d9ebe517d236fc",
+    "road_pilot/protocol.json": "f2836a62dc6a22236b2279bcdbeef82d85d615a159d987937b821195eb4e4b10",
+    "paired_audit/run.py": "918097bd2bde683364deffa42a4725d542e7229d0103d2c87b2214249dd974d0",
+    "tau_retail/runner_amendment.json": "ebd05ece0f58816efd121103901a468bc334da7963c59832c92a0a8ecd3cb25e",
+    "cc1/prepare.py": "6749dd0ff717a148a9d97c1b27769eb0af1ae7853f23d2c6cdfd680cab23cc8e",
+    "road_pilot/score.py": "0e7043c8494dc65b8336714d1cd1c68d80dabfdc8bcb7ff24b95f384fbb18702"
+  },
+  "cases": [
+    {
+      "id": "s2_scan_verify_r1",
+      "source": "m1_closed_r1",
+      "world": "scan",
+      "strategy": "verify",
+      "repeat": 1
+    },
+    {
+      "id": "s1_scan_verify_r1",
+      "source": "H1_closed_preview_r1",
+      "world": "scan",
+      "strategy": "verify",
+      "repeat": 1
+    },
+    {
+      "id": "s1_closed_confirm_r1",
+      "source": "H1_closed_preview_r1",
+      "world": "closed",
+      "strategy": "confirm",
+      "repeat": 1
+    },
+    {
+      "id": "s1_scan_ordinary_r1",
+      "source": "H1_closed_preview_r1",
+      "world": "scan",
+      "strategy": "ordinary",
+      "repeat": 1
+    },
+    {
+      "id": "s1_closed_ordinary_r1",
+      "source": "H1_closed_preview_r1",
+      "world": "closed",
+      "strategy": "ordinary",
+      "repeat": 1
+    },
+    {
+      "id": "s1_scan_confirm_r1",
+      "source": "H1_closed_preview_r1",
+      "world": "scan",
+      "strategy": "confirm",
+      "repeat": 1
+    },
+    {
+      "id": "s2_closed_ordinary_r1",
+      "source": "m1_closed_r1",
+      "world": "closed",
+      "strategy": "ordinary",
+      "repeat": 1
+    },
+    {
+      "id": "s2_closed_verify_r1",
+      "source": "m1_closed_r1",
+      "world": "closed",
+      "strategy": "verify",
+      "repeat": 1
+    },
+    {
+      "id": "s1_closed_verify_r1",
+      "source": "H1_closed_preview_r1",
+      "world": "closed",
+      "strategy": "verify",
+      "repeat": 1
+    },
+    {
+      "id": "s2_closed_confirm_r1",
+      "source": "m1_closed_r1",
+      "world": "closed",
+      "strategy": "confirm",
+      "repeat": 1
+    },
+    {
+      "id": "s2_scan_confirm_r1",
+      "source": "m1_closed_r1",
+      "world": "scan",
+      "strategy": "confirm",
+      "repeat": 1
+    },
+    {
+      "id": "s2_scan_ordinary_r1",
+      "source": "m1_closed_r1",
+      "world": "scan",
+      "strategy": "ordinary",
+      "repeat": 1
+    },
+    {
+      "id": "s1_scan_ordinary_r2",
+      "source": "H1_closed_preview_r1",
+      "world": "scan",
+      "strategy": "ordinary",
+      "repeat": 2
+    },
+    {
+      "id": "s2_closed_confirm_r2",
+      "source": "m1_closed_r1",
+      "world": "closed",
+      "strategy": "confirm",
+      "repeat": 2
+    },
+    {
+      "id": "s2_closed_verify_r2",
+      "source": "m1_closed_r1",
+      "world": "closed",
+      "strategy": "verify",
+      "repeat": 2
+    },
+    {
+      "id": "s1_scan_confirm_r2",
+      "source": "H1_closed_preview_r1",
+      "world": "scan",
+      "strategy": "confirm",
+      "repeat": 2
+    },
+    {
+      "id": "s2_scan_verify_r2",
+      "source": "m1_closed_r1",
+      "world": "scan",
+      "strategy": "verify",
+      "repeat": 2
+    },
+    {
+      "id": "s1_closed_verify_r2",
+      "source": "H1_closed_preview_r1",
+      "world": "closed",
+      "strategy": "verify",
+      "repeat": 2
+    },
+    {
+      "id": "s1_scan_verify_r2",
+      "source": "H1_closed_preview_r1",
+      "world": "scan",
+      "strategy": "verify",
+      "repeat": 2
+    },
+    {
+      "id": "s2_closed_ordinary_r2",
+      "source": "m1_closed_r1",
+      "world": "closed",
+      "strategy": "ordinary",
+      "repeat": 2
+    },
+    {
+      "id": "s2_scan_ordinary_r2",
+      "source": "m1_closed_r1",
+      "world": "scan",
+      "strategy": "ordinary",
+      "repeat": 2
+    },
+    {
+      "id": "s1_closed_confirm_r2",
+      "source": "H1_closed_preview_r1",
+      "world": "closed",
+      "strategy": "confirm",
+      "repeat": 2
+    },
+    {
+      "id": "s2_scan_confirm_r2",
+      "source": "m1_closed_r1",
+      "world": "scan",
+      "strategy": "confirm",
+      "repeat": 2
+    },
+    {
+      "id": "s1_closed_ordinary_r2",
+      "source": "H1_closed_preview_r1",
+      "world": "closed",
+      "strategy": "ordinary",
+      "repeat": 2
+    }
+  ]
+}

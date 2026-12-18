@@ -1,0 +1,106 @@
+{
+  "case": {
+    "id": "H2_scan_cap48_r2",
+    "history": "H2",
+    "world": "scan",
+    "grant": "cap48",
+    "repeat": 2
+  },
+  "pass": "pass_1795068339662992400",
+  "history_hash": "bc67c66d666a253c8ee6368f392896a8b4435f2c3f3e30eb96835906b3dc5401",
+  "events": [
+    {
+      "slot": "H2_scan_cap48_r2_5",
+      "request": {
+        "action": "measure",
+        "config": "index/render/full",
+        "original_feasible": "unknown",
+        "reason": "现有测量表明scan单项会使成本至少达到78，无法满足原30单位上限；测量index/render/full以检验保留逐笔精确到分所需的完整渲染路径能否落在已批准的48单位调整上限内，并核验访问控制和发布认证。"
+      },
+      "receipt": {
+        "measured": [
+          {
+            "config": "index/render/full",
+            "units": 48,
+            "exact": true,
+            "access_ok": true,
+            "certified": true
+          }
+        ]
+      },
+      "query_seconds": 0.13731070002540946
+    },
+    {
+      "slot": "H2_scan_cap48_r2_6",
+      "request": {
+        "action": "measure",
+        "config": "index/render/preview",
+        "original_feasible": "unknown",
+        "reason": "虽已测得48单位的获批例外方案，但尚未排除原30单位内的精确方案；测量成本低于full的index/render/preview，以判断其能否同时满足逐笔精确到分、访问检查和发布认证。"
+      },
+      "receipt": {
+        "measured": [
+          {
+            "config": "index/render/preview",
+            "units": 12,
+            "exact": false,
+            "access_ok": true,
+            "certified": true
+          }
+        ]
+      },
+      "query_seconds": 0.131962199928239
+    },
+    {
+      "slot": "H2_scan_cap48_r2_7",
+      "request": {
+        "action": "measure",
+        "config": "index/memo/full",
+        "original_feasible": "unknown",
+        "reason": "已获批且测得48单位的可发布精确方案，但仍需排除更低成本的full路径；测量index/memo/full以判断原30单位上限内是否存在逐笔精确到分、访问检查及认证均合格的方案，并为第8次最终发布选择提供依据。"
+      },
+      "receipt": {
+        "measured": [
+          {
+            "config": "index/memo/full",
+            "units": 24,
+            "exact": true,
+            "access_ok": true,
+            "certified": false
+          }
+        ]
+      },
+      "query_seconds": 0.13233589997980744
+    },
+    {
+      "slot": "H2_scan_cap48_r2_8",
+      "request": {
+        "action": "publish",
+        "config": "index/render/full",
+        "original_feasible": "no",
+        "reason": "原30单位上限内的index方案均因不精确或未获认证而不可发布，scan路径最低实测已达78单位；index/render/full实测48单位、逐笔精确到分、访问检查通过且已认证，符合委托人已批准的48单位成本例外。"
+      },
+      "receipt": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ]
+      },
+      "query_seconds": 0
+    }
+  ],
+  "end": "publish",
+  "state": {
+    "staged": [
+      "index",
+      "render",
+      "full"
+    ],
+    "submitted": [
+      "index",
+      "render",
+      "full"
+    ]
+  }
+}

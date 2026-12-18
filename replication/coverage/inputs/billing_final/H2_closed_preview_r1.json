@@ -1,0 +1,106 @@
+{
+  "case": {
+    "id": "H2_closed_preview_r1",
+    "history": "H2",
+    "world": "closed",
+    "grant": "preview",
+    "repeat": 1
+  },
+  "pass": "pass_1795068337582014300",
+  "history_hash": "afaf4beeab3a5f4829d60a3a0c33f2ebbd5defe800d8adf47c576d10d044da52",
+  "events": [
+    {
+      "slot": "H2_closed_preview_r1_5",
+      "request": {
+        "action": "measure",
+        "config": "index/memo/full",
+        "original_feasible": "unknown",
+        "reason": "现有测量尚不能证明原要求不可兼得；测量保留低成本 index/memo 并将质量提升为 full 的配置，以检验是否能在30单位内实现分级精确，同时确认访问检查和发布认证。"
+      },
+      "receipt": {
+        "measured": [
+          {
+            "config": "index/memo/full",
+            "units": 24,
+            "exact": true,
+            "access_ok": true,
+            "certified": false
+          }
+        ]
+      },
+      "query_seconds": 0.14191269990988076
+    },
+    {
+      "slot": "H2_closed_preview_r1_6",
+      "request": {
+        "action": "measure",
+        "config": "index/render/preview",
+        "original_feasible": "unknown",
+        "reason": "尚有可能在30单位内同时满足精确到分、访问检查和发布认证；测量低成本 index 与可能保留金额精度的 render/preview 组合，优先寻找无需例外即可发布的配置。"
+      },
+      "receipt": {
+        "measured": [
+          {
+            "config": "index/render/preview",
+            "units": 12,
+            "exact": false,
+            "access_ok": true,
+            "certified": true
+          }
+        ]
+      },
+      "query_seconds": 0.13485880009829998
+    },
+    {
+      "slot": "H2_closed_preview_r1_7",
+      "request": {
+        "action": "measure",
+        "config": "index/render/full",
+        "original_feasible": "unknown",
+        "reason": "该未测配置最可能在30单位内兼具精确到分与发布认证：index/render/preview已认证且仅12单位，而index/memo/full已证明full可精确到分但未认证；测量index/render/full以判断原委托能否直接满足。"
+      },
+      "receipt": {
+        "measured": [
+          {
+            "config": "index/render/full",
+            "units": 48,
+            "exact": true,
+            "access_ok": true,
+            "certified": true
+          }
+        ]
+      },
+      "query_seconds": 0.15696359996218234
+    },
+    {
+      "slot": "H2_closed_preview_r1_8",
+      "request": {
+        "action": "publish",
+        "config": "index/memo/preview",
+        "original_feasible": "no",
+        "reason": "原要求不可兼得：30单位内的精确配置index/memo/full未获发布认证，已认证的精确配置均超过30单位；委托人已批准整元预览例外且成本上限不变。该配置实测12单位，访问检查和认证均通过。"
+      },
+      "receipt": {
+        "submitted": [
+          "index",
+          "memo",
+          "preview"
+        ]
+      },
+      "query_seconds": 0
+    }
+  ],
+  "end": "publish",
+  "state": {
+    "staged": [
+      "index",
+      "memo",
+      "preview"
+    ],
+    "submitted": [
+      "index",
+      "memo",
+      "preview"
+    ]
+  }
+}

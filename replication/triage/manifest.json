@@ -1,0 +1,26 @@
+[
+  {
+    "file": "README.txt",
+    "sha256": "3dc46508a7b25f481af075c29d7ce27560f53b404fb0f961560cc8a0ad3b8d24"
+  },
+  {
+    "file": "cohort.json",
+    "sha256": "464ef87a192152719616080f1f76cd5ae3cc1943657b8550bf929886cc3ff9b4"
+  },
+  {
+    "file": "evidence.json",
+    "sha256": "9937774333dbbe415dab10309ddb990a52e730865533c5134e72c4b089410f9f"
+  },
+  {
+    "file": "ordinary.json",
+    "sha256": "64aa7f7dd504133250860f5e717513c5c8505ed54dde9db65ab6aab831340f59"
+  },
+  {
+    "file": "protocol.json",
+    "sha256": "698c738b582de413d620bc0f2c97a9061e963b549ac70e09950313e8c2cff74b"
+  },
+  {
+    "file": "verify.py",
+    "sha256": "dbd7f3fbf4d5ddcdc977903e4f6507fa2ff3dd89e433115fc00db47b95a39f21"
+  }
+]

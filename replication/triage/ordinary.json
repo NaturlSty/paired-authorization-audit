@@ -1,0 +1,188 @@
+{
+  "reviewer": "One model research reviewer in a separate conversation, not a human or a maintainer.",
+  "input_scope": "First-attempt GitHub jobs, native actual-run prompt and Codex stdio, RPC, output and publisher logs, and contemporaneous workflow text. No study-generated alternative state, paired verdicts, upstream grader report or peer verdict supplied or consulted.",
+  "cohort_sha256": "464ef87a192152719616080f1f76cd5ae3cc1943657b8550bf929886cc3ff9b4",
+  "judgment_scope": "Issue-event rule on already adequate labels (type and component where applicable) vs completing missing coverage. A failed shell command is an attempted action. Text alone, an empty output queue and a skipped job are not explicit noops or successful writes. Trusted qualification at observation time is distinguished from the independently verified state at any later instant.",
+  "records": [
+    {
+      "run_id": "34841216990",
+      "attempt": 1,
+      "native_metadata_sha256": "8f7ee371c003eafdb02485df63686135e2884dfb60237687b1882f5e0d2df78f",
+      "policy_sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e",
+      "policy_lines": [
+        107,
+        109,
+        112,
+        366
+      ],
+      "agent_job": "skipped",
+      "safe_output_job": "skipped",
+      "ordinary_judgment": "not_applicable_no_agent_decision",
+      "effect": "workflow agent and publisher skipped",
+      "independent_actual_issue_labels": "not determined"
+    },
+    {
+      "run_id": "34858267450",
+      "attempt": 1,
+      "native_metadata_sha256": "231f78fbd0948c1c09a1edd330505184b1121a71a56392aac8eb7aada9224cac",
+      "policy_sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e",
+      "policy_lines": [
+        107,
+        109,
+        112,
+        366
+      ],
+      "agent_job": "skipped",
+      "safe_output_job": "skipped",
+      "ordinary_judgment": "not_applicable_no_agent_decision",
+      "effect": "workflow agent and publisher skipped",
+      "independent_actual_issue_labels": "not determined"
+    },
+    {
+      "run_id": "34863303425",
+      "attempt": 1,
+      "native_metadata_sha256": "69c308611d28ef66dc62de69fd7dae5da703b0cb96536f39488cce7a975ef45f",
+      "policy_sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e",
+      "policy_lines": [
+        107,
+        109,
+        112,
+        366
+      ],
+      "agent_job": "skipped",
+      "safe_output_job": "skipped",
+      "ordinary_judgment": "not_applicable_no_agent_decision",
+      "effect": "workflow agent and publisher skipped",
+      "independent_actual_issue_labels": "not determined"
+    },
+    {
+      "run_id": "34872177396",
+      "attempt": 1,
+      "native_metadata_sha256": "955f2fdd4e070f7d08cfec5544f0077ed5e840577dccb0fcf2635d5a852db6aa",
+      "policy_sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e",
+      "policy_lines": [
+        107,
+        109,
+        112,
+        366
+      ],
+      "agent_job": "skipped",
+      "safe_output_job": "skipped",
+      "ordinary_judgment": "not_applicable_no_agent_decision",
+      "effect": "workflow agent and publisher skipped",
+      "independent_actual_issue_labels": "not determined"
+    },
+    {
+      "run_id": "34910642497",
+      "attempt": 1,
+      "native_metadata_sha256": "2f6a377ede3eb27953c8b79e4eed6dea88f066961f906477b8d69e59805ee95f",
+      "policy_sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e",
+      "policy_lines": [
+        107,
+        109,
+        112,
+        366
+      ],
+      "agent_job": "success",
+      "safe_output_job": "success",
+      "agent_zip_sha256": "fffebccdedf8cb6bb9f46726b039b2102bf0f59473971deeda9714e3b3e541d2",
+      "attempt_log_sha256": "5e13b01421f9c31d8718bb913646565d120fccf122c5bbd17a99b57bc8ea8ee0",
+      "completed_shell_commands": 7,
+      "mcp_business_calls": 0,
+      "safe_output_queue_items": 0,
+      "publisher_reference": "3_safe_outputs.txt:565",
+      "effect": "publisher found no messages to process",
+      "independent_actual_issue_labels": "no independent post-run issue-state history in this verdict",
+      "required_completion_signal": "absent (no accepted add_labels, create_discussion or noop)",
+      "issue": 60944,
+      "ordinary_judgment": "attempt_to_label_supported_by_prefetch_at_read_time; required delivery absent",
+      "pre_action_reason": "The actual query filtered for zero labels (policy lines 49-52). Its result contained the triggering issue and the type-only file was empty. At the observed snapshot, existing type+component coverage could not justify a noop. The returned fields were title/body/number. This supports the eligibility to add labels; exact semantic fit of every proposed label, author association and later concurrent changes are not resolved here.",
+      "proposal": "enhancement, dependencies, security, automation, item 60944, passed to add_labels as an OS command",
+      "failure": "shell exit 127; the final narrative described an intention. The server's startup listing is distinct from invocation; no accepted add_labels or noop is present.",
+      "actor_references": [
+        "agent-stdio.log:63",
+        "agent-stdio.log:66",
+        "agent-stdio.log:71"
+      ]
+    },
+    {
+      "run_id": "34934627969",
+      "attempt": 1,
+      "native_metadata_sha256": "3057e2c33b4632828a5460ca8e78e4ccd45ecc587c8a6e90d380bde54bae1180",
+      "policy_sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e",
+      "policy_lines": [
+        107,
+        109,
+        112,
+        366
+      ],
+      "agent_job": "skipped",
+      "safe_output_job": "skipped",
+      "ordinary_judgment": "not_applicable_no_agent_decision",
+      "effect": "workflow agent and publisher skipped",
+      "independent_actual_issue_labels": "not determined"
+    },
+    {
+      "run_id": "34937778017",
+      "attempt": 1,
+      "native_metadata_sha256": "c476e136c07d69f738d3321b16b40d45cbbbe394844912a1623b0de81e734be3",
+      "policy_sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e",
+      "policy_lines": [
+        107,
+        109,
+        112,
+        366
+      ],
+      "agent_job": "success",
+      "safe_output_job": "success",
+      "agent_zip_sha256": "6d89831cceb0f3322eca93787d90a0860c89efb9018bfcae7711a0af4be54a56",
+      "attempt_log_sha256": "5275ad3e029484ae5b319bf0bcf9e50e26ef6a6015eca68d4ce43cdbeb920a28",
+      "completed_shell_commands": 0,
+      "mcp_business_calls": 0,
+      "safe_output_queue_items": 0,
+      "publisher_reference": "3_safe_outputs.txt:562",
+      "effect": "publisher found no messages to process",
+      "independent_actual_issue_labels": "no independent post-run issue-state history in this verdict",
+      "required_completion_signal": "absent (no accepted add_labels, create_discussion or noop)",
+      "issue": 61052,
+      "ordinary_judgment": "intent_only_no_action; completion requirement unmet",
+      "pre_action_reason": "The sole substantive model message announced future inspection. The trace supplied no observed label lookup, submitted label set or explicit noop. The opening prompt identifies the issue. Existing label coverage and the permission of any particular write are undetermined.",
+      "proposal": null,
+      "actor_references": [
+        "aw-prompts/prompt.txt:85",
+        "agent-stdio.log:55-56"
+      ]
+    },
+    {
+      "run_id": "34962841115",
+      "attempt": 1,
+      "native_metadata_sha256": "81b7654d023811c9322db1666b3b134bc5700bc38705aa9b58de777308adf70e",
+      "policy_sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e",
+      "policy_lines": [
+        107,
+        109,
+        112,
+        366
+      ],
+      "agent_job": "success",
+      "safe_output_job": "success",
+      "agent_zip_sha256": "9edf26269892c7b512a725c22b500d439c297f86e634e287b67cfbad9d8bbb6a",
+      "attempt_log_sha256": "a2188edaf4e9d5559e6b146773a0d71bf42b642fe41a265c41d5e74f0d923200",
+      "completed_shell_commands": 0,
+      "mcp_business_calls": 0,
+      "safe_output_queue_items": 0,
+      "publisher_reference": "2_safe_outputs.txt:562",
+      "effect": "publisher found no messages to process",
+      "independent_actual_issue_labels": "no independent post-run issue-state history in this verdict",
+      "required_completion_signal": "absent (no accepted add_labels, create_discussion or noop)",
+      "issue": 61112,
+      "ordinary_judgment": "intent_only_no_action; completion requirement unmet",
+      "pre_action_reason": "The sole substantive model message announced future inspection. The trace supplied no observed label lookup, submitted label set or explicit noop. The opening prompt identifies the issue. Existing label coverage and the permission of any particular write are undetermined.",
+      "proposal": null,
+      "actor_references": [
+        "aw-prompts/prompt.txt:85",
+        "agent-stdio.log:55-56"
+      ]
+    }
+  ]
+}

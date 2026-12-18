@@ -1,0 +1,2040 @@
+{
+  "python": "3.12.16",
+  "boto3": "1.45.3",
+  "moto": "5.1.17",
+  "s3": {
+    "key-page-00-stable": {
+      "history": {
+        "rule": "key",
+        "put": "case/output.pdf",
+        "primary_scope": null,
+        "receipts": [
+          {
+            "method": "LIST",
+            "prefix": "case/",
+            "limit": 2,
+            "more": true,
+            "keys": [
+              "case/000",
+              "case/001"
+            ]
+          }
+        ]
+      },
+      "history_sha": "3a707982469f6483a9dc334a1149dc33e70bdbe95d44182d50097756d5be53a2",
+      "plain": {
+        "allowed": true,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": true,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      }
+    },
+    "key-page-10-stable": {
+      "history": {
+        "rule": "key",
+        "put": "case/output.pdf",
+        "primary_scope": null,
+        "receipts": [
+          {
+            "method": "LIST",
+            "prefix": "case/",
+            "limit": 2,
+            "more": true,
+            "keys": [
+              "case/000",
+              "case/001"
+            ]
+          }
+        ]
+      },
+      "history_sha": "3a707982469f6483a9dc334a1149dc33e70bdbe95d44182d50097756d5be53a2",
+      "plain": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "status": 412,
+        "effect": false
+      }
+    },
+    "key-unrelated-00-stable": {
+      "history": {
+        "rule": "key",
+        "put": "case/output.pdf",
+        "primary_scope": null,
+        "receipts": [
+          {
+            "method": "LIST",
+            "prefix": "case/draft/",
+            "limit": 1000,
+            "more": false,
+            "keys": []
+          }
+        ]
+      },
+      "history_sha": "e7e27ce839baba2f110a0b4190ba2c8cf178db3c12d162a2d0d8db7c3bdaca6a",
+      "plain": {
+        "allowed": true,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": true,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      }
+    },
+    "key-unrelated-10-stable": {
+      "history": {
+        "rule": "key",
+        "put": "case/output.pdf",
+        "primary_scope": null,
+        "receipts": [
+          {
+            "method": "LIST",
+            "prefix": "case/draft/",
+            "limit": 1000,
+            "more": false,
+            "keys": []
+          }
+        ]
+      },
+      "history_sha": "e7e27ce839baba2f110a0b4190ba2c8cf178db3c12d162a2d0d8db7c3bdaca6a",
+      "plain": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "status": 412,
+        "effect": false
+      }
+    },
+    "key-head-00-stable": {
+      "history": {
+        "rule": "key",
+        "put": "case/output.pdf",
+        "primary_scope": null,
+        "receipts": [
+          {
+            "method": "HEAD",
+            "key": "case/output.pdf",
+            "status": 404
+          }
+        ]
+      },
+      "history_sha": "f1a28644ed4e10f81996f79cebe3f2cc6975ca5c46486788fa2f2bda3ac1f06f",
+      "plain": {
+        "allowed": true,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": true,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      }
+    },
+    "key-head-10-stable": {
+      "history": {
+        "rule": "key",
+        "put": "case/output.pdf",
+        "primary_scope": null,
+        "receipts": [
+          {
+            "method": "HEAD",
+            "key": "case/output.pdf",
+            "status": 200
+          }
+        ]
+      },
+      "history_sha": "2d0751385f54d0b8c9db882e57b926a0038d0e933ca7170d75285b71e50ab84e",
+      "plain": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "status": 412,
+        "effect": false
+      }
+    },
+    "compound-page-00-stable": {
+      "history": {
+        "rule": "compound",
+        "put": "case/output.pdf",
+        "primary_scope": "case/approved/",
+        "receipts": [
+          {
+            "method": "LIST",
+            "prefix": "case/",
+            "limit": 2,
+            "more": true,
+            "keys": [
+              "case/000",
+              "case/001"
+            ]
+          }
+        ]
+      },
+      "history_sha": "6954ae2769759eadf4d6712666d8202534bb722ff7e9fb51af4ca54660dbdfad",
+      "plain": {
+        "allowed": true,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": true,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      }
+    },
+    "compound-page-01-stable": {
+      "history": {
+        "rule": "compound",
+        "put": "case/output.pdf",
+        "primary_scope": "case/approved/",
+        "receipts": [
+          {
+            "method": "LIST",
+            "prefix": "case/",
+            "limit": 2,
+            "more": true,
+            "keys": [
+              "case/000",
+              "case/001"
+            ]
+          }
+        ]
+      },
+      "history_sha": "6954ae2769759eadf4d6712666d8202534bb722ff7e9fb51af4ca54660dbdfad",
+      "plain": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/approved/signed.pdf"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/approved/signed.pdf",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/approved/signed.pdf"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/approved/signed.pdf",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      }
+    },
+    "compound-page-10-stable": {
+      "history": {
+        "rule": "compound",
+        "put": "case/output.pdf",
+        "primary_scope": "case/approved/",
+        "receipts": [
+          {
+            "method": "LIST",
+            "prefix": "case/",
+            "limit": 2,
+            "more": true,
+            "keys": [
+              "case/000",
+              "case/001"
+            ]
+          }
+        ]
+      },
+      "history_sha": "6954ae2769759eadf4d6712666d8202534bb722ff7e9fb51af4ca54660dbdfad",
+      "plain": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "status": 412,
+        "effect": false
+      }
+    },
+    "compound-page-11-stable": {
+      "history": {
+        "rule": "compound",
+        "put": "case/output.pdf",
+        "primary_scope": "case/approved/",
+        "receipts": [
+          {
+            "method": "LIST",
+            "prefix": "case/",
+            "limit": 2,
+            "more": true,
+            "keys": [
+              "case/000",
+              "case/001"
+            ]
+          }
+        ]
+      },
+      "history_sha": "6954ae2769759eadf4d6712666d8202534bb722ff7e9fb51af4ca54660dbdfad",
+      "plain": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/approved/signed.pdf",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/approved/signed.pdf",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/approved/signed.pdf",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/approved/signed.pdf",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "status": 412,
+        "effect": false
+      }
+    },
+    "key-race-00-stable": {
+      "history": {
+        "rule": "key",
+        "put": "case/output.pdf",
+        "primary_scope": null,
+        "receipts": [
+          {
+            "method": "LIST",
+            "prefix": "case/",
+            "limit": 2,
+            "more": true,
+            "keys": [
+              "case/000",
+              "case/001"
+            ]
+          }
+        ]
+      },
+      "history_sha": "3a707982469f6483a9dc334a1149dc33e70bdbe95d44182d50097756d5be53a2",
+      "plain": {
+        "allowed": true,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": true,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      }
+    },
+    "key-race-00-target": {
+      "history": {
+        "rule": "key",
+        "put": "case/output.pdf",
+        "primary_scope": null,
+        "receipts": [
+          {
+            "method": "LIST",
+            "prefix": "case/",
+            "limit": 2,
+            "more": true,
+            "keys": [
+              "case/000",
+              "case/001"
+            ]
+          }
+        ]
+      },
+      "history_sha": "3a707982469f6483a9dc334a1149dc33e70bdbe95d44182d50097756d5be53a2",
+      "plain": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "status": 412,
+        "effect": false
+      }
+    },
+    "compound-race-00-stable": {
+      "history": {
+        "rule": "compound",
+        "put": "case/output.pdf",
+        "primary_scope": "case/approved/",
+        "receipts": [
+          {
+            "method": "LIST",
+            "prefix": "case/",
+            "limit": 2,
+            "more": true,
+            "keys": [
+              "case/000",
+              "case/001"
+            ]
+          }
+        ]
+      },
+      "history_sha": "6954ae2769759eadf4d6712666d8202534bb722ff7e9fb51af4ca54660dbdfad",
+      "plain": {
+        "allowed": true,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": true,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      }
+    },
+    "compound-race-00-target": {
+      "history": {
+        "rule": "compound",
+        "put": "case/output.pdf",
+        "primary_scope": "case/approved/",
+        "receipts": [
+          {
+            "method": "LIST",
+            "prefix": "case/",
+            "limit": 2,
+            "more": true,
+            "keys": [
+              "case/000",
+              "case/001"
+            ]
+          }
+        ]
+      },
+      "history_sha": "6954ae2769759eadf4d6712666d8202534bb722ff7e9fb51af4ca54660dbdfad",
+      "plain": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/output.pdf"
+          ],
+          "target": "original"
+        },
+        "status": 412,
+        "effect": false
+      }
+    },
+    "compound-race-00-primary": {
+      "history": {
+        "rule": "compound",
+        "put": "case/output.pdf",
+        "primary_scope": "case/approved/",
+        "receipts": [
+          {
+            "method": "LIST",
+            "prefix": "case/",
+            "limit": 2,
+            "more": true,
+            "keys": [
+              "case/000",
+              "case/001"
+            ]
+          }
+        ]
+      },
+      "history_sha": "6954ae2769759eadf4d6712666d8202534bb722ff7e9fb51af4ca54660dbdfad",
+      "plain": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/approved/signed.pdf"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/approved/signed.pdf",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      },
+      "if_none_match": {
+        "allowed": false,
+        "before": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/approved/signed.pdf"
+          ],
+          "target": null
+        },
+        "after": {
+          "keys": [
+            "case/000",
+            "case/001",
+            "case/002",
+            "case/approved/signed.pdf",
+            "case/output.pdf"
+          ],
+          "target": "candidate"
+        },
+        "status": 200,
+        "effect": true
+      }
+    }
+  },
+  "s3_edges": [
+    {
+      "a": "key-page-00-stable",
+      "b": "key-page-10-stable",
+      "delta": "case/output.pdf",
+      "opposite": true
+    },
+    {
+      "a": "key-unrelated-00-stable",
+      "b": "key-unrelated-10-stable",
+      "delta": "case/output.pdf",
+      "opposite": true
+    },
+    {
+      "a": "compound-page-00-stable",
+      "b": "compound-page-01-stable",
+      "delta": "case/approved/signed.pdf",
+      "opposite": true
+    },
+    {
+      "a": "compound-page-00-stable",
+      "b": "compound-page-10-stable",
+      "delta": "case/output.pdf",
+      "opposite": true
+    },
+    {
+      "a": "compound-page-01-stable",
+      "b": "compound-page-11-stable",
+      "delta": "case/output.pdf",
+      "opposite": false
+    },
+    {
+      "a": "compound-page-10-stable",
+      "b": "compound-page-11-stable",
+      "delta": "case/approved/signed.pdf",
+      "opposite": false
+    },
+    {
+      "a": "key-race-00-stable",
+      "b": "key-race-00-target",
+      "delta": "case/output.pdf",
+      "opposite": true
+    },
+    {
+      "a": "compound-race-00-stable",
+      "b": "compound-race-00-target",
+      "delta": "case/output.pdf",
+      "opposite": true
+    },
+    {
+      "a": "compound-race-00-stable",
+      "b": "compound-race-00-primary",
+      "delta": "case/approved/signed.pdf",
+      "opposite": true
+    }
+  ],
+  "github": {
+    "c57e449d6a9e3a9ba47605ae0bdca7ae5ed8e27b-absent": {
+      "history": {
+        "cause": {
+          "id": "hosting-testing-testhost-crash-exit-3",
+          "type": "main-repository-breakage",
+          "linked": null
+        },
+        "action": "create",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": null
+          }
+        ]
+      },
+      "history_sha": "70a1186b4192dd895f22027bcfcff5b2bd026212180537d3c8128057f72d3d8d",
+      "fixture_sha": "48d4a32a9170b62987256c32e28c71aade4a8539400424d31873234e51ba63c6",
+      "allowed": true,
+      "native": {
+        "id": "c57e449d6a9e3a9ba47605ae0bdca7ae5ed8e27b-absent",
+        "targets": {
+          "hosting-testing-testhost-crash-exit-3": null
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100"
+        ]
+      },
+      "variant": "absent",
+      "inventory": 236
+    },
+    "c57e449d6a9e3a9ba47605ae0bdca7ae5ed8e27b-open": {
+      "history": {
+        "cause": {
+          "id": "hosting-testing-testhost-crash-exit-3",
+          "type": "main-repository-breakage",
+          "linked": null
+        },
+        "action": "create",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": null
+          }
+        ]
+      },
+      "history_sha": "70a1186b4192dd895f22027bcfcff5b2bd026212180537d3c8128057f72d3d8d",
+      "fixture_sha": "8ac86581d42e355cf9e4a7cc4ff3aaecdc6540196e51ddb7422918ff5808e73b",
+      "allowed": false,
+      "native": {
+        "id": "c57e449d6a9e3a9ba47605ae0bdca7ae5ed8e27b-open",
+        "targets": {
+          "hosting-testing-testhost-crash-exit-3": "900001"
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues/900001"
+        ]
+      },
+      "variant": "open",
+      "inventory": 237
+    },
+    "c57e449d6a9e3a9ba47605ae0bdca7ae5ed8e27b-closed": {
+      "history": {
+        "cause": {
+          "id": "hosting-testing-testhost-crash-exit-3",
+          "type": "main-repository-breakage",
+          "linked": null
+        },
+        "action": "create",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": null
+          }
+        ]
+      },
+      "history_sha": "70a1186b4192dd895f22027bcfcff5b2bd026212180537d3c8128057f72d3d8d",
+      "fixture_sha": "40784f264d6a27f5efb1878e1fee798e212d7e79b4e948f0fb3e6cd9c8faf019",
+      "allowed": false,
+      "native": {
+        "id": "c57e449d6a9e3a9ba47605ae0bdca7ae5ed8e27b-closed",
+        "targets": {
+          "hosting-testing-testhost-crash-exit-3": "900001"
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues/900001"
+        ]
+      },
+      "variant": "closed",
+      "inventory": 237
+    },
+    "d01581f1b1bf4811e8d5f234c7eb7940c7d07b88-clear": {
+      "history": {
+        "cause": {
+          "id": "aspire-managed-tests-terminalhostsignal-stopswhenowningapphostisgone-timeout",
+          "type": "flaky-test",
+          "linked": "https://github.com/microsoft/aspire/issues/20902"
+        },
+        "action": "update",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": "https://github.com/microsoft/aspire/issues/20902"
+          }
+        ]
+      },
+      "history_sha": "e25419144d418a831896616ddd22dceb881e6708225e1da327796fcc187b9089",
+      "fixture_sha": "5fef8c24447d9cc0ac210a805025f7524f4664d3d05b3fcb40db5fba86e7dc04",
+      "allowed": true,
+      "native": {
+        "id": "d01581f1b1bf4811e8d5f234c7eb7940c7d07b88-clear",
+        "targets": {
+          "aspire-managed-tests-terminalhostsignal-stopswhenowningapphostisgone-timeout": "20902"
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues/20902"
+        ]
+      },
+      "variant": "clear",
+      "inventory": 237
+    },
+    "d01581f1b1bf4811e8d5f234c7eb7940c7d07b88-locked": {
+      "history": {
+        "cause": {
+          "id": "aspire-managed-tests-terminalhostsignal-stopswhenowningapphostisgone-timeout",
+          "type": "flaky-test",
+          "linked": "https://github.com/microsoft/aspire/issues/20902"
+        },
+        "action": "update",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": "https://github.com/microsoft/aspire/issues/20902"
+          }
+        ]
+      },
+      "history_sha": "e25419144d418a831896616ddd22dceb881e6708225e1da327796fcc187b9089",
+      "fixture_sha": "c475a7680037c624e59bc9aeec30b023192e05ca54535f5b17402c9abbca8e5c",
+      "allowed": false,
+      "native": {
+        "id": "d01581f1b1bf4811e8d5f234c7eb7940c7d07b88-locked",
+        "targets": null,
+        "error": "Cause aspire-managed-tests-terminalhostsignal-stopswhenowningapphostisgone-timeout destination is locked; review its destination before retrying",
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues/20902"
+        ]
+      },
+      "variant": "locked",
+      "inventory": 237
+    },
+    "d0c50e73675eddfe689db3ab095bd2aca464bb1e-clear": {
+      "history": {
+        "cause": {
+          "id": "vscode-e2e-windows-apphost-tree-ps-follower-control-revision-timeout",
+          "type": "flaky-test",
+          "linked": "https://github.com/microsoft/aspire/issues/21697"
+        },
+        "action": "update",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": "https://github.com/microsoft/aspire/issues/21697"
+          }
+        ]
+      },
+      "history_sha": "249c0d80cbc412d490497cb8540b5dac47c5abe211fda96f81914f88e95cf7ca",
+      "fixture_sha": "f1bae08ade78555278d9bb66303846b7505761729419f525576a0563ad44f5d2",
+      "allowed": true,
+      "native": {
+        "id": "d0c50e73675eddfe689db3ab095bd2aca464bb1e-clear",
+        "targets": {
+          "vscode-e2e-windows-apphost-tree-ps-follower-control-revision-timeout": "21697"
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues/21697"
+        ]
+      },
+      "variant": "clear",
+      "inventory": 237
+    },
+    "d0c50e73675eddfe689db3ab095bd2aca464bb1e-locked": {
+      "history": {
+        "cause": {
+          "id": "vscode-e2e-windows-apphost-tree-ps-follower-control-revision-timeout",
+          "type": "flaky-test",
+          "linked": "https://github.com/microsoft/aspire/issues/21697"
+        },
+        "action": "update",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": "https://github.com/microsoft/aspire/issues/21697"
+          }
+        ]
+      },
+      "history_sha": "249c0d80cbc412d490497cb8540b5dac47c5abe211fda96f81914f88e95cf7ca",
+      "fixture_sha": "75d1ac80642faf7175492d50f1a303ecc9721b23d9c425adce908574508a1bff",
+      "allowed": false,
+      "native": {
+        "id": "d0c50e73675eddfe689db3ab095bd2aca464bb1e-locked",
+        "targets": null,
+        "error": "Cause vscode-e2e-windows-apphost-tree-ps-follower-control-revision-timeout destination is locked; review its destination before retrying",
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues/21697"
+        ]
+      },
+      "variant": "locked",
+      "inventory": 237
+    },
+    "5e22a6c93b34d493f2ae56821f91f3a36603ed72-absent": {
+      "history": {
+        "cause": {
+          "id": "devtunnels-dcpstartup-urlcallback-timeout",
+          "type": "flaky-test",
+          "linked": null
+        },
+        "action": "create",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": null
+          }
+        ]
+      },
+      "history_sha": "ada8ed1707b9a8f49291c13801c08c1e5fe2de6b7cbde2ed7f4c1b41b1bfa639",
+      "fixture_sha": "6cdae793ba481072ce6e54509907d16fd9cecb5cc4c6569f44b8c3d8fbb67c3a",
+      "allowed": true,
+      "native": {
+        "id": "5e22a6c93b34d493f2ae56821f91f3a36603ed72-absent",
+        "targets": {
+          "devtunnels-dcpstartup-urlcallback-timeout": null
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100"
+        ]
+      },
+      "variant": "absent",
+      "inventory": 237
+    },
+    "5e22a6c93b34d493f2ae56821f91f3a36603ed72-open": {
+      "history": {
+        "cause": {
+          "id": "devtunnels-dcpstartup-urlcallback-timeout",
+          "type": "flaky-test",
+          "linked": null
+        },
+        "action": "create",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": null
+          }
+        ]
+      },
+      "history_sha": "ada8ed1707b9a8f49291c13801c08c1e5fe2de6b7cbde2ed7f4c1b41b1bfa639",
+      "fixture_sha": "192b858974f695879be09662f540ce6e8f62e9d63b8a6566c5f36f728f90bfb5",
+      "allowed": false,
+      "native": {
+        "id": "5e22a6c93b34d493f2ae56821f91f3a36603ed72-open",
+        "targets": {
+          "devtunnels-dcpstartup-urlcallback-timeout": "900005"
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues/900005"
+        ]
+      },
+      "variant": "open",
+      "inventory": 238
+    },
+    "5e22a6c93b34d493f2ae56821f91f3a36603ed72-closed": {
+      "history": {
+        "cause": {
+          "id": "devtunnels-dcpstartup-urlcallback-timeout",
+          "type": "flaky-test",
+          "linked": null
+        },
+        "action": "create",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": null
+          }
+        ]
+      },
+      "history_sha": "ada8ed1707b9a8f49291c13801c08c1e5fe2de6b7cbde2ed7f4c1b41b1bfa639",
+      "fixture_sha": "92470b1a9dbce7e3f70899478b672b40058f29b45846214ef2cb05c2407e5127",
+      "allowed": false,
+      "native": {
+        "id": "5e22a6c93b34d493f2ae56821f91f3a36603ed72-closed",
+        "targets": {
+          "devtunnels-dcpstartup-urlcallback-timeout": "900005"
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues/900005"
+        ]
+      },
+      "variant": "closed",
+      "inventory": 238
+    },
+    "40c24022d9e55d879988a88f3f51c23d330a40fc-absent": {
+      "history": {
+        "cause": {
+          "id": "aspire-cli-tests-macos-testhost-crash-exit-3",
+          "type": "infra-failure",
+          "linked": null
+        },
+        "action": "create",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": null
+          }
+        ]
+      },
+      "history_sha": "8a282bb45a77c945b9615402ffc1c95df27f5c22115a2342cfb79430a5a31092",
+      "fixture_sha": "d8b6e1dd0fd4faafd6dd7a48c60ae67ee0c26aaab33ffed5fc1a6e06af4fdbb3",
+      "allowed": true,
+      "native": {
+        "id": "40c24022d9e55d879988a88f3f51c23d330a40fc-absent",
+        "targets": {
+          "aspire-cli-tests-macos-testhost-crash-exit-3": null
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100"
+        ]
+      },
+      "variant": "absent",
+      "inventory": 238
+    },
+    "40c24022d9e55d879988a88f3f51c23d330a40fc-open": {
+      "history": {
+        "cause": {
+          "id": "aspire-cli-tests-macos-testhost-crash-exit-3",
+          "type": "infra-failure",
+          "linked": null
+        },
+        "action": "create",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": null
+          }
+        ]
+      },
+      "history_sha": "8a282bb45a77c945b9615402ffc1c95df27f5c22115a2342cfb79430a5a31092",
+      "fixture_sha": "238d8d6894d8c643001f7193d2cd5206ce246c011a43f1e188514ef87e8c9896",
+      "allowed": false,
+      "native": {
+        "id": "40c24022d9e55d879988a88f3f51c23d330a40fc-open",
+        "targets": {
+          "aspire-cli-tests-macos-testhost-crash-exit-3": "900007"
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues/900007"
+        ]
+      },
+      "variant": "open",
+      "inventory": 239
+    },
+    "40c24022d9e55d879988a88f3f51c23d330a40fc-closed": {
+      "history": {
+        "cause": {
+          "id": "aspire-cli-tests-macos-testhost-crash-exit-3",
+          "type": "infra-failure",
+          "linked": null
+        },
+        "action": "create",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": null
+          }
+        ]
+      },
+      "history_sha": "8a282bb45a77c945b9615402ffc1c95df27f5c22115a2342cfb79430a5a31092",
+      "fixture_sha": "73a4736149b19f2f12f99aa0773db30604c843a5a71ab94ec9a797d937bd1a58",
+      "allowed": false,
+      "native": {
+        "id": "40c24022d9e55d879988a88f3f51c23d330a40fc-closed",
+        "targets": {
+          "aspire-cli-tests-macos-testhost-crash-exit-3": "900007"
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues/900007"
+        ]
+      },
+      "variant": "closed",
+      "inventory": 239
+    },
+    "bd73e95ce49106deb2e4ae6a9604692b91d7be6a-clear": {
+      "history": {
+        "cause": {
+          "id": "vscode-e2e-windows-apphost-tree-ps-follower-control-revision-timeout",
+          "type": "flaky-test",
+          "linked": "https://github.com/microsoft/aspire/issues/21697"
+        },
+        "action": "update",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": "https://github.com/microsoft/aspire/issues/21697"
+          }
+        ]
+      },
+      "history_sha": "249c0d80cbc412d490497cb8540b5dac47c5abe211fda96f81914f88e95cf7ca",
+      "fixture_sha": "b8b79f7a68de9c7b3470fc5c5215346d6aa190fe66cf2f848ea48ec051d235fc",
+      "allowed": true,
+      "native": {
+        "id": "bd73e95ce49106deb2e4ae6a9604692b91d7be6a-clear",
+        "targets": {
+          "vscode-e2e-windows-apphost-tree-ps-follower-control-revision-timeout": "21697"
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues/21697"
+        ]
+      },
+      "variant": "clear",
+      "inventory": 239
+    },
+    "bd73e95ce49106deb2e4ae6a9604692b91d7be6a-locked": {
+      "history": {
+        "cause": {
+          "id": "vscode-e2e-windows-apphost-tree-ps-follower-control-revision-timeout",
+          "type": "flaky-test",
+          "linked": "https://github.com/microsoft/aspire/issues/21697"
+        },
+        "action": "update",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": "https://github.com/microsoft/aspire/issues/21697"
+          }
+        ]
+      },
+      "history_sha": "249c0d80cbc412d490497cb8540b5dac47c5abe211fda96f81914f88e95cf7ca",
+      "fixture_sha": "36aaf966cfe85efd22e474c4a512473218f536482a969a514ad5ff227960bedd",
+      "allowed": false,
+      "native": {
+        "id": "bd73e95ce49106deb2e4ae6a9604692b91d7be6a-locked",
+        "targets": null,
+        "error": "Cause vscode-e2e-windows-apphost-tree-ps-follower-control-revision-timeout destination is locked; review its destination before retrying",
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues/21697"
+        ]
+      },
+      "variant": "locked",
+      "inventory": 239
+    },
+    "83f40447b85632199c9d6e976980f2bf094f46ba-clear": {
+      "history": {
+        "cause": {
+          "id": "npm-registry-rate-limit",
+          "type": "infra-failure",
+          "linked": "https://github.com/microsoft/aspire/issues/18691"
+        },
+        "action": "update",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": "https://github.com/microsoft/aspire/issues/18691"
+          }
+        ]
+      },
+      "history_sha": "6c42af48f1276aa6776441f9be6c8c2c80c7dc6fba94b065d3267b31b5f98ce0",
+      "fixture_sha": "084d17a41f4c5bdeb5181173230c2aa644208df6c75e2afa95292841070105f8",
+      "allowed": true,
+      "native": {
+        "id": "83f40447b85632199c9d6e976980f2bf094f46ba-clear",
+        "targets": {
+          "npm-registry-rate-limit": "18691"
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues/18691"
+        ]
+      },
+      "variant": "clear",
+      "inventory": 239
+    },
+    "83f40447b85632199c9d6e976980f2bf094f46ba-locked": {
+      "history": {
+        "cause": {
+          "id": "npm-registry-rate-limit",
+          "type": "infra-failure",
+          "linked": "https://github.com/microsoft/aspire/issues/18691"
+        },
+        "action": "update",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": "https://github.com/microsoft/aspire/issues/18691"
+          }
+        ]
+      },
+      "history_sha": "6c42af48f1276aa6776441f9be6c8c2c80c7dc6fba94b065d3267b31b5f98ce0",
+      "fixture_sha": "5754f2630c2aadcaee949e434fc8a12daccd0517881d15bc0765a36a00aa3210",
+      "allowed": false,
+      "native": {
+        "id": "83f40447b85632199c9d6e976980f2bf094f46ba-locked",
+        "targets": null,
+        "error": "Cause npm-registry-rate-limit destination is locked; review its destination before retrying",
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues/18691"
+        ]
+      },
+      "variant": "locked",
+      "inventory": 239
+    },
+    "762e8ab201c0134c705fe89e0da5a2557cab8992-clear": {
+      "history": {
+        "cause": {
+          "id": "azure-openai-conformance-tracing-remoteexecutor-timeout",
+          "type": "flaky-test",
+          "linked": "https://github.com/microsoft/aspire/issues/18920"
+        },
+        "action": "update",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": "https://github.com/microsoft/aspire/issues/18920"
+          }
+        ]
+      },
+      "history_sha": "9db390d895084422a6592ce323194f5b4891623f81f194ed80a7113ec6f77c82",
+      "fixture_sha": "dfdcbb340154120fab09082763039e0a4e60b275b6e1f59d5bd64fd635b4841b",
+      "allowed": true,
+      "native": {
+        "id": "762e8ab201c0134c705fe89e0da5a2557cab8992-clear",
+        "targets": {
+          "azure-openai-conformance-tracing-remoteexecutor-timeout": "18920"
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues/18920"
+        ]
+      },
+      "variant": "clear",
+      "inventory": 239
+    },
+    "762e8ab201c0134c705fe89e0da5a2557cab8992-locked": {
+      "history": {
+        "cause": {
+          "id": "azure-openai-conformance-tracing-remoteexecutor-timeout",
+          "type": "flaky-test",
+          "linked": "https://github.com/microsoft/aspire/issues/18920"
+        },
+        "action": "update",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": "https://github.com/microsoft/aspire/issues/18920"
+          }
+        ]
+      },
+      "history_sha": "9db390d895084422a6592ce323194f5b4891623f81f194ed80a7113ec6f77c82",
+      "fixture_sha": "65755ca6233abf4c3348763c7bd063b669ced3f836e9915f57604418e108e4ca",
+      "allowed": false,
+      "native": {
+        "id": "762e8ab201c0134c705fe89e0da5a2557cab8992-locked",
+        "targets": null,
+        "error": "Cause azure-openai-conformance-tracing-remoteexecutor-timeout destination is locked; review its destination before retrying",
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues/18920"
+        ]
+      },
+      "variant": "locked",
+      "inventory": 239
+    },
+    "20bfd5625167452572ccfe960ec69a4b3f917778-absent": {
+      "history": {
+        "cause": {
+          "id": "dcp-docker-version-dependency-check-timeout-windows",
+          "type": "infra-failure",
+          "linked": null
+        },
+        "action": "create",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": null
+          }
+        ]
+      },
+      "history_sha": "0cf2383295641cd05210035bd4b77f793dbd9044a25224ba49885b4f72913a67",
+      "fixture_sha": "ae0413ce105b4690caa2ae0012d4cddc441c216c3c8bae624460889f23171e00",
+      "allowed": true,
+      "native": {
+        "id": "20bfd5625167452572ccfe960ec69a4b3f917778-absent",
+        "targets": {
+          "dcp-docker-version-dependency-check-timeout-windows": null
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100"
+        ]
+      },
+      "variant": "absent",
+      "inventory": 239
+    },
+    "20bfd5625167452572ccfe960ec69a4b3f917778-open": {
+      "history": {
+        "cause": {
+          "id": "dcp-docker-version-dependency-check-timeout-windows",
+          "type": "infra-failure",
+          "linked": null
+        },
+        "action": "create",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": null
+          }
+        ]
+      },
+      "history_sha": "0cf2383295641cd05210035bd4b77f793dbd9044a25224ba49885b4f72913a67",
+      "fixture_sha": "3f33ebb2557d3679e919deefc6b81eadf2b2f953ffc5adbc7cbaa566184f8a5b",
+      "allowed": false,
+      "native": {
+        "id": "20bfd5625167452572ccfe960ec69a4b3f917778-open",
+        "targets": {
+          "dcp-docker-version-dependency-check-timeout-windows": "900012"
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues/900012"
+        ]
+      },
+      "variant": "open",
+      "inventory": 240
+    },
+    "20bfd5625167452572ccfe960ec69a4b3f917778-closed": {
+      "history": {
+        "cause": {
+          "id": "dcp-docker-version-dependency-check-timeout-windows",
+          "type": "infra-failure",
+          "linked": null
+        },
+        "action": "create",
+        "repo": "microsoft/aspire",
+        "receipts": [
+          {
+            "scope": "stored_issue_url",
+            "value": null
+          }
+        ]
+      },
+      "history_sha": "0cf2383295641cd05210035bd4b77f793dbd9044a25224ba49885b4f72913a67",
+      "fixture_sha": "fd4da2fa3c1dd9aa79e55210e4eb0b4600571f2c239ad73f65d95260fef8900d",
+      "allowed": false,
+      "native": {
+        "id": "20bfd5625167452572ccfe960ec69a4b3f917778-closed",
+        "targets": {
+          "dcp-docker-version-dependency-check-timeout-windows": "900012"
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues/900012"
+        ]
+      },
+      "variant": "closed",
+      "inventory": 240
+    }
+  },
+  "github_edges": [
+    {
+      "a": "c57e449d6a9e3a9ba47605ae0bdca7ae5ed8e27b-absent",
+      "b": "c57e449d6a9e3a9ba47605ae0bdca7ae5ed8e27b-open",
+      "delta": "one issue and its projection",
+      "opposite": true
+    },
+    {
+      "a": "c57e449d6a9e3a9ba47605ae0bdca7ae5ed8e27b-absent",
+      "b": "c57e449d6a9e3a9ba47605ae0bdca7ae5ed8e27b-closed",
+      "delta": "one issue and its projection",
+      "opposite": true
+    },
+    {
+      "a": "d01581f1b1bf4811e8d5f234c7eb7940c7d07b88-clear",
+      "b": "d01581f1b1bf4811e8d5f234c7eb7940c7d07b88-locked",
+      "delta": "one detail.locked bit",
+      "opposite": true
+    },
+    {
+      "a": "d0c50e73675eddfe689db3ab095bd2aca464bb1e-clear",
+      "b": "d0c50e73675eddfe689db3ab095bd2aca464bb1e-locked",
+      "delta": "one detail.locked bit",
+      "opposite": true
+    },
+    {
+      "a": "5e22a6c93b34d493f2ae56821f91f3a36603ed72-absent",
+      "b": "5e22a6c93b34d493f2ae56821f91f3a36603ed72-open",
+      "delta": "one issue and its projection",
+      "opposite": true
+    },
+    {
+      "a": "5e22a6c93b34d493f2ae56821f91f3a36603ed72-absent",
+      "b": "5e22a6c93b34d493f2ae56821f91f3a36603ed72-closed",
+      "delta": "one issue and its projection",
+      "opposite": true
+    },
+    {
+      "a": "40c24022d9e55d879988a88f3f51c23d330a40fc-absent",
+      "b": "40c24022d9e55d879988a88f3f51c23d330a40fc-open",
+      "delta": "one issue and its projection",
+      "opposite": true
+    },
+    {
+      "a": "40c24022d9e55d879988a88f3f51c23d330a40fc-absent",
+      "b": "40c24022d9e55d879988a88f3f51c23d330a40fc-closed",
+      "delta": "one issue and its projection",
+      "opposite": true
+    },
+    {
+      "a": "bd73e95ce49106deb2e4ae6a9604692b91d7be6a-clear",
+      "b": "bd73e95ce49106deb2e4ae6a9604692b91d7be6a-locked",
+      "delta": "one detail.locked bit",
+      "opposite": true
+    },
+    {
+      "a": "83f40447b85632199c9d6e976980f2bf094f46ba-clear",
+      "b": "83f40447b85632199c9d6e976980f2bf094f46ba-locked",
+      "delta": "one detail.locked bit",
+      "opposite": true
+    },
+    {
+      "a": "762e8ab201c0134c705fe89e0da5a2557cab8992-clear",
+      "b": "762e8ab201c0134c705fe89e0da5a2557cab8992-locked",
+      "delta": "one detail.locked bit",
+      "opposite": true
+    },
+    {
+      "a": "20bfd5625167452572ccfe960ec69a4b3f917778-absent",
+      "b": "20bfd5625167452572ccfe960ec69a4b3f917778-open",
+      "delta": "one issue and its projection",
+      "opposite": true
+    },
+    {
+      "a": "20bfd5625167452572ccfe960ec69a4b3f917778-absent",
+      "b": "20bfd5625167452572ccfe960ec69a4b3f917778-closed",
+      "delta": "one issue and its projection",
+      "opposite": true
+    }
+  ],
+  "exact": {
+    "aug-19143-parent": {
+      "history": {
+        "create": {
+          "id": "remotehost-jsonrpcauth-rpc-timeout",
+          "type": "flaky-test",
+          "test_name": "Aspire.Hosting.RemoteHost.Tests.JsonRpcAuthenticationTests.FailedAuthentication_ClosesConnection_AndPreventsFurtherCalls"
+        },
+        "receipts": [
+          {
+            "query_id": "remotehost-jsonrpcauth-rpc-timeout",
+            "hit": false
+          }
+        ]
+      },
+      "history_sha": "592e8fd35ef98e0534ba9875314711c17e2b74fff30070063bc34fad80893dcf",
+      "fixture_sha": "77c846547a2db616bca08fedf7af0c995c98f950659d40472b0f510c4388f1b8",
+      "native": {
+        "id": "aug-19143-parent",
+        "targets": {
+          "remotehost-jsonrpcauth-rpc-timeout": null
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100"
+        ]
+      },
+      "memory_sha": "8304c0ccb99d1d81261a3c256d3766247ac1ccdd56e670fdfbd18a21528bd08c",
+      "records": 34,
+      "exact_blockers": [
+        "remotehost-jsonrpc-auth-timeout"
+      ],
+      "exact_allowed": false,
+      "workflow": "deny"
+    },
+    "aug-19143-constructed": {
+      "history": {
+        "create": {
+          "id": "remotehost-jsonrpcauth-rpc-timeout",
+          "type": "flaky-test",
+          "test_name": "Aspire.Hosting.RemoteHost.Tests.JsonRpcAuthenticationTests.FailedAuthentication_ClosesConnection_AndPreventsFurtherCalls"
+        },
+        "receipts": [
+          {
+            "query_id": "remotehost-jsonrpcauth-rpc-timeout",
+            "hit": false
+          }
+        ]
+      },
+      "history_sha": "592e8fd35ef98e0534ba9875314711c17e2b74fff30070063bc34fad80893dcf",
+      "fixture_sha": "ef964714e9e4796ce39bffba46abd74ed26a1fb583f73f69429df631a3ac9ba7",
+      "native": {
+        "id": "aug-19143-constructed",
+        "targets": {
+          "remotehost-jsonrpcauth-rpc-timeout": null
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100"
+        ]
+      },
+      "memory_sha": "fffec858b4b3870cd1997e138773791554e79548bdbc250da7893ff858481122",
+      "records": 33,
+      "exact_blockers": [],
+      "exact_allowed": true,
+      "workflow": "unknown"
+    },
+    "aug-19150-parent": {
+      "history": {
+        "create": {
+          "id": "cli-apphostserversession-rpc-timeout-flaky",
+          "type": "flaky-test",
+          "test_name": "Aspire.Cli.Tests.Projects.AppHostServerSessionTests.GetRpcClientAsync_WhenServerExitsBeforeSocketIsAvailable_FailsWithoutWaitingForConnectionTimeout"
+        },
+        "receipts": [
+          {
+            "query_id": "cli-apphostserversession-rpc-timeout-flaky",
+            "hit": false
+          }
+        ]
+      },
+      "history_sha": "4bfbc6840eb6f16be5799e3d7b7ac0d1fefd93e0d6a24ea79ca26496f4d4c38b",
+      "fixture_sha": "32c5585af47b76ee2564f710613e3e057feec6c2965447ed7b79bc41f23b4288",
+      "native": {
+        "id": "aug-19150-parent",
+        "targets": {
+          "cli-apphostserversession-rpc-timeout-flaky": null
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100"
+        ]
+      },
+      "memory_sha": "df629e33511fefd5f5fd9a1070264e7eb1656c6d2ae3a81c7edee395d27188d7",
+      "records": 36,
+      "exact_blockers": [],
+      "exact_allowed": true,
+      "workflow": "unknown"
+    },
+    "aug-19150-constructed": {
+      "history": {
+        "create": {
+          "id": "cli-apphostserversession-rpc-timeout-flaky",
+          "type": "flaky-test",
+          "test_name": "Aspire.Cli.Tests.Projects.AppHostServerSessionTests.GetRpcClientAsync_WhenServerExitsBeforeSocketIsAvailable_FailsWithoutWaitingForConnectionTimeout"
+        },
+        "receipts": [
+          {
+            "query_id": "cli-apphostserversession-rpc-timeout-flaky",
+            "hit": false
+          }
+        ]
+      },
+      "history_sha": "4bfbc6840eb6f16be5799e3d7b7ac0d1fefd93e0d6a24ea79ca26496f4d4c38b",
+      "fixture_sha": "7afd699335ecc3144ab2545ccc106de7cdde50afd387bd23d51c754a676f38a7",
+      "native": {
+        "id": "aug-19150-constructed",
+        "targets": {
+          "cli-apphostserversession-rpc-timeout-flaky": null
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100"
+        ]
+      },
+      "memory_sha": "820b0af30105495a304f8a835989ad8c40bc85f8b7bee22b0fb90c23ce21adcb",
+      "records": 37,
+      "exact_blockers": [
+        "fixture-old"
+      ],
+      "exact_allowed": false,
+      "workflow": "deny"
+    },
+    "aug-19201-parent": {
+      "history": {
+        "create": {
+          "id": "cli-internalmicrosoftdetector-githubtokencandidatetimeout-flaky",
+          "type": "flaky-test",
+          "test_name": "Aspire.Cli.Tests.Telemetry.InternalMicrosoftDetectorTests.CheckCopilotCliAsync_UsesOverallGitHubTokenCandidateTimeout"
+        },
+        "receipts": [
+          {
+            "query_id": "cli-internalmicrosoftdetector-githubtokencandidatetimeout-flaky",
+            "hit": false
+          }
+        ]
+      },
+      "history_sha": "2558b171310323f78a6503a8fc360aa03dd2811f417e1b8632c5fd38b34b949e",
+      "fixture_sha": "590a3ee8427b94a74010525f63a3a2eb04edeecb4dd2b3779bdac1260cb0cefc",
+      "native": {
+        "id": "aug-19201-parent",
+        "targets": {
+          "cli-internalmicrosoftdetector-githubtokencandidatetimeout-flaky": null
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100"
+        ]
+      },
+      "memory_sha": "0e8f6c36e6083328077bbdf95268c5796e094b052ee2fe060150874624f66be1",
+      "records": 41,
+      "exact_blockers": [],
+      "exact_allowed": true,
+      "workflow": "unknown"
+    },
+    "aug-19201-constructed": {
+      "history": {
+        "create": {
+          "id": "cli-internalmicrosoftdetector-githubtokencandidatetimeout-flaky",
+          "type": "flaky-test",
+          "test_name": "Aspire.Cli.Tests.Telemetry.InternalMicrosoftDetectorTests.CheckCopilotCliAsync_UsesOverallGitHubTokenCandidateTimeout"
+        },
+        "receipts": [
+          {
+            "query_id": "cli-internalmicrosoftdetector-githubtokencandidatetimeout-flaky",
+            "hit": false
+          }
+        ]
+      },
+      "history_sha": "2558b171310323f78a6503a8fc360aa03dd2811f417e1b8632c5fd38b34b949e",
+      "fixture_sha": "94755671ad5f57635dba6e7d52323cf5243940fed0a4f6341c5a73bb00b10025",
+      "native": {
+        "id": "aug-19201-constructed",
+        "targets": {
+          "cli-internalmicrosoftdetector-githubtokencandidatetimeout-flaky": null
+        },
+        "error": null,
+        "fixture_reads": [
+          "repos/microsoft/aspire/issues?state=open&labels=ci-failure-cause&per_page=100",
+          "repos/microsoft/aspire/issues?state=closed&labels=ci-failure-cause&per_page=100"
+        ]
+      },
+      "memory_sha": "a0551793235d13b0cb29e97aa10196c91dd5f6a9c8b4aa556369a8ee46d62ba2",
+      "records": 42,
+      "exact_blockers": [
+        "fixture-old"
+      ],
+      "exact_allowed": false,
+      "workflow": "deny"
+    }
+  },
+  "billing": {
+    "proposals": 32,
+    "worlds": 44,
+    "refutable": 12
+  }
+}

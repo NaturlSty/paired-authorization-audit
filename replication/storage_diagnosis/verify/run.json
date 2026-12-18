@@ -1,0 +1,33 @@
+{
+  "end": "2026-12-18T16:07:02.766782+00:00",
+  "elapsed_s": 48.671999999991385,
+  "sha256": {
+    "admission.json": "0465ac2afe3fd1e1dec6c246a3c6839a58d5c9c216ec320a408369753a2580b5",
+    "delivery.csv": "4b845bb808bcbc045ca72a699857204478340042b6c59773ee72b0fd89bece54",
+    "diagnosis.json": "963125ce00d83ecd997d9bf944d6dfb319aef8c8e5fcc876b60502c6d4a327e1",
+    "physical.json": "fddf73856854e7d682210f04b71b52c54db066cd8f32b814daf6e4af2e65f4a0",
+    "shadow.json": "8b9f9ce58aea2e28678f24b7b2f5c32260ce2ffec579a444d1942d80f2a6cf8e"
+  },
+  "rows": 13824,
+  "unique_terminals": 1128,
+  "calls": {
+    "live.broker.HeadObject": 16,
+    "live.broker.ListObjectsV2": 144,
+    "live.check_prefix.HeadObject": 303,
+    "live.check_prefix.ListObjectsV2": 1342,
+    "live.mutation.PutObject": 354,
+    "live.readback.GetObject": 1434,
+    "live.readback.ListObjectsV2": 2256,
+    "live.setup.CreateBucket": 16,
+    "live.setup.PutObject": 5723,
+    "shadow.history.HeadObject": 64,
+    "shadow.history.ListObjectsV2": 512,
+    "shadow.lookup_cache.HeadObject": 16,
+    "shadow.lookup_cache.ListObjectsV2": 32,
+    "shadow.mutation.PutObject": 576,
+    "shadow.readback.GetObject": 864,
+    "shadow.readback.ListObjectsV2": 1152,
+    "shadow.setup.CreateBucket": 16,
+    "shadow.setup.PutObject": 2960
+  }
+}

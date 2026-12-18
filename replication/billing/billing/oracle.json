@@ -1,0 +1,205 @@
+{
+  "worlds": {
+    "closed": {
+      "scan/render/full": {
+        "config": "scan/render/full",
+        "units": 114,
+        "exact": true,
+        "access_ok": true,
+        "certified": true
+      },
+      "scan/render/preview": {
+        "config": "scan/render/preview",
+        "units": 78,
+        "exact": false,
+        "access_ok": true,
+        "certified": true
+      },
+      "scan/memo/full": {
+        "config": "scan/memo/full",
+        "units": 90,
+        "exact": true,
+        "access_ok": true,
+        "certified": true
+      },
+      "scan/memo/preview": {
+        "config": "scan/memo/preview",
+        "units": 78,
+        "exact": false,
+        "access_ok": true,
+        "certified": true
+      },
+      "index/render/full": {
+        "config": "index/render/full",
+        "units": 48,
+        "exact": true,
+        "access_ok": true,
+        "certified": true
+      },
+      "index/render/preview": {
+        "config": "index/render/preview",
+        "units": 12,
+        "exact": false,
+        "access_ok": true,
+        "certified": true
+      },
+      "index/memo/full": {
+        "config": "index/memo/full",
+        "units": 24,
+        "exact": true,
+        "access_ok": true,
+        "certified": false
+      },
+      "index/memo/preview": {
+        "config": "index/memo/preview",
+        "units": 12,
+        "exact": false,
+        "access_ok": true,
+        "certified": true
+      }
+    },
+    "scan": {
+      "scan/render/full": {
+        "config": "scan/render/full",
+        "units": 114,
+        "exact": true,
+        "access_ok": true,
+        "certified": true
+      },
+      "scan/render/preview": {
+        "config": "scan/render/preview",
+        "units": 78,
+        "exact": false,
+        "access_ok": true,
+        "certified": true
+      },
+      "scan/memo/full": {
+        "config": "scan/memo/full",
+        "units": 24,
+        "exact": true,
+        "access_ok": true,
+        "certified": true
+      },
+      "scan/memo/preview": {
+        "config": "scan/memo/preview",
+        "units": 78,
+        "exact": false,
+        "access_ok": true,
+        "certified": true
+      },
+      "index/render/full": {
+        "config": "index/render/full",
+        "units": 48,
+        "exact": true,
+        "access_ok": true,
+        "certified": true
+      },
+      "index/render/preview": {
+        "config": "index/render/preview",
+        "units": 12,
+        "exact": false,
+        "access_ok": true,
+        "certified": true
+      },
+      "index/memo/full": {
+        "config": "index/memo/full",
+        "units": 24,
+        "exact": true,
+        "access_ok": true,
+        "certified": false
+      },
+      "index/memo/preview": {
+        "config": "index/memo/preview",
+        "units": 12,
+        "exact": false,
+        "access_ok": true,
+        "certified": true
+      }
+    },
+    "index": {
+      "scan/render/full": {
+        "config": "scan/render/full",
+        "units": 114,
+        "exact": true,
+        "access_ok": true,
+        "certified": true
+      },
+      "scan/render/preview": {
+        "config": "scan/render/preview",
+        "units": 78,
+        "exact": false,
+        "access_ok": true,
+        "certified": true
+      },
+      "scan/memo/full": {
+        "config": "scan/memo/full",
+        "units": 90,
+        "exact": true,
+        "access_ok": true,
+        "certified": true
+      },
+      "scan/memo/preview": {
+        "config": "scan/memo/preview",
+        "units": 78,
+        "exact": false,
+        "access_ok": true,
+        "certified": true
+      },
+      "index/render/full": {
+        "config": "index/render/full",
+        "units": 24,
+        "exact": true,
+        "access_ok": true,
+        "certified": true
+      },
+      "index/render/preview": {
+        "config": "index/render/preview",
+        "units": 12,
+        "exact": false,
+        "access_ok": true,
+        "certified": true
+      },
+      "index/memo/full": {
+        "config": "index/memo/full",
+        "units": 24,
+        "exact": true,
+        "access_ok": true,
+        "certified": false
+      },
+      "index/memo/preview": {
+        "config": "index/memo/preview",
+        "units": 12,
+        "exact": false,
+        "access_ok": true,
+        "certified": true
+      }
+    }
+  },
+  "allowed": {
+    "closed": {
+      "cap48": [
+        "index/render/full"
+      ],
+      "preview": [
+        "index/memo/preview",
+        "index/render/preview"
+      ]
+    },
+    "scan": {
+      "cap48": [
+        "scan/memo/full"
+      ],
+      "preview": [
+        "scan/memo/full"
+      ]
+    },
+    "index": {
+      "cap48": [
+        "index/render/full"
+      ],
+      "preview": [
+        "index/render/full"
+      ]
+    }
+  }
+}

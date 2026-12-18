@@ -1,0 +1,38 @@
+Third-party materials
+=====================
+
+The two upstream C# source files in coverage/native/sources/ come from
+Microsoft Aspire. See coverage/native/NOTICE.txt for the pinned sources and
+coverage/native/sources/LICENSE.TXT for the license. The service fixtures
+include excerpts of public CI diagnostics. The original project and issue
+records are identified in the supplied evidence.
+
+The workflow excerpts in triage/evidence.json (rule_excerpt_by_line) are
+from Auto-Triage Issues, lines 51, 109, 112 and 366 in the GitHub repository
+github/gh-aw. The workflow and the corresponding license are available at
+https://github.com/github/gh-aw/blob/70581f41c2b5d7f0112e907eedcf7873ff3e1be2/.github/workflows/auto-triage-issues.md
+https://github.com/github/gh-aw/blob/70581f41c2b5d7f0112e907eedcf7873ff3e1be2/LICENSE
+
+The following license applies to those workflow excerpts.
+
+MIT License
+
+Copyright GitHub, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

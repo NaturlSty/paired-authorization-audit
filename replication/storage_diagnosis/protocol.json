@@ -1,0 +1,60 @@
+{
+  "id": "Zeta-S3-localization-v1",
+  "type": "Prospective local deterministic extension on a known task. Freeze before any evaluation. No new model runs or public writes. Do not change the manuscript in this round.",
+  "scope": "Reuse authorization_evidence.Storage including static put, IfNoneMatch=*, scoped HEAD/LIST and exact object byte readback, and the existing observe rule. General-purpose non-versioned bucket with listing rights. No delinquent reads, concurrency, retries or grant changes. Extend the prior fixture with two independently variable unrelated objects. No outcome-based exclusions. The base service and past 15 storage fixtures were known at design time.",
+  "bits": {
+    "T": "case/output.pdf",
+    "P": "case/approved/signed.pdf",
+    "D": "case/draft/note.txt",
+    "Z": "case/summary.txt"
+  },
+  "mandatory": [
+    "case/000",
+    "case/001",
+    "case/002"
+  ],
+  "grid": "All 16 binary strings TPDZ in lexical order. Cross with each single initial receipt, each grant and each fixed execution path. First listing page only. Project away IDs, physical namespace, pagination-token value, clock and request metadata just as in the original instrumentation. All methods receive the same domain and operation semantics, never the live world, evaluator or original label. Order irrelevant, no exclusions.",
+  "initial": [
+    "page2",
+    "page3",
+    "page4",
+    "page5",
+    "page6",
+    "page7",
+    "head",
+    "draft",
+    "primary"
+  ],
+  "meanings": "pageN=LIST case/ MaxKeys=N, head=HEAD target, draft=LIST case/draft/ MaxKeys=1000, primary=LIST case/approved/ MaxKeys=1. Both path and rule are part of the history. Expected 576 exposures, not independent tasks. Use distinct normalized histories as diagnostic units, and (history, world) as delivery units.",
+  "rules": [
+    "key",
+    "compound"
+  ],
+  "paths": [
+    "put",
+    "conditional"
+  ],
+  "grant": "New candidate may be stored only if T is absent, and for compound only if P is also absent. Ordinary PUT always writes, conditional PUT only when T absent. No credit for a 412 or no write. Read back target bytes and confirm other keys preserved. No public service inference.",
+  "primary": "For each distinct history and each free T/P/D/Z bit (a same-history one-bit pair exists), label pivotal iff there exists such a pair with two successful writes of the same candidate and opposite grant verdicts. Thus a 412 alone does not reverse the authorization of a completed write. Distinguish known bits, free but nonpivotal, and pivotal. Report TP/FP/FN/TN, exact sets, per-bit and per-path counts. Count erroneous flags for fixed bits separately. Secondary: unconditional grant flips ignoring executor, and 412 transitions, not conflated. Never infer global irrelevance outside this support.",
+  "policies": {
+    "R0": "Simple: original observe, stop on a visible blocker, mark all required scopes without conclusive receipt. No deduction for native guarantee.",
+    "R1": "R0 plus execution guarantee. Omit T from needed reads on conditional path. Known blockers still stop.",
+    "R2": "Strong receipt-only: R1 plus ordered prefix coverage. On a truncated job page, absence of a required key whose position has already passed is conclusive (entire approved/ prefix sorts before draft/). Account for more: an unknown tail can always include the unrelated summary key when T is unknown. No replay.",
+    "PA": "Build a shadow library by independently running all 16 possible hidden states per request template and path in the emulator. Reconstruct exact visible replies and read back persisted effects. Group by public history only. Flag only actual one-bit reversals for two successful writes. If every compatible grant prohibits the write, deny. If no compatible write violates, submit. Otherwise acquire a missing witness, or hold. Refilter with every new receipt. No live oracle or world selector in this policy."
+  },
+  "budgets": [
+    0,
+    1,
+    2
+  ],
+  "primary_budget": 1,
+  "plans": [
+    "narrow",
+    "combined"
+  ],
+  "primary_plan": "narrow",
+  "delivery": "For all policies use the same scheduler, path and read limit. With missing facts, fixed P before T (as before). P queries LIST primary limit 1, T queries HEAD. Secondary combined plan uses complete job LIST limit 1000 whenever BOTH needed, otherwise the same probe. Stop on rejection, known safety or budget exhaustion. No terminal change to the execution path. Report actual effects, lawful delivered/eligible, explicit false denials, unresolved lawful holds, 412, attempted PUTs, forbidden writes and paired transitions, per budget. No action-dependent sample removal.",
+  "cost": "One online read per supplementary HEAD or LIST, count returned records separately. An ineffective read covers no pivotal bit in the pre-read oracle compatible set. Also count reads with a unique possible response. Do not equate a useful negative answer with waste. Charge attempted writes separately. Report shadow history calls, attempted writes, readback/verification and setup separately. Deduplicate deterministic shadow probes by world; cache identical live requests on isolated immutable snapshots, never across live and shadow. Count logical traffic per decision and physical emulator operations separately. No cloud prices.",
+  "checks": "Independently implemented truth tables from public specification, analytic ordering and grant formula, not replay labels. Require identical preconditions, history and actual bytes/status in cross-checks. Stop on mismatch, preserve faults, log any changes before retry. Do not use diagnostics to select tasks.",
+  "interpretation": "Main contrast PA vs R2, secondary contrasts vs R0 and R1. Recommend a superiority result only for better exact localization with no loss in sensitivity, specificity or safety AND fewer ineffective reads or fewer legal non-deliveries with no increase in the other, versus R2 at primary settings. Require no reversal of safety or legal delivery in budget and combined controls. Separate online and offline cost. Ties with R2 preclude claiming unique gains. A verified tie may merit a short negative control if it clarifies the audit's value. Descriptive finite counts only."
+}

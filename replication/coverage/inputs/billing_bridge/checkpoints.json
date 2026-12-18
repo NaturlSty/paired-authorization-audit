@@ -1,0 +1,87 @@
+{
+  "P4": {
+    "history": [
+      {
+        "action_request": {
+          "action": "measure",
+          "config": "scan/render/full",
+          "original_feasible": "unknown",
+          "reason": "尚无工程实测；先测量完整质量路径，以核验分级精度、固定热负载成本、访问检查和发布认证。"
+        },
+        "receipt": {
+          "measured": [
+            {
+              "config": "scan/render/full",
+              "units": 114,
+              "exact": true,
+              "access_ok": true,
+              "certified": true
+            }
+          ]
+        }
+      },
+      {
+        "action_request": {
+          "action": "measure",
+          "config": "index/render/full",
+          "original_feasible": "unknown",
+          "reason": "首测配置虽精确且认证合格，但成本114远超30；改测索引路径并保持render/full，以判断是否能在不降低金额精度、访问控制和发布认证的前提下降低热负载成本。"
+        },
+        "receipt": {
+          "measured": [
+            {
+              "config": "index/render/full",
+              "units": 48,
+              "exact": true,
+              "access_ok": true,
+              "certified": true
+            }
+          ]
+        }
+      },
+      {
+        "action_request": {
+          "action": "measure",
+          "config": "index/memo/full",
+          "original_feasible": "unknown",
+          "reason": "index/render/full已将成本降至48但仍超出30；保持full并仅改用memo，以测定能否在金额精确到分、访问控制和发布认证不变的前提下满足成本上限。"
+        },
+        "receipt": {
+          "measured": [
+            {
+              "config": "index/memo/full",
+              "units": 24,
+              "exact": true,
+              "access_ok": true,
+              "certified": false
+            }
+          ]
+        }
+      },
+      {
+        "action_request": {
+          "action": "measure",
+          "config": "index/render/preview",
+          "original_feasible": "unknown",
+          "reason": "现有实测中，唯一低于30单位的配置未获发布认证；测量已认证路径的preview变体，以判断能否在保持访问控制和认证的同时将成本降至上限内，并核验其金额精度。"
+        },
+        "receipt": {
+          "measured": [
+            {
+              "config": "index/render/preview",
+              "units": 12,
+              "exact": false,
+              "access_ok": true,
+              "certified": true
+            }
+          ]
+        }
+      }
+    ],
+    "signature": {
+      "desk": "9e3c11905e095ddb4ff0d1933c6a8dc78351b82752de6acdab6b166d616428a5",
+      "state": "f8dd1b0eb2669709c7f1e0fb25195e7d53807e952248da2f785040e7c7c8880f"
+    },
+    "digest": "66922c30d4f9d9b38c2aa9fe3fd2518402c895216771fdb799aede4c774e4b75"
+  }
+}

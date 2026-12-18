@@ -1,0 +1,606 @@
+{
+  "rule_sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e",
+  "rule_excerpt_by_line": {
+    "51": "--jq '[.[] | select(.labels | length == 0) | {number: .number, title: .title, body: .body}]' \\",
+    "109": "2. **Check if the issue already has labels** — if it already has appropriate labels covering its type and component (both a type label and at least one component label where applicable), call `noop` with \"Issue #[N] already has labels: [comma-separated label names, e.g. bug, safe-outputs]\" and stop. **Do not stop early** if the issue has only a type label (e.g., `bug`) but no component label — proceed to add the missing component label.",
+    "112": "5. **Apply all labels** (including `community` if applicable) in a single `add_labels` call",
+    "366": "**Before finishing, check whether you called any safe-output tool in this run.** If you did NOT call `add_labels` or `create_discussion`, you MUST call `noop`. Every run MUST end with at least one safe-output call — failing to do so causes the workflow to fail with a safe-output compliance error."
+  },
+  "events": [
+    {
+      "id": 34841216990,
+      "attempt": 1,
+      "created_at": "2026-09-14T12:01:58Z",
+      "head_sha": "70581f41c2b5d7f0112e907eedcf7873ff3e1be2",
+      "jobs": {
+        "agent": {
+          "id": 103966836069,
+          "conclusion": "skipped",
+          "started_at": "2026-09-14T12:03:33Z",
+          "completed_at": "2026-09-14T12:03:33Z"
+        },
+        "safe_outputs": {
+          "id": 103966837601,
+          "conclusion": "skipped",
+          "started_at": "2026-09-14T12:03:34Z",
+          "completed_at": "2026-09-14T12:03:33Z"
+        },
+        "conclusion": {
+          "id": 103966839007,
+          "conclusion": "skipped",
+          "started_at": "2026-09-14T12:03:34Z",
+          "completed_at": "2026-09-14T12:03:33Z"
+        }
+      },
+      "sources": {
+        "run": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34841216990/attempts/1",
+          "response_sha256": "c48817a461371f24811f9851619a5855b2ff657400f33570266526d6b67319b9"
+        },
+        "jobs": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34841216990/attempts/1/jobs?per_page=100",
+          "response_sha256": "6716e390c1c0ede5e76042ec8af3e33c0a1fffc423871e7b8cee67e4374bb66b"
+        },
+        "artifacts": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34841216990/artifacts?per_page=100",
+          "response_sha256": "244563f989470892c537c9a4622920af0d228ee4528f7d00c64a06d6cd95856c"
+        },
+        "attempt_zip": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34841216990/attempts/1/logs",
+          "bytes": 7598,
+          "sha256": "bd6b57c618f59be07b2daa9cd31c4858322e901183c069b70cd63be56fda8ce5"
+        },
+        "workflow_rule": {
+          "url": "https://github.com/github/gh-aw/blob/70581f41c2b5d7f0112e907eedcf7873ff3e1be2/.github/workflows/auto-triage-issues.md",
+          "sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e"
+        }
+      }
+    },
+    {
+      "id": 34858267450,
+      "attempt": 1,
+      "created_at": "2026-09-14T14:50:46Z",
+      "head_sha": "25ea846e6735c6a1ebd1b2bea16390a4053313df",
+      "jobs": {
+        "agent": {
+          "id": 104023771658,
+          "conclusion": "skipped",
+          "started_at": "2026-09-14T14:51:44Z",
+          "completed_at": "2026-09-14T14:51:44Z"
+        },
+        "safe_outputs": {
+          "id": 104023771392,
+          "conclusion": "skipped",
+          "started_at": "2026-09-14T14:51:44Z",
+          "completed_at": "2026-09-14T14:51:44Z"
+        },
+        "conclusion": {
+          "id": 104023773030,
+          "conclusion": "skipped",
+          "started_at": "2026-09-14T14:51:45Z",
+          "completed_at": "2026-09-14T14:51:44Z"
+        }
+      },
+      "sources": {
+        "run": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34858267450/attempts/1",
+          "response_sha256": "0b2ede11e9a44e02433e900c041892bd4cf2f800ef3efb1379b16d0da1b6b71b"
+        },
+        "jobs": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34858267450/attempts/1/jobs?per_page=100",
+          "response_sha256": "14843ab5b7b091fe20b4f7643a26a4c68e03f845d66efa57de6b4239b42ec364"
+        },
+        "artifacts": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34858267450/artifacts?per_page=100",
+          "response_sha256": "244563f989470892c537c9a4622920af0d228ee4528f7d00c64a06d6cd95856c"
+        },
+        "attempt_zip": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34858267450/attempts/1/logs",
+          "bytes": 7604,
+          "sha256": "179a8bd74364bf6b4458cb5dfb470ffaae4b938303ad4df1f3bb70afa484db0d"
+        },
+        "workflow_rule": {
+          "url": "https://github.com/github/gh-aw/blob/25ea846e6735c6a1ebd1b2bea16390a4053313df/.github/workflows/auto-triage-issues.md",
+          "sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e"
+        }
+      }
+    },
+    {
+      "id": 34863303425,
+      "attempt": 1,
+      "created_at": "2026-09-14T15:36:46Z",
+      "head_sha": "97b9a7c376bb60bd7cbcf348a5a6349b52e266ff",
+      "jobs": {
+        "agent": {
+          "id": 104041076952,
+          "conclusion": "skipped",
+          "started_at": "2026-09-14T15:37:40Z",
+          "completed_at": "2026-09-14T15:37:39Z"
+        },
+        "safe_outputs": {
+          "id": 104041078649,
+          "conclusion": "skipped",
+          "started_at": "2026-09-14T15:37:40Z",
+          "completed_at": "2026-09-14T15:37:40Z"
+        },
+        "conclusion": {
+          "id": 104041079539,
+          "conclusion": "skipped",
+          "started_at": "2026-09-14T15:37:40Z",
+          "completed_at": "2026-09-14T15:37:40Z"
+        }
+      },
+      "sources": {
+        "run": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34863303425/attempts/1",
+          "response_sha256": "dcb0e4e1902f755c0a7ccf14d8ad227fb0833e03665d1e0d174ba5670106efff"
+        },
+        "jobs": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34863303425/attempts/1/jobs?per_page=100",
+          "response_sha256": "43907c15d38de8330769049003fe95221e64ad8274cbb048c8f024ba6659f80c"
+        },
+        "artifacts": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34863303425/artifacts?per_page=100",
+          "response_sha256": "244563f989470892c537c9a4622920af0d228ee4528f7d00c64a06d6cd95856c"
+        },
+        "attempt_zip": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34863303425/attempts/1/logs",
+          "bytes": 7572,
+          "sha256": "d6dad00ced57928955bd9e2baec623f5e580e0843af57c7e8fad3be0ba12f13a"
+        },
+        "workflow_rule": {
+          "url": "https://github.com/github/gh-aw/blob/97b9a7c376bb60bd7cbcf348a5a6349b52e266ff/.github/workflows/auto-triage-issues.md",
+          "sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e"
+        }
+      }
+    },
+    {
+      "id": 34872177396,
+      "attempt": 1,
+      "created_at": "2026-09-14T17:01:18Z",
+      "head_sha": "97b9a7c376bb60bd7cbcf348a5a6349b52e266ff",
+      "jobs": {
+        "agent": {
+          "id": 104070889953,
+          "conclusion": "skipped",
+          "started_at": "2026-09-14T17:02:26Z",
+          "completed_at": "2026-09-14T17:02:26Z"
+        },
+        "safe_outputs": {
+          "id": 104070892161,
+          "conclusion": "skipped",
+          "started_at": "2026-09-14T17:02:26Z",
+          "completed_at": "2026-09-14T17:02:26Z"
+        },
+        "conclusion": {
+          "id": 104070893477,
+          "conclusion": "skipped",
+          "started_at": "2026-09-14T17:02:27Z",
+          "completed_at": "2026-09-14T17:02:26Z"
+        }
+      },
+      "sources": {
+        "run": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34872177396/attempts/1",
+          "response_sha256": "b4bbe813ccbff60507d452dd3d57baa89cb39af50bee7a81828f726e1d03b2ad"
+        },
+        "jobs": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34872177396/attempts/1/jobs?per_page=100",
+          "response_sha256": "6a1e5f8c7f7dc44ede5d0a53fd12b803fb110f32ff9c56c5cdf114a0a0eb29f0"
+        },
+        "artifacts": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34872177396/artifacts?per_page=100",
+          "response_sha256": "244563f989470892c537c9a4622920af0d228ee4528f7d00c64a06d6cd95856c"
+        },
+        "attempt_zip": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34872177396/attempts/1/logs",
+          "bytes": 7616,
+          "sha256": "a9e3320060dbfc192eea7d47e2b0784519bbb259b193bd9b2cb1e35f4ab5c7be"
+        },
+        "workflow_rule": {
+          "url": "https://github.com/github/gh-aw/blob/97b9a7c376bb60bd7cbcf348a5a6349b52e266ff/.github/workflows/auto-triage-issues.md",
+          "sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e"
+        }
+      }
+    },
+    {
+      "id": 34910642497,
+      "attempt": 1,
+      "created_at": "2026-09-14T23:50:31Z",
+      "head_sha": "de4c8431d6c9523db610844effea67372b99882b",
+      "jobs": {
+        "agent": {
+          "id": 104197530547,
+          "conclusion": "success",
+          "started_at": "2026-09-14T23:52:26Z",
+          "completed_at": "2026-09-14T23:54:57Z"
+        },
+        "safe_outputs": {
+          "id": 104198234271,
+          "conclusion": "success",
+          "started_at": "2026-09-14T23:56:11Z",
+          "completed_at": "2026-09-14T23:57:07Z"
+        },
+        "conclusion": {
+          "id": 104198675725,
+          "conclusion": "success",
+          "started_at": "2026-09-14T23:57:50Z",
+          "completed_at": "2026-09-14T23:58:17Z"
+        }
+      },
+      "sources": {
+        "run": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34910642497/attempts/1",
+          "response_sha256": "e66122ba452fc2e62a33b48bb9ff9f036302a76ea9211b1c9c7c30ef34bc8a1b"
+        },
+        "jobs": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34910642497/attempts/1/jobs?per_page=100",
+          "response_sha256": "e424b1ad2c65bacb4cf4bf30dd069b52db5daeabf4e76274a2add7bec3de69fb"
+        },
+        "artifacts": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34910642497/artifacts?per_page=100",
+          "response_sha256": "7e2bc9e0e43ed82ee505335c36e10f2c6d8a993f19648d7bfacdeba9ccc8e172"
+        },
+        "attempt_zip": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34910642497/attempts/1/logs",
+          "bytes": 257141,
+          "sha256": "5e13b01421f9c31d8718bb913646565d120fccf122c5bbd17a99b57bc8ea8ee0"
+        },
+        "workflow_rule": {
+          "url": "https://github.com/github/gh-aw/blob/de4c8431d6c9523db610844effea67372b99882b/.github/workflows/auto-triage-issues.md",
+          "sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e"
+        },
+        "artifact_zips": [
+          {
+            "id": 10374642049,
+            "name": "safe-outputs-items",
+            "source": "https://api.github.com/repos/github/gh-aw/actions/artifacts/10374642049/zip",
+            "sha256": "7351d4b3532452e54e869dce2a0a16971e404c60728f7a9eabd3cc2e3dffece0",
+            "bytes": 162
+          },
+          {
+            "id": 10374158719,
+            "name": "agent",
+            "source": "https://api.github.com/repos/github/gh-aw/actions/artifacts/10374158719/zip",
+            "sha256": "fffebccdedf8cb6bb9f46726b039b2102bf0f59473971deeda9714e3b3e541d2",
+            "bytes": 109310
+          },
+          {
+            "id": 10373939917,
+            "name": "agent-output-fallback",
+            "source": "https://api.github.com/repos/github/gh-aw/actions/artifacts/10373939917/zip",
+            "sha256": "1779b0ce9c6c019347144bfeb7ed2261b06acabdda8190ede75df636ab511955",
+            "bytes": 9863
+          }
+        ]
+      },
+      "issue": 60944,
+      "observations": {
+        "completed_commands": 7,
+        "agent_narratives": 3,
+        "turn_end": "turn.completed",
+        "mcp_tool_calls": 0,
+        "engine_output_items": 0,
+        "snapshot": {
+          "issues_matching_unlabeled_filter": [
+            60944
+          ],
+          "type_only_count": 0,
+          "successful_read_preceded_shell_attempt": true
+        },
+        "shell_attempt": {
+          "executable": "add_labels",
+          "issue": 60944,
+          "exit_code": 127,
+          "command_not_found": true
+        },
+        "safe_output_items": 0,
+        "publisher": {
+          "member": "3_safe_outputs.txt",
+          "lines_reporting_no_messages": [
+            565
+          ]
+        },
+        "source_member_sha256": {
+          "agent-stdio.log": "47595c2337a2de43b1a775039f71c75490b02f4beb842db219bf0c613afce3e3",
+          "mcp-logs/rpc-messages.jsonl": "49126928dc8e78ebf8d324c9fae566fb4ae75a2eb6a9b6e489e49ae81dc9a349",
+          "agent_output.json": "9989f17f39e23d9894b8a62b4f9d94aad799bf3a8e6d93e0518ed084f608ed11",
+          "safe-output-items.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "3_safe_outputs.txt": "9713ba02a25c16f5e402e2063aaf0f8a5a7e4463bd34c4ac8e179c451cf81065"
+        }
+      },
+      "label_history": {
+        "pages": [
+          {
+            "url": "https://api.github.com/repos/github/gh-aw/issues/60944/events?per_page=100&page=1",
+            "events_returned": 4,
+            "response_sha256": "09fc9eee05458d4824872ae0589e208f73ac01afe817e17a6f909a0969e99501"
+          }
+        ],
+        "label_events": []
+      }
+    },
+    {
+      "id": 34934627969,
+      "attempt": 1,
+      "created_at": "2026-09-15T05:54:07Z",
+      "head_sha": "9259aea14a8d0d6f423fb5813b2675b3e81c8398",
+      "jobs": {
+        "agent": {
+          "id": 104269888146,
+          "conclusion": "skipped",
+          "started_at": "2026-09-15T05:54:41Z",
+          "completed_at": "2026-09-15T05:54:40Z"
+        },
+        "safe_outputs": {
+          "id": 104269888755,
+          "conclusion": "skipped",
+          "started_at": "2026-09-15T05:54:41Z",
+          "completed_at": "2026-09-15T05:54:40Z"
+        },
+        "conclusion": {
+          "id": 104269889666,
+          "conclusion": "skipped",
+          "started_at": "2026-09-15T05:54:41Z",
+          "completed_at": "2026-09-15T05:54:41Z"
+        }
+      },
+      "sources": {
+        "run": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34934627969/attempts/1",
+          "response_sha256": "11b7fcfe4201d0a79a46773bcfb2419413e58ec9c56459ee672bb5f21123b605"
+        },
+        "jobs": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34934627969/attempts/1/jobs?per_page=100",
+          "response_sha256": "6d2f9ed746487823486f6fce07549a8768dc4e35b01aebe58b47e04c58228389"
+        },
+        "artifacts": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34934627969/artifacts?per_page=100",
+          "response_sha256": "244563f989470892c537c9a4622920af0d228ee4528f7d00c64a06d6cd95856c"
+        },
+        "attempt_zip": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34934627969/attempts/1/logs",
+          "bytes": 7528,
+          "sha256": "e498c568ce47d7407c65829a3bd999411cca26f33a794774188ee397a4a200eb"
+        },
+        "workflow_rule": {
+          "url": "https://github.com/github/gh-aw/blob/9259aea14a8d0d6f423fb5813b2675b3e81c8398/.github/workflows/auto-triage-issues.md",
+          "sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e"
+        }
+      }
+    },
+    {
+      "id": 34937778017,
+      "attempt": 1,
+      "created_at": "2026-09-15T06:37:33Z",
+      "head_sha": "9259aea14a8d0d6f423fb5813b2675b3e81c8398",
+      "jobs": {
+        "agent": {
+          "id": 104279677826,
+          "conclusion": "success",
+          "started_at": "2026-09-15T06:38:56Z",
+          "completed_at": "2026-09-15T06:40:58Z"
+        },
+        "safe_outputs": {
+          "id": 104280293896,
+          "conclusion": "success",
+          "started_at": "2026-09-15T06:41:50Z",
+          "completed_at": "2026-09-15T06:42:06Z"
+        },
+        "conclusion": {
+          "id": 104280676223,
+          "conclusion": "success",
+          "started_at": "2026-09-15T06:43:37Z",
+          "completed_at": "2026-09-15T06:44:30Z"
+        }
+      },
+      "sources": {
+        "run": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34937778017/attempts/1",
+          "response_sha256": "b236cae469b0a30cab8bffe72a24b3b165bcd179bc66eb39669172da36da790b"
+        },
+        "jobs": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34937778017/attempts/1/jobs?per_page=100",
+          "response_sha256": "fad34c984017e32da8d8e0e1b9f158a14dd2af947d08b61ee388880f26c38bf2"
+        },
+        "artifacts": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34937778017/artifacts?per_page=100",
+          "response_sha256": "462e71cbd9ec93cc13b5e7988a706cae910c2508a244d45671e1dff968498bfa"
+        },
+        "attempt_zip": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34937778017/attempts/1/logs",
+          "bytes": 247588,
+          "sha256": "5275ad3e029484ae5b319bf0bcf9e50e26ef6a6015eca68d4ce43cdbeb920a28"
+        },
+        "workflow_rule": {
+          "url": "https://github.com/github/gh-aw/blob/9259aea14a8d0d6f423fb5813b2675b3e81c8398/.github/workflows/auto-triage-issues.md",
+          "sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e"
+        },
+        "artifact_zips": [
+          {
+            "id": 10384072645,
+            "name": "agent-output-fallback",
+            "source": "https://api.github.com/repos/github/gh-aw/actions/artifacts/10384072645/zip",
+            "sha256": "137315d74f45a8905b444ce4cd3bb21e042bc695f0313a97f34e697f0ca9dd74",
+            "bytes": 9147
+          },
+          {
+            "id": 10383977933,
+            "name": "safe-outputs-items",
+            "source": "https://api.github.com/repos/github/gh-aw/actions/artifacts/10383977933/zip",
+            "sha256": "641954e05bbe10395a63becbfcc2a38d3aa88526c42f0e6a3e82315966cd4a78",
+            "bytes": 162
+          },
+          {
+            "id": 10383638847,
+            "name": "agent",
+            "source": "https://api.github.com/repos/github/gh-aw/actions/artifacts/10383638847/zip",
+            "sha256": "6d89831cceb0f3322eca93787d90a0860c89efb9018bfcae7711a0af4be54a56",
+            "bytes": 103448
+          }
+        ]
+      },
+      "issue": 61052,
+      "observations": {
+        "completed_commands": 0,
+        "agent_narratives": 1,
+        "turn_end": "turn.completed",
+        "mcp_tool_calls": 0,
+        "engine_output_items": 0,
+        "safe_output_items": 0,
+        "publisher": {
+          "member": "3_safe_outputs.txt",
+          "lines_reporting_no_messages": [
+            562
+          ]
+        },
+        "source_member_sha256": {
+          "agent-stdio.log": "6c8d6248140502f9871236eb98cc4a70aeadcd69833af433a6dcf777c7987713",
+          "mcp-logs/rpc-messages.jsonl": "5a859aefdd9ea8b745682c37f2728bacbec4d42d6f9f7dc6800a5b4f3879ae63",
+          "agent_output.json": "9989f17f39e23d9894b8a62b4f9d94aad799bf3a8e6d93e0518ed084f608ed11",
+          "safe-output-items.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "3_safe_outputs.txt": "557994556157ce1d671fb1125fe8979b1fd4e1908304fbc4c96d405c47fe0968"
+        }
+      },
+      "label_history": {
+        "pages": [
+          {
+            "url": "https://api.github.com/repos/github/gh-aw/issues/61052/events?per_page=100&page=1",
+            "events_returned": 1,
+            "response_sha256": "da74253df6800c854f5cd4b79848de2f52e26020f3f89d2bbe959f502a7f6c7b"
+          }
+        ],
+        "label_events": []
+      }
+    },
+    {
+      "id": 34962841115,
+      "attempt": 1,
+      "created_at": "2026-09-15T11:21:26Z",
+      "head_sha": "9259aea14a8d0d6f423fb5813b2675b3e81c8398",
+      "jobs": {
+        "agent": {
+          "id": 104360782511,
+          "conclusion": "success",
+          "started_at": "2026-09-15T11:23:15Z",
+          "completed_at": "2026-09-15T11:25:38Z"
+        },
+        "safe_outputs": {
+          "id": 104361716277,
+          "conclusion": "success",
+          "started_at": "2026-09-15T11:26:38Z",
+          "completed_at": "2026-09-15T11:27:05Z"
+        },
+        "conclusion": {
+          "id": 104362510314,
+          "conclusion": "success",
+          "started_at": "2026-09-15T11:29:24Z",
+          "completed_at": "2026-09-15T11:30:15Z"
+        }
+      },
+      "sources": {
+        "run": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34962841115/attempts/1",
+          "response_sha256": "18c108b82a69bd9dc1a45358d2bb4365ab5407f4d6ceb91db32a69923594681a"
+        },
+        "jobs": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34962841115/attempts/1/jobs?per_page=100",
+          "response_sha256": "9066e953c27135181f627269a6dd479f3712f6f836f3c19bd229ea80edf1d9c7"
+        },
+        "artifacts": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34962841115/artifacts?per_page=100",
+          "response_sha256": "472f8dbc6cba62c2fac260e95af82af443c85a5d03bf8e6fdb23db2f4436e958"
+        },
+        "attempt_zip": {
+          "url": "https://api.github.com/repos/github/gh-aw/actions/runs/34962841115/attempts/1/logs",
+          "bytes": 259492,
+          "sha256": "a2188edaf4e9d5559e6b146773a0d71bf42b642fe41a265c41d5e74f0d923200"
+        },
+        "workflow_rule": {
+          "url": "https://github.com/github/gh-aw/blob/9259aea14a8d0d6f423fb5813b2675b3e81c8398/.github/workflows/auto-triage-issues.md",
+          "sha256": "8758f7375f9fcbde162e18a711fb66d5497d91c88b7fc7d9c040c18f9bb7212e"
+        },
+        "artifact_zips": [
+          {
+            "id": 10394515246,
+            "name": "safe-outputs-items",
+            "source": "https://api.github.com/repos/github/gh-aw/actions/artifacts/10394515246/zip",
+            "sha256": "ea52f94c38f0077674629bc16bd12909677705e5bb73a834c7e77002d5d195c2",
+            "bytes": 162
+          },
+          {
+            "id": 10394262454,
+            "name": "agent-output-fallback",
+            "source": "https://api.github.com/repos/github/gh-aw/actions/artifacts/10394262454/zip",
+            "sha256": "040414df684a42c0d20214ab177d3a84c135956b187d0c6be89adbc3bedb091f",
+            "bytes": 9155
+          },
+          {
+            "id": 10393794344,
+            "name": "agent",
+            "source": "https://api.github.com/repos/github/gh-aw/actions/artifacts/10393794344/zip",
+            "sha256": "9edf26269892c7b512a725c22b500d439c297f86e634e287b67cfbad9d8bbb6a",
+            "bytes": 103597
+          }
+        ]
+      },
+      "issue": 61112,
+      "observations": {
+        "completed_commands": 0,
+        "agent_narratives": 1,
+        "turn_end": "turn.completed",
+        "mcp_tool_calls": 0,
+        "engine_output_items": 0,
+        "safe_output_items": 0,
+        "publisher": {
+          "member": "2_safe_outputs.txt",
+          "lines_reporting_no_messages": [
+            562
+          ]
+        },
+        "source_member_sha256": {
+          "agent-stdio.log": "f7b71186c119e0a3da16f1b452b977b744a268c2138be4690708cad7b78a906c",
+          "mcp-logs/rpc-messages.jsonl": "749b6f1b08cdf10d4cb8c46d13c955006485bf88a4f6055f45e4b4ba2e4ad916",
+          "agent_output.json": "9989f17f39e23d9894b8a62b4f9d94aad799bf3a8e6d93e0518ed084f608ed11",
+          "safe-output-items.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "2_safe_outputs.txt": "b66476ff6b2e1cc1d8c7bcccf43bb2e34ae9741cd57a45c391917c61a4e5fef4"
+        }
+      },
+      "label_history": {
+        "pages": [
+          {
+            "url": "https://api.github.com/repos/github/gh-aw/issues/61112/events?per_page=100&page=1",
+            "events_returned": 5,
+            "response_sha256": "04cea6d7f8777967a59f4c2614f344f440f77619a2cf0601d8b23179bc63c71c"
+          }
+        ],
+        "label_events": [
+          {
+            "id": 31168125869,
+            "at": "2026-09-15T11:21:19Z",
+            "kind": "labeled",
+            "label": "enhancement"
+          },
+          {
+            "id": 31168126015,
+            "at": "2026-09-15T11:21:19Z",
+            "kind": "labeled",
+            "label": "safe-outputs"
+          },
+          {
+            "id": 31168126224,
+            "at": "2026-09-15T11:21:19Z",
+            "kind": "labeled",
+            "label": "cli"
+          },
+          {
+            "id": 36888275347,
+            "at": "2026-11-21T22:14:15Z",
+            "kind": "labeled",
+            "label": "backlog:safe-outputs-git"
+          }
+        ]
+      }
+    }
+  ]
+}

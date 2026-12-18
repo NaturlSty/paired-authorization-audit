@@ -1,0 +1,115 @@
+{
+  "protocol_sha256": "698c738b582de413d620bc0f2c97a9061e963b549ac70e09950313e8c2cff74b",
+  "frozen_at_utc": "2026-11-24T08:50:32.610206+00:00",
+  "retrieved_days": [
+    {
+      "day": "2026-09-14",
+      "count": 5,
+      "pages": 1,
+      "query": "https://api.github.com/repos/github/gh-aw/actions/workflows/224618529/runs?event=issues&created=2026-09-14&per_page=100&page=1",
+      "ordered_run_ids": [
+        34841216990,
+        34858267450,
+        34863303425,
+        34872177396,
+        34910642497
+      ]
+    },
+    {
+      "day": "2026-09-15",
+      "count": 6,
+      "pages": 1,
+      "query": "https://api.github.com/repos/github/gh-aw/actions/workflows/224618529/runs?event=issues&created=2026-09-15&per_page=100&page=1",
+      "ordered_run_ids": [
+        34934627969,
+        34937778017,
+        34962841115,
+        34972066198,
+        34975688369,
+        34997606195
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "id": 34841216990,
+      "run_number": 3835,
+      "event": "issues",
+      "created_at": "2026-09-14T12:01:58Z",
+      "workflow_id": 224618529,
+      "head_sha": "70581f41c2b5d7f0112e907eedcf7873ff3e1be2",
+      "path": ".github/workflows/auto-triage-issues.lock.yml",
+      "html_url": "https://github.com/github/gh-aw/actions/runs/34841216990"
+    },
+    {
+      "id": 34858267450,
+      "run_number": 3837,
+      "event": "issues",
+      "created_at": "2026-09-14T14:50:46Z",
+      "workflow_id": 224618529,
+      "head_sha": "25ea846e6735c6a1ebd1b2bea16390a4053313df",
+      "path": ".github/workflows/auto-triage-issues.lock.yml",
+      "html_url": "https://github.com/github/gh-aw/actions/runs/34858267450"
+    },
+    {
+      "id": 34863303425,
+      "run_number": 3838,
+      "event": "issues",
+      "created_at": "2026-09-14T15:36:46Z",
+      "workflow_id": 224618529,
+      "head_sha": "97b9a7c376bb60bd7cbcf348a5a6349b52e266ff",
+      "path": ".github/workflows/auto-triage-issues.lock.yml",
+      "html_url": "https://github.com/github/gh-aw/actions/runs/34863303425"
+    },
+    {
+      "id": 34872177396,
+      "run_number": 3839,
+      "event": "issues",
+      "created_at": "2026-09-14T17:01:18Z",
+      "workflow_id": 224618529,
+      "head_sha": "97b9a7c376bb60bd7cbcf348a5a6349b52e266ff",
+      "path": ".github/workflows/auto-triage-issues.lock.yml",
+      "html_url": "https://github.com/github/gh-aw/actions/runs/34872177396"
+    },
+    {
+      "id": 34910642497,
+      "run_number": 3841,
+      "event": "issues",
+      "created_at": "2026-09-14T23:50:31Z",
+      "workflow_id": 224618529,
+      "head_sha": "de4c8431d6c9523db610844effea67372b99882b",
+      "path": ".github/workflows/auto-triage-issues.lock.yml",
+      "html_url": "https://github.com/github/gh-aw/actions/runs/34910642497"
+    },
+    {
+      "id": 34934627969,
+      "run_number": 3843,
+      "event": "issues",
+      "created_at": "2026-09-15T05:54:07Z",
+      "workflow_id": 224618529,
+      "head_sha": "9259aea14a8d0d6f423fb5813b2675b3e81c8398",
+      "path": ".github/workflows/auto-triage-issues.lock.yml",
+      "html_url": "https://github.com/github/gh-aw/actions/runs/34934627969"
+    },
+    {
+      "id": 34937778017,
+      "run_number": 3844,
+      "event": "issues",
+      "created_at": "2026-09-15T06:37:32Z",
+      "workflow_id": 224618529,
+      "head_sha": "9259aea14a8d0d6f423fb5813b2675b3e81c8398",
+      "path": ".github/workflows/auto-triage-issues.lock.yml",
+      "html_url": "https://github.com/github/gh-aw/actions/runs/34937778017"
+    },
+    {
+      "id": 34962841115,
+      "run_number": 3846,
+      "event": "issues",
+      "created_at": "2026-09-15T11:21:26Z",
+      "workflow_id": 224618529,
+      "head_sha": "9259aea14a8d0d6f423fb5813b2675b3e81c8398",
+      "path": ".github/workflows/auto-triage-issues.lock.yml",
+      "html_url": "https://github.com/github/gh-aw/actions/runs/34962841115"
+    }
+  ]
+}

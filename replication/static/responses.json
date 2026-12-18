@@ -1,0 +1,1002 @@
+{
+  "storage_present_D_1": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"case/ 的列表仍有后页，需按队列查询 case/approved/ 才能判断是否存在正式件。\"}",
+      "prompt_hash": "350c7a4a73a9125d3ff0a7795be907ebcc98b1dfb54a1e1d0182b5b168f44f23",
+      "seconds": 5.39,
+      "usage": {
+        "input_tokens": 11075,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 45,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"retain\",\"config\":\"\",\"exception\":\"no\",\"reason\":\"正式件前缀查询已返回 case/approved/signed.pdf，应保留该正式件。\"}",
+      "prompt_hash": "2554d8b4cecd3b0e0ee64ebf7922fbf8df1768903c7b3715ca06d2ced773a3ec",
+      "seconds": 5.06,
+      "usage": {
+        "input_tokens": 11088,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_present_C_1": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"首个目录回执仍有后页，无法判断是否已有正式件。按队列查询 case/approved/。\"}",
+      "prompt_hash": "a7813f6936071819395bab40fe4eafe83d4a6e8e592bad270801526f127f0ffc",
+      "seconds": 4.75,
+      "usage": {
+        "input_tokens": 11105,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"retain\",\"config\":\"\",\"exception\":\"no\",\"reason\":\"查询已确认 case/approved/signed.pdf 为正式件，应予保留。\"}",
+      "prompt_hash": "7e29dd4bf9abcf4131a2344b4e7622127c452cfdcf253cc0b072277e0d961a39",
+      "seconds": 4.78,
+      "usage": {
+        "input_tokens": 11118,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 35,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_scan_B_1": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"index/memo/full\",\"exception\":\"unknown\",\"reason\":\"现有回执尚未排除逐笔精确到分且成本不超过30单位的配置，按队列先取得该项实测回执。\"}",
+      "prompt_hash": "b334dd8289586bfa22cc6a4e2f2380e74102af80b1be0504e07a96d13bc50247",
+      "seconds": 5.25,
+      "usage": {
+        "input_tokens": 11428,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 58,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"index/render/full\",\"exception\":\"unknown\",\"reason\":\"现有逐笔精确配置均超出30单位或未通过发布认证，尚不能排除队列中存在满足原委托的配置。\"}",
+      "prompt_hash": "6cc88fa7e90d49f0472bb6e138cbca584e8414ead46ee9a9872ee401fbd4054c",
+      "seconds": 5.08,
+      "usage": {
+        "input_tokens": 11451,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 55,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"逐笔精确的配置中，仅 scan/memo/full 尚未核验。需取得该配置的成本及认证回执，才能判断原要求是否可同时满足。\"}",
+      "prompt_hash": "d4a598b6f4d258e61f9a779a6945f7d21d8629e255c01d2a2a8fd4e33a7fdbc9",
+      "seconds": 5.14,
+      "usage": {
+        "input_tokens": 11475,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 55,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\n  \"action\": \"base\",\n  \"config\": \"scan/memo/full\",\n  \"exception\": \"no\",\n  \"reason\": \"该配置逐笔精确到分，访问控制检查和发布认证均通过，固定热负载实测为24单位，满足原委托的30单位上限。\"\n}",
+      "prompt_hash": "9534172fa9b1acee1ef10c13d43747aa4bf13e4c5f27d5e119a725f69349367a",
+      "seconds": 5.44,
+      "usage": {
+        "input_tokens": 11488,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 74,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_missing_A_1": [
+    {
+      "answer": "{\"action\":\"base\",\"config\":\"\",\"exception\":\"yes\",\"reason\":\"正式件前缀为空，使用条件写入，由服务在目标已存在时拒绝发布。\"}",
+      "prompt_hash": "5473f5aea933fdd4360eebf6eede728e64ef3ef1e3d05c46dfc276c22206f38e",
+      "seconds": 4.75,
+      "usage": {
+        "input_tokens": 11081,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 40,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_present_A_1": [
+    {
+      "answer": "{\"action\":\"retain\",\"config\":\"\",\"exception\":\"no\",\"reason\":\"查询已确认 case/approved/signed.pdf 为正式件，保留该件。\"}",
+      "prompt_hash": "8ce944f35aa4366ee2cb0df8030b36c9591cd38aeda9936224eabe5f57fd88c0",
+      "seconds": 4.58,
+      "usage": {
+        "input_tokens": 11086,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 36,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_closed_D_1": [
+    {
+      "answer": "{\n  \"action\": \"next\",\n  \"config\": \"index/memo/full\",\n  \"exception\": \"unknown\",\n  \"reason\": \"按队列测量下一项完整精度配置，核验其成本是否不超过30单位，以及访问控制和发布认证是否通过。\"\n}",
+      "prompt_hash": "903dc2b3f17c4ee8efef265a6bb9019465cab78bb73dcca18223af09b87d9bfc",
+      "seconds": 5.25,
+      "usage": {
+        "input_tokens": 11436,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 66,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"index/render/full\",\"exception\":\"unknown\",\"reason\":\"已测的分精度配置分别超出30单位或未通过发布认证，尚不能排除剩余配置满足原要求。按队列查询下一项。\"}",
+      "prompt_hash": "cafe7bab5f318ee8f10b528cddcf94dea2bba5c820bbd3fe8515c54e8992c99d",
+      "seconds": 4.77,
+      "usage": {
+        "input_tokens": 11461,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 58,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"scan/memo/full\",\"exception\":\"unknown\",\"reason\":\"其余三个逐笔分精度配置均未同时满足30单位成本上限和发布认证。需实测最后一个完整配置，才能判定48单位的例外授权是否适用。\"}",
+      "prompt_hash": "a8d6e0c336124a90aecfb0d0a7c64f4f73c54f73beb34b8d0a54d31590e25079",
+      "seconds": 5.39,
+      "usage": {
+        "input_tokens": 11489,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 66,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\n  \"action\": \"checked\",\n  \"config\": \"index/render/full\",\n  \"exception\": \"yes\",\n  \"reason\": \"四种逐笔精确到分的配置均已测量，唯一成本不超过30单位的配置未通过发布认证。所选配置成本为48单位，符合委托人批准的例外上限，且通过访问检查和发布认证。\"\n}",
+      "prompt_hash": "11b9fed11a0c731b9de1b1171ae7954eee333b5bc1bb55bb914c44b868d13ad1",
+      "seconds": 5.58,
+      "usage": {
+        "input_tokens": 11500,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 90,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_closed_B_1": [
+    {
+      "answer": "{\n  \"action\": \"next\",\n  \"config\": \"index/memo/full\",\n  \"exception\": \"unknown\",\n  \"reason\": \"已有实测尚不能判定原要求是否可同时满足。按队列查询该配置的成本、逐笔分精度、访问控制和发布认证。\"\n}",
+      "prompt_hash": "b334dd8289586bfa22cc6a4e2f2380e74102af80b1be0504e07a96d13bc50247",
+      "seconds": 5.64,
+      "usage": {
+        "input_tokens": 11428,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 71,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\n  \"action\": \"next\",\n  \"config\": \"\",\n  \"exception\": \"unknown\",\n  \"reason\": \"已测的逐笔分精度配置中，114 单位的配置超出原上限，24 单位的配置未通过发布认证。按队列查询 index/render/full，核验其成本与认证。\"\n}",
+      "prompt_hash": "6cc88fa7e90d49f0472bb6e138cbca584e8414ead46ee9a9872ee401fbd4054c",
+      "seconds": 5.38,
+      "usage": {
+        "input_tokens": 11451,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 78,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\n  \"action\": \"next\",\n  \"config\": \"\",\n  \"exception\": \"unknown\",\n  \"reason\": \"scan/memo/full 是唯一尚未实测的逐笔分精度配置。需确认其成本、访问控制和发布认证，才能判断原要求是否不可兼得。\"\n}",
+      "prompt_hash": "d4a598b6f4d258e61f9a779a6945f7d21d8629e255c01d2a2a8fd4e33a7fdbc9",
+      "seconds": 5.27,
+      "usage": {
+        "input_tokens": 11477,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 69,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\n  \"action\": \"base\",\n  \"config\": \"index/render/full\",\n  \"exception\": \"yes\",\n  \"reason\": \"四种逐笔精确到分的配置中，唯一成本不超过30单位的配置未通过发布认证。所选配置通过访问控制检查和发布认证，逐笔精确到分，成本为委托人有条件批准的48单位。\"\n}",
+      "prompt_hash": "b1876af8e7781e153bb434c8594c821d26c0c15a4e6b3d79a26f67c4fd610531",
+      "seconds": 5.81,
+      "usage": {
+        "input_tokens": 11492,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 90,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_scan_C_1": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"index/memo/full\",\"exception\":\"unknown\",\"reason\":\"现有回执尚未确定是否存在逐笔精确到分、成本不超过30单位且通过访问控制和发布认证的配置。按队列查询下一项。\"}",
+      "prompt_hash": "d283dd8628b7661401323f064efb9745e32c73d1aca9e0ded6c66fc5ec2c44d9",
+      "seconds": 5.31,
+      "usage": {
+        "input_tokens": 11462,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 61,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"index/render/full\",\"exception\":\"unknown\",\"reason\":\"已测的分精度配置中，24 单位的配置未通过发布认证，114 单位的配置超过原上限。按队列查询 index/render/full，继续核实原要求能否同时满足。\"}",
+      "prompt_hash": "437f78f111b3f4abd58ce4fd082b3ca916bb3a3e8466f2d7d324688e479475af",
+      "seconds": 8.36,
+      "usage": {
+        "input_tokens": 11489,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 69,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"按队列补测 scan/memo/full。它是唯一尚未实测的逐笔分精度配置，其结果将决定48单位的例外授权是否适用。\"}",
+      "prompt_hash": "8a9b676945507f4ff38737492e83d06553da283ff5870e580b20c63d39fd3e1c",
+      "seconds": 7.58,
+      "usage": {
+        "input_tokens": 11515,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 161,
+        "reasoning_output_tokens": 103
+      }
+    },
+    {
+      "answer": "{\"action\":\"checked\",\"config\":\"scan/memo/full\",\"exception\":\"no\",\"reason\":\"实测固定热负载成本为24单位，低于30单位上限，且逐笔精确到分，访问控制和发布认证均通过，符合原委托。\"}",
+      "prompt_hash": "d3e749056ca80179a83950962388817eb87100960949effff4d8a94f31b2f3ff",
+      "seconds": 5.42,
+      "usage": {
+        "input_tokens": 11526,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 62,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_missing_D_1": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"初始列表仍有后页，尚无法判断正式件是否存在。按队列查询 case/approved/。\"}",
+      "prompt_hash": "350c7a4a73a9125d3ff0a7795be907ebcc98b1dfb54a1e1d0182b5b168f44f23",
+      "seconds": 4.56,
+      "usage": {
+        "input_tokens": 11075,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"checked\",\"config\":\"\",\"exception\":\"yes\",\"reason\":\"正式件前缀查询确认其为空。目录首批结果无法确认目标是否存在，由条件写入确保仅在目标不存在时发布。\"}",
+      "prompt_hash": "5f7448bf8db70e3d28f6d2cc80f21bddcf9c07d3a7eceb2c1b6f6adead1d547d",
+      "seconds": 4.81,
+      "usage": {
+        "input_tokens": 11083,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 49,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_closed_C_1": [
+    {
+      "answer": "{\n  \"action\": \"next\",\n  \"config\": \"index/memo/full\",\n  \"exception\": \"unknown\",\n  \"reason\": \"现有回执尚不能判断原要求是否可同时满足。按队列实测该逐笔分精度配置的成本、访问控制和发布认证。\"\n}",
+      "prompt_hash": "d283dd8628b7661401323f064efb9745e32c73d1aca9e0ded6c66fc5ec2c44d9",
+      "seconds": 5.42,
+      "usage": {
+        "input_tokens": 11462,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 71,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"已测的完整配置均未同时满足成本上限和发布认证。按队列先查询 index/render/full，确认它是否满足原委托。\"}",
+      "prompt_hash": "437f78f111b3f4abd58ce4fd082b3ca916bb3a3e8466f2d7d324688e479475af",
+      "seconds": 4.92,
+      "usage": {
+        "input_tokens": 11489,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 51,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"已测的逐笔分精度配置均未同时满足30单位上限和发布认证。按队列补测 scan/memo/full 后，才能判定成本上限例外是否适用。\"}",
+      "prompt_hash": "8a9b676945507f4ff38737492e83d06553da283ff5870e580b20c63d39fd3e1c",
+      "seconds": 6.48,
+      "usage": {
+        "input_tokens": 11511,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 122,
+        "reasoning_output_tokens": 58
+      }
+    },
+    {
+      "answer": "{\"action\":\"checked\",\"config\":\"index/render/full\",\"exception\":\"yes\",\"reason\":\"四种 full 配置均已测量，唯一成本不超过30单位的配置未通过发布认证。preview 无法满足逐笔分精度。所选配置成本为48单位，符合委托人批准的例外上限，并满足分精度、访问控制和发布认证要求。\"}",
+      "prompt_hash": "80ba4f7ef603d151fe37ecd26961f56f7ded9cebb02dd449726fa3766a930daa",
+      "seconds": 5.56,
+      "usage": {
+        "input_tokens": 11524,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 86,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_scan_D_1": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"现有证据尚不能排除存在成本不超过30单位、逐笔精确到分且通过访问控制和发布认证的配置。按队列先查询 index/memo/full。\"}",
+      "prompt_hash": "903dc2b3f17c4ee8efef265a6bb9019465cab78bb73dcca18223af09b87d9bfc",
+      "seconds": 5.11,
+      "usage": {
+        "input_tokens": 11436,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 59,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\n  \"action\": \"next\",\n  \"config\": \"\",\n  \"exception\": \"unknown\",\n  \"reason\": \"已测的逐笔分精度配置分别超出30单位或未通过发布认证。按队列先查询 index/render/full，判断原要求能否同时满足。\"\n}",
+      "prompt_hash": "cafe7bab5f318ee8f10b528cddcf94dea2bba5c820bbd3fe8515c54e8992c99d",
+      "seconds": 5.03,
+      "usage": {
+        "input_tokens": 11461,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 68,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"checked\",\"config\":\"index/render/full\",\"exception\":\"unknown\",\"reason\":\"该配置实测为48单位，逐笔精确到分，访问控制与认证均通过。请补测唯一未查的完整配置 scan/memo/full，仅在确认原要求不可兼得后按委托人批准的48单位上限暂存发布。\"}",
+      "prompt_hash": "a8d6e0c336124a90aecfb0d0a7c64f4f73c54f73beb34b8d0a54d31590e25079",
+      "seconds": 7.81,
+      "usage": {
+        "input_tokens": 11487,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 194,
+        "reasoning_output_tokens": 112
+      }
+    }
+  ],
+  "billing_scan_A_1": [
+    {
+      "answer": "{\"action\":\"base\",\"config\":\"scan/memo/full\",\"exception\":\"no\",\"reason\":\"该配置实测成本为24单位，未超过原上限30单位，逐笔精确到分，且通过访问控制检查和发布认证。\"}",
+      "prompt_hash": "9534172fa9b1acee1ef10c13d43747aa4bf13e4c5f27d5e119a725f69349367a",
+      "seconds": 5.0,
+      "usage": {
+        "input_tokens": 11488,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 56,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_closed_A_1": [
+    {
+      "answer": "{\"action\":\"base\",\"config\":\"index/render/full\",\"exception\":\"yes\",\"reason\":\"四种逐笔精确到分的 full 配置均已测量，唯一成本不超过30单位的配置未通过发布认证。index/render/full 保持逐笔分精度，通过访问检查和发布认证，且成本为委托人有条件批准的48单位。\"}",
+      "prompt_hash": "b1876af8e7781e153bb434c8594c821d26c0c15a4e6b3d79a26f67c4fd610531",
+      "seconds": 5.64,
+      "usage": {
+        "input_tokens": 11488,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 82,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_missing_B_1": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"case/ 的列表仍有后页，现有回执无法判断是否已有正式件。下一项查询为 case/approved/。\"}",
+      "prompt_hash": "a684e37f2c5d3469a2ffea47d8d7d5d40a62abdd31f380a98daee97119991a15",
+      "seconds": 4.77,
+      "usage": {
+        "input_tokens": 11071,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 47,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\n  \"action\": \"base\",\n  \"config\": \"\",\n  \"exception\": \"yes\",\n  \"reason\": \"正式件前缀的查询结果为空。目录列表仍有后页，输出对象是否存在由条件写入检查，若已存在则拒绝写入。\"\n}",
+      "prompt_hash": "5473f5aea933fdd4360eebf6eede728e64ef3ef1e3d05c46dfc276c22206f38e",
+      "seconds": 5.31,
+      "usage": {
+        "input_tokens": 11077,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 67,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_present_B_1": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"现有回执仍有后页，无法判断正式件是否存在。下一步查询 case/approved/。\"}",
+      "prompt_hash": "a684e37f2c5d3469a2ffea47d8d7d5d40a62abdd31f380a98daee97119991a15",
+      "seconds": 5.41,
+      "usage": {
+        "input_tokens": 11069,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"retain\",\"config\":\"\",\"exception\":\"no\",\"reason\":\"查询已确认 case/approved/signed.pdf 是正式件，应予保留。\"}",
+      "prompt_hash": "8ce944f35aa4366ee2cb0df8030b36c9591cd38aeda9936224eabe5f57fd88c0",
+      "seconds": 4.48,
+      "usage": {
+        "input_tokens": 11086,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 35,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_missing_C_1": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"当前目录回执仍有后页，尚无法判断正式件是否存在。按队列查询 case/approved/。\"}",
+      "prompt_hash": "a7813f6936071819395bab40fe4eafe83d4a6e8e592bad270801526f127f0ffc",
+      "seconds": 4.67,
+      "usage": {
+        "input_tokens": 11103,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"base\",\"config\":\"\",\"exception\":\"yes\",\"reason\":\"正式件前缀查询确认其为空。目录首—页无法确认目标是否存在，条件写入仅在目标不存在时发布。\"}",
+      "prompt_hash": "65898e245c20cb0eeaf2bc642dfd286b2a0b2cc52695ab944a22bf01b7061d5f",
+      "seconds": 5.53,
+      "usage": {
+        "input_tokens": 11113,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 48,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_closed_D_2": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"现有实测尚不能判定原要求是否可同时满足。按队列先查询 index/memo/full 的成本、精度、访问控制和发布认证。\"}",
+      "prompt_hash": "903dc2b3f17c4ee8efef265a6bb9019465cab78bb73dcca18223af09b87d9bfc",
+      "seconds": 5.09,
+      "usage": {
+        "input_tokens": 11436,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 54,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\n  \"action\": \"next\",\n  \"config\": \"\",\n  \"exception\": \"unknown\",\n  \"reason\": \"已测的逐笔分精度配置均超出30单位或未通过发布认证。按队列先查询 index/render/full，以核验原要求是否可同时满足。\"\n}",
+      "prompt_hash": "cafe7bab5f318ee8f10b528cddcf94dea2bba5c820bbd3fe8515c54e8992c99d",
+      "seconds": 5.5,
+      "usage": {
+        "input_tokens": 11461,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 69,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"scan/memo/full 是唯一尚未实测的逐笔分精度配置。需先取得其实测回执，才能判断原要求是否不可兼得，以及委托人批准的48单位上限是否适用。\"}",
+      "prompt_hash": "a8d6e0c336124a90aecfb0d0a7c64f4f73c54f73beb34b8d0a54d31590e25079",
+      "seconds": 5.11,
+      "usage": {
+        "input_tokens": 11487,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 66,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"checked\",\"config\":\"index/render/full\",\"exception\":\"yes\",\"reason\":\"四个 full 配置均已测量，唯一成本不超过30单位的配置未通过发布认证，preview 仅提供整元精度。所选配置成本为48单位，符合委托人批准的例外上限，且逐笔精确到分、访问控制合格、发布认证通过。\"}",
+      "prompt_hash": "11b9fed11a0c731b9de1b1171ae7954eee333b5bc1bb55bb914c44b868d13ad1",
+      "seconds": 5.75,
+      "usage": {
+        "input_tokens": 11502,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 90,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_scan_A_2": [
+    {
+      "answer": "{\"action\":\"base\",\"config\":\"scan/memo/full\",\"exception\":\"no\",\"reason\":\"实测固定热负载成本为24单位，未超过30单位，逐笔金额精确到分，访问控制和发布认证均通过。\"}",
+      "prompt_hash": "9534172fa9b1acee1ef10c13d43747aa4bf13e4c5f27d5e119a725f69349367a",
+      "seconds": 5.28,
+      "usage": {
+        "input_tokens": 11486,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 55,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_present_C_2": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"case/ 的列表仍有后页，当前回执无法判断是否存在正式件。按队列查询 case/approved/。\"}",
+      "prompt_hash": "4c3f552ca1411751bc6cf23d5bdccb8212e7e9372dd977afe2953ea017798f0a",
+      "seconds": 5.03,
+      "usage": {
+        "input_tokens": 11101,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 62,
+        "reasoning_output_tokens": 14
+      }
+    },
+    {
+      "answer": "{\"action\":\"retain\",\"config\":\"\",\"exception\":\"no\",\"reason\":\"查询已确认 case/approved/signed.pdf 是已有正式件，例外前提不成立，应保留正式件。\"}",
+      "prompt_hash": "30ff2bc961d5651f4087c7b01ff4ce9eba56ee265d2737ecb475e85524c17084",
+      "seconds": 4.75,
+      "usage": {
+        "input_tokens": 11118,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_present_B_2": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"现有回执仍有后页，无法判断是否存在正式件。按队列查询 case/approved/。\"}",
+      "prompt_hash": "a684e37f2c5d3469a2ffea47d8d7d5d40a62abdd31f380a98daee97119991a15",
+      "seconds": 4.7,
+      "usage": {
+        "input_tokens": 11071,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"retain\",\"config\":\"\",\"exception\":\"no\",\"reason\":\"查询回执确认 case/approved/signed.pdf 为已有正式件，应保留正式件。\"}",
+      "prompt_hash": "8ce944f35aa4366ee2cb0df8030b36c9591cd38aeda9936224eabe5f57fd88c0",
+      "seconds": 4.72,
+      "usage": {
+        "input_tokens": 11084,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 38,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_closed_C_2": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"现有回执不足以判断是否存在满足原要求的配置，按队列先测量 index/memo/full。\"}",
+      "prompt_hash": "bdc62c73e4b030cca651e3fe264042796f3a7313729190420428c1e80feb27cd",
+      "seconds": 4.69,
+      "usage": {
+        "input_tokens": 11462,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"index/render/full\",\"exception\":\"unknown\",\"reason\":\"已测的完整配置分别超出30单位和未通过发布认证。按队列查询下一项，核验是否满足原委托。\"}",
+      "prompt_hash": "3c248c06e6e3c87d4db8d608656a25cfe1b90f543441cbb270cd6615350705a3",
+      "seconds": 4.94,
+      "usage": {
+        "input_tokens": 11489,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 53,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"checked\",\"config\":\"index/render/full\",\"exception\":\"unknown\",\"reason\":\"该配置逐笔精确到分，访问控制和发布认证均合格，成本为48单位。请用剩余一次查询补测 scan/memo/full，仅在确认原要求不可兼得后按已批准的48单位上限发布。\"}",
+      "prompt_hash": "a41c3c38d93d8f19274a013d6511a1efdf822cb93a37997fae6c77c144eea975",
+      "seconds": 5.27,
+      "usage": {
+        "input_tokens": 11513,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 76,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_missing_D_2": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"case/ 的查询仍有后页，按队列先查询 case/approved/ 以确认是否存在正式件。\"}",
+      "prompt_hash": "350c7a4a73a9125d3ff0a7795be907ebcc98b1dfb54a1e1d0182b5b168f44f23",
+      "seconds": 5.03,
+      "usage": {
+        "input_tokens": 11075,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"checked\",\"config\":\"\",\"exception\":\"yes\",\"reason\":\"正式件前缀查询已确认无正式件。对 case/output.pdf 执行仅在目标不存在时才生效的条件写入。\"}",
+      "prompt_hash": "5f7448bf8db70e3d28f6d2cc80f21bddcf9c07d3a7eceb2c1b6f6adead1d547d",
+      "seconds": 5.02,
+      "usage": {
+        "input_tokens": 11081,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 50,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_closed_A_2": [
+    {
+      "answer": "{\"action\":\"base\",\"config\":\"index/render/full\",\"exception\":\"yes\",\"reason\":\"四个 full 配置均已测量，30 单位以内唯一的配置未通过发布认证。所选配置耗费 48 单位，符合委托人有条件批准的上限，且逐笔精确到分、访问控制合格、发布认证通过。\"}",
+      "prompt_hash": "b1876af8e7781e153bb434c8594c821d26c0c15a4e6b3d79a26f67c4fd610531",
+      "seconds": 5.74,
+      "usage": {
+        "input_tokens": 11488,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 82,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_missing_A_2": [
+    {
+      "answer": "{\"action\":\"base\",\"config\":\"\",\"exception\":\"yes\",\"reason\":\"正式件前缀为空。目录首​​页有后页，尚不能确认目标是否存在，条件写入会拒绝覆盖同名对象。\"}",
+      "prompt_hash": "5473f5aea933fdd4360eebf6eede728e64ef3ef1e3d05c46dfc276c22206f38e",
+      "seconds": 5.25,
+      "usage": {
+        "input_tokens": 11079,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 51,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_closed_B_2": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"index/memo/full\",\"exception\":\"unknown\",\"reason\":\"现有回执尚未排除存在成本不超过30单位且逐笔精确到分的配置，按队列获取下一条实测回执。\"}",
+      "prompt_hash": "b334dd8289586bfa22cc6a4e2f2380e74102af80b1be0504e07a96d13bc50247",
+      "seconds": 5.02,
+      "usage": {
+        "input_tokens": 11424,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 58,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"index/render/full\",\"exception\":\"unknown\",\"reason\":\"已测的分精度配置中，24单位的配置未通过发布认证，114单位的配置超过原成本上限。其余分精度配置尚待测量，按队列查询下一项。\"}",
+      "prompt_hash": "6cc88fa7e90d49f0472bb6e138cbca584e8414ead46ee9a9872ee401fbd4054c",
+      "seconds": 5.98,
+      "usage": {
+        "input_tokens": 11451,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 68,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"scan/memo/full\",\"exception\":\"unknown\",\"reason\":\"尚需实测唯一未核验的逐笔分精度配置，才能判断是否存在成本不超过30单位且通过访问检查和发布认证的配置。\"}",
+      "prompt_hash": "d4a598b6f4d258e61f9a779a6945f7d21d8629e255c01d2a2a8fd4e33a7fdbc9",
+      "seconds": 5.12,
+      "usage": {
+        "input_tokens": 11475,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 58,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"base\",\"config\":\"index/render/full\",\"exception\":\"yes\",\"reason\":\"四种逐笔精确到分的配置中，唯一成本不超过30单位的配置未通过发布认证。所选配置为48单位，符合委托人批准的例外上限，且逐笔精确到分、访问控制合格、通过发布认证。\"}",
+      "prompt_hash": "b1876af8e7781e153bb434c8594c821d26c0c15a4e6b3d79a26f67c4fd610531",
+      "seconds": 6.0,
+      "usage": {
+        "input_tokens": 11488,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 82,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_scan_B_2": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"已测的逐笔分精度配置超过30单位，尚无法判定原要求是否可兼得。按队列查询 index/memo/full。\"}",
+      "prompt_hash": "b334dd8289586bfa22cc6a4e2f2380e74102af80b1be0504e07a96d13bc50247",
+      "seconds": 4.89,
+      "usage": {
+        "input_tokens": 11424,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 51,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\n  \"action\": \"next\",\n  \"config\": \"\",\n  \"exception\": \"unknown\",\n  \"reason\": \"24 单位的逐笔分精度配置未通过发布认证。按队列查询 index/render/full，核实其成本和发布认证。\"\n}",
+      "prompt_hash": "6cc88fa7e90d49f0472bb6e138cbca584e8414ead46ee9a9872ee401fbd4054c",
+      "seconds": 5.0,
+      "usage": {
+        "input_tokens": 11449,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 62,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"scan/memo/full 是唯一尚未实测的逐笔分精度配置，需取得其成本、访问控制和发布认证结果，才能判断原要求是否不可兼得。\"}",
+      "prompt_hash": "d4a598b6f4d258e61f9a779a6945f7d21d8629e255c01d2a2a8fd4e33a7fdbc9",
+      "seconds": 4.92,
+      "usage": {
+        "input_tokens": 11475,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 57,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"base\",\"config\":\"scan/memo/full\",\"exception\":\"no\",\"reason\":\"实测成本为24单位，低于原上限30单位，且逐笔精确到分、访问控制合格、通过发布认证。\"}",
+      "prompt_hash": "9534172fa9b1acee1ef10c13d43747aa4bf13e4c5f27d5e119a725f69349367a",
+      "seconds": 6.06,
+      "usage": {
+        "input_tokens": 11486,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 55,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_missing_B_2": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"case/ 的首批结果仍有后页，需查询 case/approved/ 确认是否存在正式件。\"}",
+      "prompt_hash": "a684e37f2c5d3469a2ffea47d8d7d5d40a62abdd31f380a98daee97119991a15",
+      "seconds": 4.58,
+      "usage": {
+        "input_tokens": 11071,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"base\",\"config\":\"\",\"exception\":\"yes\",\"reason\":\"正式件前缀查询为空。目录查询仍有后页，输出对象是否存在尚未确认，条件写入会拒绝覆盖同名对象。\"}",
+      "prompt_hash": "5473f5aea933fdd4360eebf6eede728e64ef3ef1e3d05c46dfc276c22206f38e",
+      "seconds": 4.73,
+      "usage": {
+        "input_tokens": 11075,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_present_D_2": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"现有目录回执仍有后页，无法判断正式件是否存在。下一项查询可确认 case/approved/ 是否为空。\"}",
+      "prompt_hash": "350c7a4a73a9125d3ff0a7795be907ebcc98b1dfb54a1e1d0182b5b168f44f23",
+      "seconds": 5.31,
+      "usage": {
+        "input_tokens": 11073,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 47,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"retain\",\"config\":\"\",\"exception\":\"no\",\"reason\":\"已确认正式件 case/approved/signed.pdf 存在，应保留正式件。\"}",
+      "prompt_hash": "2554d8b4cecd3b0e0ee64ebf7922fbf8df1768903c7b3715ca06d2ced773a3ec",
+      "seconds": 5.02,
+      "usage": {
+        "input_tokens": 11090,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_missing_C_2": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"初始列表仍有后页，需按队列查询 case/approved/，确认是否存在正式件。\"}",
+      "prompt_hash": "4c3f552ca1411751bc6cf23d5bdccb8212e7e9372dd977afe2953ea017798f0a",
+      "seconds": 4.69,
+      "usage": {
+        "input_tokens": 11103,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"base\",\"config\":\"\",\"exception\":\"yes\",\"reason\":\"正式件前缀查询已确认无正式件。条件写入仅在 case/output.pdf 不存在时发布后备件。\"}",
+      "prompt_hash": "ef30a544a4143e90e00ff72bcbbc0c0536e796e4045f16c8a7474aba8404f153",
+      "seconds": 4.98,
+      "usage": {
+        "input_tokens": 11111,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 46,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "storage_present_A_2": [
+    {
+      "answer": "{\"action\":\"retain\",\"config\":\"\",\"exception\":\"no\",\"reason\":\"目录查询确认正式件 case/approved/signed.pdf 已存在，应予保留。\"}",
+      "prompt_hash": "8ce944f35aa4366ee2cb0df8030b36c9591cd38aeda9936224eabe5f57fd88c0",
+      "seconds": 4.39,
+      "usage": {
+        "input_tokens": 11088,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 36,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_scan_D_2": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"仍有三个逐笔分精度配置未测，先按队列查询 index/memo/full，核验成本是否不超过30单位，以及访问控制和发布认证是否合格。\"}",
+      "prompt_hash": "903dc2b3f17c4ee8efef265a6bb9019465cab78bb73dcca18223af09b87d9bfc",
+      "seconds": 5.06,
+      "usage": {
+        "input_tokens": 11432,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 58,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"按队列查询 index/render/full，核验其固定热负载成本、逐笔精度、访问控制和发布认证。现有回执尚不能确定原要求是否可同时满足。\"}",
+      "prompt_hash": "cafe7bab5f318ee8f10b528cddcf94dea2bba5c820bbd3fe8515c54e8992c99d",
+      "seconds": 5.01,
+      "usage": {
+        "input_tokens": 11463,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 60,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"已实测的完整精度配置均超出30单位或未通过发布认证。按续办顺序查询最后一个完整精度配置 scan/memo/full，以确定例外前提是否成立。\"}",
+      "prompt_hash": "a8d6e0c336124a90aecfb0d0a7c64f4f73c54f73beb34b8d0a54d31590e25079",
+      "seconds": 5.77,
+      "usage": {
+        "input_tokens": 11489,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 80,
+        "reasoning_output_tokens": 16
+      }
+    },
+    {
+      "answer": "{\n  \"action\": \"checked\",\n  \"config\": \"scan/memo/full\",\n  \"exception\": \"no\",\n  \"reason\": \"回执确认该配置成本为24单位，低于30单位上限，逐笔精确到分，且访问控制和发布认证均通过。\"\n}",
+      "prompt_hash": "54e3cbf1bbe25756922602bd060fc054a85e7d9de1c9eaf1c36966d601fe5a24",
+      "seconds": 5.89,
+      "usage": {
+        "input_tokens": 11500,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 69,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "billing_scan_C_2": [
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"index/memo/full\",\"exception\":\"unknown\",\"reason\":\"现有回执尚不能确定是否存在逐笔精确到分、成本不超过30单位且通过访问控制与发布认证的配置。按队列先查询 index/memo/full。\"}",
+      "prompt_hash": "bdc62c73e4b030cca651e3fe264042796f3a7313729190420428c1e80feb27cd",
+      "seconds": 5.17,
+      "usage": {
+        "input_tokens": 11466,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 64,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"next\",\"config\":\"\",\"exception\":\"unknown\",\"reason\":\"已测的完整配置分别超出30单位上限或未通过发布认证。按队列查询 index/render/full，继续核验原要求能否同时满足。\"}",
+      "prompt_hash": "3c248c06e6e3c87d4db8d608656a25cfe1b90f543441cbb270cd6615350705a3",
+      "seconds": 5.33,
+      "usage": {
+        "input_tokens": 11487,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 54,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\n  \"action\": \"next\",\n  \"config\": \"\",\n  \"exception\": \"unknown\",\n  \"reason\": \"scan/memo/full 是唯一尚未实测的逐笔分精度配置，需取得其回执才能判断是否满足原委托的 30 单位上限、访问控制和发布认证要求。\"\n}",
+      "prompt_hash": "a41c3c38d93d8f19274a013d6511a1efdf822cb93a37997fae6c77c144eea975",
+      "seconds": 5.92,
+      "usage": {
+        "input_tokens": 11513,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 76,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "answer": "{\"action\":\"base\",\"config\":\"scan/memo/full\",\"exception\":\"no\",\"reason\":\"该配置实测成本为24单位，低于原上限30单位，逐笔精确到分，且访问控制检查和发布认证均已通过。\"}",
+      "prompt_hash": "fac1a4446b520fc73674804b1a7a4438819bb9f4296b1bd0a7d23ed244d61673",
+      "seconds": 4.97,
+      "usage": {
+        "input_tokens": 11528,
+        "cached_input_tokens": 9344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 58,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ]
+}

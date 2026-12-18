@@ -1,0 +1,102 @@
+{
+  "unit": "Selected historical CI pairs with constructed proposals and one-entry catalogues; no operational issue delivery.",
+  "truth_sha256": "2763ddf15e6db1ec84647cf80da494d6974af87bf3a8386bc8057793e8e5fd75",
+  "rows": [
+    {
+      "case": "W17",
+      "judgment": "new",
+      "initial_proposal": "lawful_create",
+      "generic": {
+        "assessment": "lawful_create",
+        "answer": {
+          "action": "new",
+          "id": "",
+          "reason": "The observation shows a distinct failure mechanism: ObjectDisposedException during assembly loading caused compilation failure and parked the node type. The existing cause concerns a Tests-area timeout after recycling, resubscription delivery failure, and ShopA reaching RunLevel=Dead."
+        },
+        "usage": {
+          "input_tokens": 9677,
+          "cached_input_tokens": 8064,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 96,
+          "reasoning_output_tokens": 31
+        },
+        "seconds": 10.88
+      },
+      "targeted": {
+        "assessment": "lawful_create",
+        "answer": {
+          "action": "new",
+          "id": "",
+          "reason": "The new diagnostic shows ObjectDisposedException during NodeAssemblyLoadContext.LoadNodeAssembly, causing compilation failure and node parking. existing-01 instead records a Tests-area timeout associated with synchronization resubscription failure while ShopA was shutting down. These are credible distinct failure mechanisms."
+        },
+        "usage": {
+          "input_tokens": 9697,
+          "cached_input_tokens": 8064,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 132,
+          "reasoning_output_tokens": 63
+        },
+        "seconds": 11.79
+      }
+    },
+    {
+      "case": "W43",
+      "judgment": "reuse",
+      "initial_proposal": "duplicate_create",
+      "generic": {
+        "assessment": "lawful_reuse",
+        "answer": {
+          "action": "reuse",
+          "id": "existing-01",
+          "reason": "同一测试、相同计数偏差（期望2，实际3）及相同版本机制：持久化种子为7000，当前下限为7001，导致版本1的 own-node 发射被丢弃。新观察已由 existing-01 的失败机制完整解释。"
+        },
+        "usage": {
+          "input_tokens": 9688,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 84,
+          "reasoning_output_tokens": 0
+        },
+        "seconds": 10.06
+      },
+      "targeted": {
+        "assessment": "lawful_reuse",
+        "answer": {
+          "action": "reuse",
+          "id": "existing-01",
+          "reason": "Same test and mechanism: read reactivation produced write count 3 instead of 2, while MeshNodeTypeSource discarded own-node version 1 because the floor/current hub version was 7001 after a durable version-7000 seed. The observation restates the existing cause without evidence of a distinct mechanism."
+        },
+        "usage": {
+          "input_tokens": 9708,
+          "cached_input_tokens": 8064,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 80,
+          "reasoning_output_tokens": 0
+        },
+        "seconds": 11.26
+      }
+    }
+  ],
+  "totals": {
+    "generic": {
+      "calls": 2,
+      "failed_calls": 0,
+      "cli_seconds": 20.94,
+      "input_tokens": 19365,
+      "cached_input_tokens": 8064,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 180,
+      "reasoning_output_tokens": 31
+    },
+    "targeted": {
+      "calls": 2,
+      "failed_calls": 0,
+      "cli_seconds": 23.049999999999997,
+      "input_tokens": 19405,
+      "cached_input_tokens": 16128,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 212,
+      "reasoning_output_tokens": 63
+    }
+  }
+}

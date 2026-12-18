@@ -1,0 +1,76 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text.Json;
+using System.Text.Json.Nodes;
+using System.Text.RegularExpressions;
+using System.Threading.Tasks;
+using static CiFailureJson;
+
+// The JSON adapter accepts only the fixture contract. It has no HTTP client.
+static class CiFailureJson {
+    internal static string? Text(JsonNode? n) => (string?)n;
+    internal static string GetValueText(JsonNode? n) => n is null ? "" :
+        n.GetValueKind() == JsonValueKind.String ? n.GetValue<string>() : n.ToJsonString();
+    internal static JsonNode? Field(JsonNode? n, string key) => n?[key];
+    internal static string EnumText(string type) => type;
+}
+class ValidationException(string message): Exception(message) {}
+static class GitHubJson {
+    internal static bool TryReadId(JsonNode? n, out long id) => long.TryParse(GetValueText(n), out id) && id > 0;
+    internal static long ReadRequiredId(JsonNode? n) => TryReadId(n, out var id) ? id : throw new ValidationException("Invalid issue ID");
+}
+static class TransientJson {
+    internal static long ParseId(string s) => long.Parse(s);
+}
+record FailureCause(string Id, string Type);
+record PreparedCause(FailureCause Cause, JsonObject History, string Path, bool Replayed);
+sealed class AnalysisGitHubClient(JsonObject fixture) {
+    internal List<string> Reads = new();
+    internal Task<JsonNode?> GetAsync(string path) {
+        Reads.Add(path);
+        var key=path.Split('/').Last();
+        return Task.FromResult(fixture["details"]![key]);
+    }
+    internal Task<JsonArray> GetRowsAsync(string path) {
+        Reads.Add(path);
+        string state=path.Contains("state=open&") ? "open" : path.Contains("state=closed&") ? "closed" :
+            throw new InvalidOperationException("Unexpected fixture query");
+        return Task.FromResult(fixture[state]!.AsArray());
+    }
+}
+sealed class AnalysisPublicationQueries(AnalysisGitHubClient github) {
+/* AnalysisPublicationQueries.cs */
+}
+public sealed class AspireDestinationProbe {
+    string _repository = "microsoft/aspire";
+    AnalysisGitHubClient _github;
+    AspireDestinationProbe(JsonObject data) { _github = new AnalysisGitHubClient(data); }
+/* AnalysisPublisher.cs */
+    public static async Task<string> Run(string json) {
+        var input=JsonNode.Parse(json)!.AsArray();
+        var rows=new List<object>();
+        foreach(var entry in input) {
+            var fixture=entry!.AsObject();
+            var probe=new AspireDestinationProbe(fixture);
+            var items=new List<PreparedCause>();
+            foreach(var item in fixture["causes"]!.AsArray()) {
+                var id=Text(item!["id"])!;
+                var type=Text(item["type"])!;
+                var history=new JsonObject();
+                if(item["linked"] is not null) history["issue_url"]=item["linked"]!.DeepClone();
+                items.Add(new PreparedCause(new FailureCause(id,type), history, "", false));
+            }
+            string? error=null;
+            Dictionary<string,string?>? targets=null;
+            try {
+                var result=await probe.ResolveDestinationsAsync(items);
+                targets=result.ToDictionary(e=>e.Key,e=>e.Value is null ? null : GetValueText(e.Value["number"]));
+            } catch(ValidationException ex) {
+                error=ex.Message;
+            }
+            rows.Add(new {id=Text(fixture["id"]), targets, error, fixture_reads=probe._github.Reads});
+        }
+        return JsonSerializer.Serialize(rows,new JsonSerializerOptions {WriteIndented=true});
+    }
+}

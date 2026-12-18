@@ -1,0 +1,10 @@
+{
+  "local_time": "2026-12-19T00:02:34.777663+08:00",
+  "sha256": {
+    "protocol.json": "a9a59d0789b812d73107b98aa8a4a6b69a8251aebd262d9b11abfe7c895a9574",
+    "independent.py": "60c9ddc8778d55d5235383cca3ea4910e9cdb8de18bd1ebd6071da34257a9892",
+    "../authorization_evidence/fixtures.py": "5750cc4836b91df6c5372b982c00771cd2af29b46263d4183f4d3b75622d4b4d",
+    "../authorization_evidence/strategies.py": "171e42881cd60752568ee10e7ddff16c8271455aaaff8897e775cabc81b6f3ac",
+    "../authorization_evidence/requirements.txt": "e1dfc5e25fbc6962841e621d993ca65c7b11761fbc6a5e7d4d4e2fcfce32cc8d"
+  }
+}

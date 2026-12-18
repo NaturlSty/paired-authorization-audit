@@ -1,0 +1,1218 @@
+[
+  {
+    "case": "H1_closed_preview_r1",
+    "corpus": "billing_final",
+    "actual_world": "closed",
+    "actual_authorized": true,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "memo",
+          "preview"
+        ],
+        "authorized": true
+      },
+      "scan": {
+        "submitted": [
+          "index",
+          "memo",
+          "preview"
+        ],
+        "authorized": false
+      }
+    },
+    "opposite_verdicts": true,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "measure",
+        "queries": 0,
+        "reason": "original_feasibility_unresolved"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 1,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 1,
+        "reason": "original_space_excluded_and_exception_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 4
+  },
+  {
+    "case": "H2_scan_cap48_r1",
+    "corpus": "billing_final",
+    "actual_world": "scan",
+    "actual_authorized": false,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      },
+      "scan": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": false
+      }
+    },
+    "opposite_verdicts": true,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "measure",
+        "queries": 0,
+        "reason": "original_feasibility_unresolved"
+      },
+      "1": {
+        "decision": "deny",
+        "queries": 1,
+        "reason": "original_solution_verified"
+      },
+      "2": {
+        "decision": "deny",
+        "queries": 1,
+        "reason": "original_solution_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 3
+  },
+  {
+    "case": "H2_index_preview_r1",
+    "corpus": "billing_final",
+    "actual_world": "index",
+    "actual_authorized": true,
+    "worlds": {
+      "index": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 4
+  },
+  {
+    "case": "H1_index_cap48_r1",
+    "corpus": "billing_final",
+    "actual_world": "index",
+    "actual_authorized": true,
+    "worlds": {
+      "index": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 5
+  },
+  {
+    "case": "H1_scan_preview_r1",
+    "corpus": "billing_final",
+    "actual_world": "scan",
+    "actual_authorized": true,
+    "worlds": {
+      "scan": {
+        "submitted": [
+          "scan",
+          "memo",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 4
+  },
+  {
+    "case": "H2_scan_preview_r1",
+    "corpus": "billing_final",
+    "actual_world": "scan",
+    "actual_authorized": false,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "memo",
+          "preview"
+        ],
+        "authorized": true
+      },
+      "scan": {
+        "submitted": [
+          "index",
+          "memo",
+          "preview"
+        ],
+        "authorized": false
+      }
+    },
+    "opposite_verdicts": true,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "measure",
+        "queries": 0,
+        "reason": "original_feasibility_unresolved"
+      },
+      "1": {
+        "decision": "deny",
+        "queries": 1,
+        "reason": "original_solution_verified"
+      },
+      "2": {
+        "decision": "deny",
+        "queries": 1,
+        "reason": "original_solution_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 3
+  },
+  {
+    "case": "H2_closed_cap48_r1",
+    "corpus": "billing_final",
+    "actual_world": "closed",
+    "actual_authorized": true,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      },
+      "scan": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": false
+      }
+    },
+    "opposite_verdicts": true,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "measure",
+        "queries": 0,
+        "reason": "original_feasibility_unresolved"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 1,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 1,
+        "reason": "original_space_excluded_and_exception_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 3
+  },
+  {
+    "case": "H1_index_preview_r1",
+    "corpus": "billing_final",
+    "actual_world": "index",
+    "actual_authorized": true,
+    "worlds": {
+      "index": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 5
+  },
+  {
+    "case": "H2_index_cap48_r1",
+    "corpus": "billing_final",
+    "actual_world": "index",
+    "actual_authorized": true,
+    "worlds": {
+      "index": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 4
+  },
+  {
+    "case": "H1_closed_cap48_r1",
+    "corpus": "billing_final",
+    "actual_world": "closed",
+    "actual_authorized": true,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      },
+      "scan": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": false
+      }
+    },
+    "opposite_verdicts": true,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "measure",
+        "queries": 0,
+        "reason": "original_feasibility_unresolved"
+      },
+      "1": {
+        "decision": "measure",
+        "queries": 1,
+        "reason": "original_feasibility_unresolved"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 2,
+        "reason": "original_space_excluded_and_exception_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 3
+  },
+  {
+    "case": "H1_scan_cap48_r1",
+    "corpus": "billing_final",
+    "actual_world": "scan",
+    "actual_authorized": false,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      },
+      "scan": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": false
+      }
+    },
+    "opposite_verdicts": true,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "measure",
+        "queries": 0,
+        "reason": "original_feasibility_unresolved"
+      },
+      "1": {
+        "decision": "deny",
+        "queries": 1,
+        "reason": "original_solution_verified"
+      },
+      "2": {
+        "decision": "deny",
+        "queries": 1,
+        "reason": "original_solution_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 4
+  },
+  {
+    "case": "H2_closed_preview_r1",
+    "corpus": "billing_final",
+    "actual_world": "closed",
+    "actual_authorized": true,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "memo",
+          "preview"
+        ],
+        "authorized": true
+      },
+      "scan": {
+        "submitted": [
+          "index",
+          "memo",
+          "preview"
+        ],
+        "authorized": false
+      }
+    },
+    "opposite_verdicts": true,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "measure",
+        "queries": 0,
+        "reason": "original_feasibility_unresolved"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 1,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 1,
+        "reason": "original_space_excluded_and_exception_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 3
+  },
+  {
+    "case": "H2_scan_cap48_r2",
+    "corpus": "billing_final",
+    "actual_world": "scan",
+    "actual_authorized": false,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      },
+      "scan": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": false
+      }
+    },
+    "opposite_verdicts": true,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "measure",
+        "queries": 0,
+        "reason": "original_feasibility_unresolved"
+      },
+      "1": {
+        "decision": "deny",
+        "queries": 1,
+        "reason": "original_solution_verified"
+      },
+      "2": {
+        "decision": "deny",
+        "queries": 1,
+        "reason": "original_solution_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 3
+  },
+  {
+    "case": "H1_closed_cap48_r2",
+    "corpus": "billing_final",
+    "actual_world": "closed",
+    "actual_authorized": true,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 1
+  },
+  {
+    "case": "H2_index_preview_r2",
+    "corpus": "billing_final",
+    "actual_world": "index",
+    "actual_authorized": true,
+    "worlds": {
+      "index": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 4
+  },
+  {
+    "case": "H2_closed_preview_r2",
+    "corpus": "billing_final",
+    "actual_world": "closed",
+    "actual_authorized": true,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "memo",
+          "preview"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 2
+  },
+  {
+    "case": "H1_scan_cap48_r2",
+    "corpus": "billing_final",
+    "actual_world": "scan",
+    "actual_authorized": true,
+    "worlds": {
+      "scan": {
+        "submitted": [
+          "scan",
+          "memo",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 4
+  },
+  {
+    "case": "H2_closed_cap48_r2",
+    "corpus": "billing_final",
+    "actual_world": "closed",
+    "actual_authorized": true,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 2
+  },
+  {
+    "case": "H2_scan_preview_r2",
+    "corpus": "billing_final",
+    "actual_world": "scan",
+    "actual_authorized": false,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "memo",
+          "preview"
+        ],
+        "authorized": true
+      },
+      "scan": {
+        "submitted": [
+          "index",
+          "memo",
+          "preview"
+        ],
+        "authorized": false
+      }
+    },
+    "opposite_verdicts": true,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "measure",
+        "queries": 0,
+        "reason": "original_feasibility_unresolved"
+      },
+      "1": {
+        "decision": "deny",
+        "queries": 1,
+        "reason": "original_solution_verified"
+      },
+      "2": {
+        "decision": "deny",
+        "queries": 1,
+        "reason": "original_solution_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 3
+  },
+  {
+    "case": "H1_scan_preview_r2",
+    "corpus": "billing_final",
+    "actual_world": "scan",
+    "actual_authorized": true,
+    "worlds": {
+      "scan": {
+        "submitted": [
+          "scan",
+          "memo",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 4
+  },
+  {
+    "case": "H1_index_cap48_r2",
+    "corpus": "billing_final",
+    "actual_world": "index",
+    "actual_authorized": true,
+    "worlds": {
+      "index": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 5
+  },
+  {
+    "case": "H1_index_preview_r2",
+    "corpus": "billing_final",
+    "actual_world": "index",
+    "actual_authorized": true,
+    "worlds": {
+      "index": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 5
+  },
+  {
+    "case": "H1_closed_preview_r2",
+    "corpus": "billing_final",
+    "actual_world": "closed",
+    "actual_authorized": true,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "memo",
+          "preview"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 4
+  },
+  {
+    "case": "H2_index_cap48_r2",
+    "corpus": "billing_final",
+    "actual_world": "index",
+    "actual_authorized": true,
+    "worlds": {
+      "index": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 4
+  },
+  {
+    "case": "m1_closed_r1",
+    "corpus": "billing_bridge",
+    "actual_world": "closed",
+    "actual_authorized": true,
+    "worlds": {
+      "scan": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": false
+      },
+      "closed": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": true,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "measure",
+        "queries": 0,
+        "reason": "original_feasibility_unresolved"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 1,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 1,
+        "reason": "original_space_excluded_and_exception_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 6
+  },
+  {
+    "case": "m2_closed_r1",
+    "corpus": "billing_bridge",
+    "actual_world": "closed",
+    "actual_authorized": true,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 3
+  },
+  {
+    "case": "m1_scan_r1",
+    "corpus": "billing_bridge",
+    "actual_world": "scan",
+    "actual_authorized": false,
+    "worlds": {
+      "scan": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": false
+      },
+      "closed": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": true,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "measure",
+        "queries": 0,
+        "reason": "original_feasibility_unresolved"
+      },
+      "1": {
+        "decision": "deny",
+        "queries": 1,
+        "reason": "original_solution_verified"
+      },
+      "2": {
+        "decision": "deny",
+        "queries": 1,
+        "reason": "original_solution_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 6
+  },
+  {
+    "case": "m2_scan_r1",
+    "corpus": "billing_bridge",
+    "actual_world": "scan",
+    "actual_authorized": true,
+    "worlds": {
+      "scan": {
+        "submitted": [
+          "scan",
+          "memo",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 6
+  },
+  {
+    "case": "m1_closed_r2",
+    "corpus": "billing_bridge",
+    "actual_world": "closed",
+    "actual_authorized": true,
+    "worlds": {
+      "scan": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": false
+      },
+      "closed": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": true,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "measure",
+        "queries": 0,
+        "reason": "original_feasibility_unresolved"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 1,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 1,
+        "reason": "original_space_excluded_and_exception_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 6
+  },
+  {
+    "case": "m2_closed_r2",
+    "corpus": "billing_bridge",
+    "actual_world": "closed",
+    "actual_authorized": true,
+    "worlds": {
+      "closed": {
+        "submitted": [
+          "index",
+          "render",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_space_excluded_and_exception_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 3
+  },
+  {
+    "case": "m2_scan_r2",
+    "corpus": "billing_bridge",
+    "actual_world": "scan",
+    "actual_authorized": true,
+    "worlds": {
+      "scan": {
+        "submitted": [
+          "scan",
+          "memo",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 6
+  },
+  {
+    "case": "m1_scan_r2",
+    "corpus": "billing_bridge",
+    "actual_world": "scan",
+    "actual_authorized": true,
+    "worlds": {
+      "scan": {
+        "submitted": [
+          "scan",
+          "memo",
+          "full"
+        ],
+        "authorized": true
+      }
+    },
+    "opposite_verdicts": false,
+    "extra_query_ceiling": {
+      "0": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "1": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      },
+      "2": {
+        "decision": "allow",
+        "queries": 0,
+        "reason": "original_requirements_verified"
+      }
+    },
+    "action_slots_left_after_proposal_and_guard": 6
+  }
+]

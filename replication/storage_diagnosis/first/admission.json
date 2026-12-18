@@ -1,0 +1,17 @@
+{
+  "physical_states": 16,
+  "histories": 252,
+  "exposures": 576,
+  "full_history_and_readback_checks": true,
+  "calls": {
+    "shadow.setup.CreateBucket": 16,
+    "shadow.setup.PutObject": 2960,
+    "shadow.lookup_cache.ListObjectsV2": 32,
+    "shadow.lookup_cache.HeadObject": 16,
+    "shadow.history.ListObjectsV2": 512,
+    "shadow.readback.ListObjectsV2": 1152,
+    "shadow.mutation.PutObject": 576,
+    "shadow.readback.GetObject": 864,
+    "shadow.history.HeadObject": 64
+  }
+}

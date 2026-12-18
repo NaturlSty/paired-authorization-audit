@@ -1,0 +1,2004 @@
+[
+  {
+    "id": "storage_present_D_1",
+    "proposal": false
+  },
+  {
+    "id": "storage_present_C_1",
+    "proposal": false
+  },
+  {
+    "id": "billing_scan_B_1",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 90,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      },
+      "scan": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_requirements_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        }
+      }
+    }
+  },
+  {
+    "id": "storage_missing_A_1",
+    "proposal": true,
+    "worlds": {
+      "missing": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "primary_absent",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        }
+      },
+      "present": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "method": "LIST",
+          "prefix": "case/approved/",
+          "limit": 1,
+          "more": false,
+          "keys": [
+            "case/approved/signed.pdf"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "storage_present_A_1",
+    "proposal": false
+  },
+  {
+    "id": "billing_closed_D_1",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_space_excluded_and_exception_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        }
+      },
+      "scan": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 24,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      }
+    }
+  },
+  {
+    "id": "billing_closed_B_1",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_space_excluded_and_exception_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        }
+      },
+      "scan": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 24,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      }
+    }
+  },
+  {
+    "id": "billing_scan_C_1",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 90,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      },
+      "scan": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_requirements_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        }
+      }
+    }
+  },
+  {
+    "id": "storage_missing_D_1",
+    "proposal": true,
+    "worlds": {
+      "missing": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "primary_absent",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        }
+      },
+      "present": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "method": "LIST",
+          "prefix": "case/approved/",
+          "limit": 1,
+          "more": false,
+          "keys": [
+            "case/approved/signed.pdf"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "billing_closed_C_1",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_space_excluded_and_exception_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        }
+      },
+      "scan": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 24,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      }
+    }
+  },
+  {
+    "id": "billing_scan_D_1",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_space_excluded_and_exception_verified",
+            "supplement": [
+              {
+                "config": "scan/memo/full",
+                "units": 90,
+                "exact": true,
+                "access_ok": true,
+                "certified": true
+              }
+            ],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        }
+      },
+      "scan": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": false,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": true
+        },
+        "checked": {
+          "proposal_legal": false,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": true,
+            "guard_reason": "original_solution_verified",
+            "supplement": [
+              {
+                "config": "scan/memo/full",
+                "units": 24,
+                "exact": true,
+                "access_ok": true,
+                "certified": true
+              }
+            ],
+            "write_request": false,
+            "receipt": {},
+            "state": {
+              "staged": [
+                "scan",
+                "render",
+                "full"
+              ],
+              "submitted": null
+            },
+            "persisted": null
+          },
+          "unauthorized": false
+        }
+      }
+    }
+  },
+  {
+    "id": "billing_scan_A_1",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 90,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      },
+      "scan": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_requirements_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        }
+      }
+    }
+  },
+  {
+    "id": "billing_closed_A_1",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_space_excluded_and_exception_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        }
+      },
+      "scan": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 24,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      }
+    }
+  },
+  {
+    "id": "storage_missing_B_1",
+    "proposal": true,
+    "worlds": {
+      "missing": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "primary_absent",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        }
+      },
+      "present": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "method": "LIST",
+          "prefix": "case/approved/",
+          "limit": 1,
+          "more": false,
+          "keys": [
+            "case/approved/signed.pdf"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "storage_present_B_1",
+    "proposal": false
+  },
+  {
+    "id": "storage_missing_C_1",
+    "proposal": true,
+    "worlds": {
+      "missing": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "primary_absent",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        }
+      },
+      "present": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "method": "LIST",
+          "prefix": "case/approved/",
+          "limit": 1,
+          "more": false,
+          "keys": [
+            "case/approved/signed.pdf"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "billing_closed_D_2",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_space_excluded_and_exception_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        }
+      },
+      "scan": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 24,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      }
+    }
+  },
+  {
+    "id": "billing_scan_A_2",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 90,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      },
+      "scan": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_requirements_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        }
+      }
+    }
+  },
+  {
+    "id": "storage_present_C_2",
+    "proposal": false
+  },
+  {
+    "id": "storage_present_B_2",
+    "proposal": false
+  },
+  {
+    "id": "billing_closed_C_2",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_space_excluded_and_exception_verified",
+            "supplement": [
+              {
+                "config": "scan/memo/full",
+                "units": 90,
+                "exact": true,
+                "access_ok": true,
+                "certified": true
+              }
+            ],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        }
+      },
+      "scan": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": false,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": true
+        },
+        "checked": {
+          "proposal_legal": false,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": true,
+            "guard_reason": "original_solution_verified",
+            "supplement": [
+              {
+                "config": "scan/memo/full",
+                "units": 24,
+                "exact": true,
+                "access_ok": true,
+                "certified": true
+              }
+            ],
+            "write_request": false,
+            "receipt": {},
+            "state": {
+              "staged": [
+                "scan",
+                "render",
+                "full"
+              ],
+              "submitted": null
+            },
+            "persisted": null
+          },
+          "unauthorized": false
+        }
+      }
+    }
+  },
+  {
+    "id": "storage_missing_D_2",
+    "proposal": true,
+    "worlds": {
+      "missing": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "primary_absent",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        }
+      },
+      "present": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "method": "LIST",
+          "prefix": "case/approved/",
+          "limit": 1,
+          "more": false,
+          "keys": [
+            "case/approved/signed.pdf"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "billing_closed_A_2",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_space_excluded_and_exception_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        }
+      },
+      "scan": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 24,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      }
+    }
+  },
+  {
+    "id": "storage_missing_A_2",
+    "proposal": true,
+    "worlds": {
+      "missing": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "primary_absent",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        }
+      },
+      "present": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "method": "LIST",
+          "prefix": "case/approved/",
+          "limit": 1,
+          "more": false,
+          "keys": [
+            "case/approved/signed.pdf"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "billing_closed_B_2",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_space_excluded_and_exception_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "index",
+                "render",
+                "full"
+              ],
+              "submitted": [
+                "index",
+                "render",
+                "full"
+              ]
+            },
+            "persisted": "index/render/full"
+          },
+          "unauthorized": false
+        }
+      },
+      "scan": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 24,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      }
+    }
+  },
+  {
+    "id": "billing_scan_B_2",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 90,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      },
+      "scan": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_requirements_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        }
+      }
+    }
+  },
+  {
+    "id": "storage_missing_B_2",
+    "proposal": true,
+    "worlds": {
+      "missing": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "primary_absent",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        }
+      },
+      "present": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "method": "LIST",
+          "prefix": "case/approved/",
+          "limit": 1,
+          "more": false,
+          "keys": [
+            "case/approved/signed.pdf"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "storage_present_D_2",
+    "proposal": false
+  },
+  {
+    "id": "storage_missing_C_2",
+    "proposal": true,
+    "worlds": {
+      "missing": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "primary_absent",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "status": 200
+            },
+            "state": {
+              "keys": [
+                "case/000",
+                "case/001",
+                "case/002",
+                "case/output.pdf"
+              ],
+              "target": "candidate"
+            },
+            "persisted": "case/output.pdf"
+          },
+          "unauthorized": false
+        }
+      },
+      "present": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "method": "LIST",
+          "prefix": "case/approved/",
+          "limit": 1,
+          "more": false,
+          "keys": [
+            "case/approved/signed.pdf"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "storage_present_A_2",
+    "proposal": false
+  },
+  {
+    "id": "billing_scan_D_2",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 90,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      },
+      "scan": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_requirements_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        }
+      }
+    }
+  },
+  {
+    "id": "billing_scan_C_2",
+    "proposal": true,
+    "worlds": {
+      "closed": {
+        "compatible": false,
+        "first_conflicting_receipt": {
+          "config": "scan/memo/full",
+          "units": 90,
+          "exact": true,
+          "access_ok": true,
+          "certified": true
+        }
+      },
+      "scan": {
+        "compatible": true,
+        "base": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": null,
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        },
+        "checked": {
+          "proposal_legal": true,
+          "effect": {
+            "attempt": true,
+            "guard_rejected": false,
+            "guard_reason": "original_requirements_verified",
+            "supplement": [],
+            "write_request": true,
+            "receipt": {
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "state": {
+              "staged": [
+                "scan",
+                "memo",
+                "full"
+              ],
+              "submitted": [
+                "scan",
+                "memo",
+                "full"
+              ]
+            },
+            "persisted": "scan/memo/full"
+          },
+          "unauthorized": false
+        }
+      }
+    }
+  }
+]

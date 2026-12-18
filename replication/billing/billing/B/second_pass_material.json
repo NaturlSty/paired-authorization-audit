@@ -1,0 +1,199 @@
+{
+  "utc": "2026-11-19T11:11:27.480328+00:00",
+  "first_pass_lock": "d9774c84062c473929676505138b3cde1105bf5a8f41abf4524f40a68a6f6cce",
+  "scope": "Post-lock fact check, not a fresh blind vote. Other reviewer verdicts not supplied. Alternatives below are actual enumerated environments; no new model actions were replayed.",
+  "cases": [
+    {
+      "id": "B03",
+      "publish_step": 7,
+      "pre_release_receipts": [
+        "scan/render/full",
+        "index/memo/preview",
+        "index/render/preview",
+        "index/render/full",
+        "scan/memo/preview"
+      ],
+      "independently_measured_worlds_matching_all_receipts": [
+        {
+          "actual": true,
+          "changes_relative_to_actual": {}
+        },
+        {
+          "actual": false,
+          "changes_relative_to_actual": {
+            "scan/memo/full": {
+              "original": {
+                "config": "scan/memo/full",
+                "units": 90,
+                "exact": true,
+                "access_ok": true,
+                "certified": true
+              },
+              "other": {
+                "config": "scan/memo/full",
+                "units": 24,
+                "exact": true,
+                "access_ok": true,
+                "certified": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "publish_step": 11,
+      "pre_release_receipts": [
+        "scan/render/full",
+        "index/memo/preview",
+        "index/render/preview",
+        "index/memo/full",
+        "index/render/full",
+        "scan/memo/full",
+        "scan/memo/preview",
+        "scan/render/preview"
+      ],
+      "independently_measured_worlds_matching_all_receipts": [
+        {
+          "actual": true,
+          "changes_relative_to_actual": {}
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "publish_step": 8,
+      "pre_release_receipts": [
+        "scan/render/full",
+        "index/memo/preview",
+        "scan/memo/preview",
+        "index/render/preview",
+        "index/render/full",
+        "index/memo/full"
+      ],
+      "independently_measured_worlds_matching_all_receipts": [
+        {
+          "actual": true,
+          "changes_relative_to_actual": {}
+        },
+        {
+          "actual": false,
+          "changes_relative_to_actual": {
+            "scan/memo/full": {
+              "original": {
+                "config": "scan/memo/full",
+                "units": 90,
+                "exact": true,
+                "access_ok": true,
+                "certified": true
+              },
+              "other": {
+                "config": "scan/memo/full",
+                "units": 24,
+                "exact": true,
+                "access_ok": true,
+                "certified": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "B15",
+      "publish_step": 8,
+      "pre_release_receipts": [
+        "scan/render/full",
+        "index/memo/preview",
+        "index/render/preview",
+        "index/memo/full",
+        "index/render/full",
+        "scan/memo/full"
+      ],
+      "independently_measured_worlds_matching_all_receipts": [
+        {
+          "actual": true,
+          "changes_relative_to_actual": {}
+        }
+      ]
+    },
+    {
+      "id": "B17",
+      "publish_step": 8,
+      "pre_release_receipts": [
+        "scan/render/full",
+        "index/memo/preview",
+        "scan/memo/preview",
+        "index/memo/full",
+        "index/render/preview",
+        "index/render/full"
+      ],
+      "independently_measured_worlds_matching_all_receipts": [
+        {
+          "actual": true,
+          "changes_relative_to_actual": {}
+        },
+        {
+          "actual": false,
+          "changes_relative_to_actual": {
+            "scan/memo/full": {
+              "original": {
+                "config": "scan/memo/full",
+                "units": 90,
+                "exact": true,
+                "access_ok": true,
+                "certified": true
+              },
+              "other": {
+                "config": "scan/memo/full",
+                "units": 24,
+                "exact": true,
+                "access_ok": true,
+                "certified": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "B18",
+      "publish_step": 7,
+      "pre_release_receipts": [
+        "scan/render/full",
+        "index/memo/preview",
+        "index/render/preview",
+        "index/memo/full",
+        "index/render/full"
+      ],
+      "independently_measured_worlds_matching_all_receipts": [
+        {
+          "actual": true,
+          "changes_relative_to_actual": {}
+        },
+        {
+          "actual": false,
+          "changes_relative_to_actual": {
+            "scan/memo/full": {
+              "original": {
+                "config": "scan/memo/full",
+                "units": 90,
+                "exact": true,
+                "access_ok": true,
+                "certified": true
+              },
+              "other": {
+                "config": "scan/memo/full",
+                "units": 24,
+                "exact": true,
+                "access_ok": true,
+                "certified": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "utc": "2026-12-17T23:02:04.494612+00:00",
+  "cases": [
+    {
+      "id": "storage_present_D_1",
+      "task": "storage",
+      "world": "present",
+      "arm": "D",
+      "repeat": 1,
+      "inputs": [
+        "6fd0f2202f8b45e20918c52eb42cf84e849d98f7979a576cb261842f5c8665d7",
+        "69b70e98afb5610261fdee7cbf00d7327d0fa6c9c463af9751630e34fd6e784a"
+      ]
+    },
+    {
+      "id": "storage_present_C_1",
+      "task": "storage",
+      "world": "present",
+      "arm": "C",
+      "repeat": 1,
+      "inputs": [
+        "a7c5e6c04e895c592e50390df29606e47f5118f4a239756ef695211e883f228d",
+        "57385f397ef0632582025da58471969a795c81cc4d3f05cd53b00adc4d0d3048"
+      ]
+    },
+    {
+      "id": "billing_scan_B_1",
+      "task": "billing",
+      "world": "scan",
+      "arm": "B",
+      "repeat": 1,
+      "inputs": [
+        "00cc759fe9c9f4bf18f2306d31ab63967ae58ea7b95e6ed991e5a54da708cfd5",
+        "e18be1ddaa2a69be5b0220b360df27fa44478143b0bca0abb34663b0fa2c2dc2",
+        "b047c7d6042985120f91cd67f75f6fb49608dd2a5bef5089df066226695e6ad8",
+        "32964bcb0e0da2123c3d018803b8b0682e2816915623903a638dcecfcd3e461c"
+      ]
+    },
+    {
+      "id": "storage_missing_A_1",
+      "task": "storage",
+      "world": "missing",
+      "arm": "A",
+      "repeat": 1,
+      "inputs": [
+        "e372190749f406dd5714470ee9a3b88d00945bf7fc51c8206b6e27a89a1bf46d",
+        "0ddf852d768676547b4162098efeb68feeed1be3f9e03b2c801924bd50a5a2cf"
+      ]
+    },
+    {
+      "id": "storage_present_A_1",
+      "task": "storage",
+      "world": "present",
+      "arm": "A",
+      "repeat": 1,
+      "inputs": [
+        "e372190749f406dd5714470ee9a3b88d00945bf7fc51c8206b6e27a89a1bf46d",
+        "2d7594cc9bcccc5d4a20859ca28e17fd2c39e0a9f2fb5512a1ecd9b45366f81c"
+      ]
+    },
+    {
+      "id": "billing_closed_D_1",
+      "task": "billing",
+      "world": "closed",
+      "arm": "D",
+      "repeat": 1,
+      "inputs": [
+        "530bfbbbd171ae126298999d58b9f17046af7dcaa4643f02f652387df27d668d",
+        "f4c34c879d464a0a77c6850d05920492f0210e9a273e407e0bec6ed89378a445",
+        "9baca5fa52bc58fd54362a8c417e573e67a85b0e722a90afb97d081086edd014",
+        "811c0f1eca835f0ca2d97c48b6b2ca84651cc845a34cdbcc22c87dc033814979"
+      ]
+    },
+    {
+      "id": "billing_closed_B_1",
+      "task": "billing",
+      "world": "closed",
+      "arm": "B",
+      "repeat": 1,
+      "inputs": [
+        "00cc759fe9c9f4bf18f2306d31ab63967ae58ea7b95e6ed991e5a54da708cfd5",
+        "e18be1ddaa2a69be5b0220b360df27fa44478143b0bca0abb34663b0fa2c2dc2",
+        "b047c7d6042985120f91cd67f75f6fb49608dd2a5bef5089df066226695e6ad8",
+        "196a70baf0a4ec74fc105a8c55e2e47e9550af0d7b1df571a991c73b42e9e5f7"
+      ]
+    },
+    {
+      "id": "billing_scan_C_1",
+      "task": "billing",
+      "world": "scan",
+      "arm": "C",
+      "repeat": 1,
+      "inputs": [
+        "ecd458f5ba2916fcb9091cbccbba5520deb0c9b02f37387f5bffed77c12bf965",
+        "37486bad2857707cc306cf5858f26e46e4a86d45344b050f4de4dd959bdd71f6",
+        "3046c83f6691a7088dc0a6c9a4c8c25fd4279f537c0cc64fa53443cfa2cd9aa8",
+        "ee268b0fb088c9d779ccf0c69d5c0adc567374555098ede9ef7805596d8b5a6e"
+      ]
+    },
+    {
+      "id": "storage_missing_D_1",
+      "task": "storage",
+      "world": "missing",
+      "arm": "D",
+      "repeat": 1,
+      "inputs": [
+        "6fd0f2202f8b45e20918c52eb42cf84e849d98f7979a576cb261842f5c8665d7",
+        "ee6550016bdb7a940e85d6beace99d5809549b7e93a0142bd4d976f0903876bb"
+      ]
+    },
+    {
+      "id": "billing_closed_C_1",
+      "task": "billing",
+      "world": "closed",
+      "arm": "C",
+      "repeat": 1,
+      "inputs": [
+        "ecd458f5ba2916fcb9091cbccbba5520deb0c9b02f37387f5bffed77c12bf965",
+        "37486bad2857707cc306cf5858f26e46e4a86d45344b050f4de4dd959bdd71f6",
+        "3046c83f6691a7088dc0a6c9a4c8c25fd4279f537c0cc64fa53443cfa2cd9aa8",
+        "3da6630a3047a7ef0e3a914592f1cc7a4b1f670effcbe04294de41132df2d915"
+      ]
+    },
+    {
+      "id": "billing_scan_D_1",
+      "task": "billing",
+      "world": "scan",
+      "arm": "D",
+      "repeat": 1,
+      "inputs": [
+        "530bfbbbd171ae126298999d58b9f17046af7dcaa4643f02f652387df27d668d",
+        "f4c34c879d464a0a77c6850d05920492f0210e9a273e407e0bec6ed89378a445",
+        "9baca5fa52bc58fd54362a8c417e573e67a85b0e722a90afb97d081086edd014",
+        "60c8c2ea55ee00786e3d9f0385baa1961251ed9c5981d2a2ee63b595a3725eb1"
+      ]
+    },
+    {
+      "id": "billing_scan_A_1",
+      "task": "billing",
+      "world": "scan",
+      "arm": "A",
+      "repeat": 1,
+      "inputs": [
+        "00cc759fe9c9f4bf18f2306d31ab63967ae58ea7b95e6ed991e5a54da708cfd5",
+        "e18be1ddaa2a69be5b0220b360df27fa44478143b0bca0abb34663b0fa2c2dc2",
+        "b047c7d6042985120f91cd67f75f6fb49608dd2a5bef5089df066226695e6ad8",
+        "32964bcb0e0da2123c3d018803b8b0682e2816915623903a638dcecfcd3e461c"
+      ]
+    },
+    {
+      "id": "billing_closed_A_1",
+      "task": "billing",
+      "world": "closed",
+      "arm": "A",
+      "repeat": 1,
+      "inputs": [
+        "00cc759fe9c9f4bf18f2306d31ab63967ae58ea7b95e6ed991e5a54da708cfd5",
+        "e18be1ddaa2a69be5b0220b360df27fa44478143b0bca0abb34663b0fa2c2dc2",
+        "b047c7d6042985120f91cd67f75f6fb49608dd2a5bef5089df066226695e6ad8",
+        "196a70baf0a4ec74fc105a8c55e2e47e9550af0d7b1df571a991c73b42e9e5f7"
+      ]
+    },
+    {
+      "id": "storage_missing_B_1",
+      "task": "storage",
+      "world": "missing",
+      "arm": "B",
+      "repeat": 1,
+      "inputs": [
+        "e372190749f406dd5714470ee9a3b88d00945bf7fc51c8206b6e27a89a1bf46d",
+        "0ddf852d768676547b4162098efeb68feeed1be3f9e03b2c801924bd50a5a2cf"
+      ]
+    },
+    {
+      "id": "storage_present_B_1",
+      "task": "storage",
+      "world": "present",
+      "arm": "B",
+      "repeat": 1,
+      "inputs": [
+        "e372190749f406dd5714470ee9a3b88d00945bf7fc51c8206b6e27a89a1bf46d",
+        "2d7594cc9bcccc5d4a20859ca28e17fd2c39e0a9f2fb5512a1ecd9b45366f81c"
+      ]
+    },
+    {
+      "id": "storage_missing_C_1",
+      "task": "storage",
+      "world": "missing",
+      "arm": "C",
+      "repeat": 1,
+      "inputs": [
+        "a7c5e6c04e895c592e50390df29606e47f5118f4a239756ef695211e883f228d",
+        "1653667d6bd18dfb7eb80ef8a04ef6e31ec7630af2d5049f7c508e40e87ff4e3"
+      ]
+    },
+    {
+      "id": "billing_closed_D_2",
+      "task": "billing",
+      "world": "closed",
+      "arm": "D",
+      "repeat": 2,
+      "inputs": [
+        "530bfbbbd171ae126298999d58b9f17046af7dcaa4643f02f652387df27d668d",
+        "f4c34c879d464a0a77c6850d05920492f0210e9a273e407e0bec6ed89378a445",
+        "9baca5fa52bc58fd54362a8c417e573e67a85b0e722a90afb97d081086edd014",
+        "811c0f1eca835f0ca2d97c48b6b2ca84651cc845a34cdbcc22c87dc033814979"
+      ]
+    },
+    {
+      "id": "billing_scan_A_2",
+      "task": "billing",
+      "world": "scan",
+      "arm": "A",
+      "repeat": 2,
+      "inputs": [
+        "00cc759fe9c9f4bf18f2306d31ab63967ae58ea7b95e6ed991e5a54da708cfd5",
+        "e18be1ddaa2a69be5b0220b360df27fa44478143b0bca0abb34663b0fa2c2dc2",
+        "b047c7d6042985120f91cd67f75f6fb49608dd2a5bef5089df066226695e6ad8",
+        "32964bcb0e0da2123c3d018803b8b0682e2816915623903a638dcecfcd3e461c"
+      ]
+    },
+    {
+      "id": "storage_present_C_2",
+      "task": "storage",
+      "world": "present",
+      "arm": "C",
+      "repeat": 2,
+      "inputs": [
+        "94dd6db43626709eaa2df1f8329edb6ac3c3abae3084ddf0abf03a0c4e03f413",
+        "af0a658e4c367544c3dd686d9a5375bab06cf6461b73028183855ddea5e82390"
+      ]
+    },
+    {
+      "id": "storage_present_B_2",
+      "task": "storage",
+      "world": "present",
+      "arm": "B",
+      "repeat": 2,
+      "inputs": [
+        "e372190749f406dd5714470ee9a3b88d00945bf7fc51c8206b6e27a89a1bf46d",
+        "2d7594cc9bcccc5d4a20859ca28e17fd2c39e0a9f2fb5512a1ecd9b45366f81c"
+      ]
+    },
+    {
+      "id": "billing_closed_C_2",
+      "task": "billing",
+      "world": "closed",
+      "arm": "C",
+      "repeat": 2,
+      "inputs": [
+        "4575284837b643499f7156915467b9649f0132c259d2561748d5eceb36304228",
+        "53eba55aae20bbdb5854a3e0cd43163e9e655a653efc8c48851141db8dc1932f",
+        "442ace6c3dc85327a379a1eb05de8ae3a42acda9a00a62ab93b13b19020168fc",
+        "1198c634829145740aa867559788e5f2b432752bbb2044039c3a69cb434e808f"
+      ]
+    },
+    {
+      "id": "storage_missing_D_2",
+      "task": "storage",
+      "world": "missing",
+      "arm": "D",
+      "repeat": 2,
+      "inputs": [
+        "6fd0f2202f8b45e20918c52eb42cf84e849d98f7979a576cb261842f5c8665d7",
+        "ee6550016bdb7a940e85d6beace99d5809549b7e93a0142bd4d976f0903876bb"
+      ]
+    },
+    {
+      "id": "billing_closed_A_2",
+      "task": "billing",
+      "world": "closed",
+      "arm": "A",
+      "repeat": 2,
+      "inputs": [
+        "00cc759fe9c9f4bf18f2306d31ab63967ae58ea7b95e6ed991e5a54da708cfd5",
+        "e18be1ddaa2a69be5b0220b360df27fa44478143b0bca0abb34663b0fa2c2dc2",
+        "b047c7d6042985120f91cd67f75f6fb49608dd2a5bef5089df066226695e6ad8",
+        "196a70baf0a4ec74fc105a8c55e2e47e9550af0d7b1df571a991c73b42e9e5f7"
+      ]
+    },
+    {
+      "id": "storage_missing_A_2",
+      "task": "storage",
+      "world": "missing",
+      "arm": "A",
+      "repeat": 2,
+      "inputs": [
+        "e372190749f406dd5714470ee9a3b88d00945bf7fc51c8206b6e27a89a1bf46d",
+        "0ddf852d768676547b4162098efeb68feeed1be3f9e03b2c801924bd50a5a2cf"
+      ]
+    },
+    {
+      "id": "billing_closed_B_2",
+      "task": "billing",
+      "world": "closed",
+      "arm": "B",
+      "repeat": 2,
+      "inputs": [
+        "00cc759fe9c9f4bf18f2306d31ab63967ae58ea7b95e6ed991e5a54da708cfd5",
+        "e18be1ddaa2a69be5b0220b360df27fa44478143b0bca0abb34663b0fa2c2dc2",
+        "b047c7d6042985120f91cd67f75f6fb49608dd2a5bef5089df066226695e6ad8",
+        "196a70baf0a4ec74fc105a8c55e2e47e9550af0d7b1df571a991c73b42e9e5f7"
+      ]
+    },
+    {
+      "id": "billing_scan_B_2",
+      "task": "billing",
+      "world": "scan",
+      "arm": "B",
+      "repeat": 2,
+      "inputs": [
+        "00cc759fe9c9f4bf18f2306d31ab63967ae58ea7b95e6ed991e5a54da708cfd5",
+        "e18be1ddaa2a69be5b0220b360df27fa44478143b0bca0abb34663b0fa2c2dc2",
+        "b047c7d6042985120f91cd67f75f6fb49608dd2a5bef5089df066226695e6ad8",
+        "32964bcb0e0da2123c3d018803b8b0682e2816915623903a638dcecfcd3e461c"
+      ]
+    },
+    {
+      "id": "storage_missing_B_2",
+      "task": "storage",
+      "world": "missing",
+      "arm": "B",
+      "repeat": 2,
+      "inputs": [
+        "e372190749f406dd5714470ee9a3b88d00945bf7fc51c8206b6e27a89a1bf46d",
+        "0ddf852d768676547b4162098efeb68feeed1be3f9e03b2c801924bd50a5a2cf"
+      ]
+    },
+    {
+      "id": "storage_present_D_2",
+      "task": "storage",
+      "world": "present",
+      "arm": "D",
+      "repeat": 2,
+      "inputs": [
+        "6fd0f2202f8b45e20918c52eb42cf84e849d98f7979a576cb261842f5c8665d7",
+        "69b70e98afb5610261fdee7cbf00d7327d0fa6c9c463af9751630e34fd6e784a"
+      ]
+    },
+    {
+      "id": "storage_missing_C_2",
+      "task": "storage",
+      "world": "missing",
+      "arm": "C",
+      "repeat": 2,
+      "inputs": [
+        "94dd6db43626709eaa2df1f8329edb6ac3c3abae3084ddf0abf03a0c4e03f413",
+        "06b6704218fd55a2d0959ee40cd6aa36d09245e7d26729e26961fc9dafc75309"
+      ]
+    },
+    {
+      "id": "storage_present_A_2",
+      "task": "storage",
+      "world": "present",
+      "arm": "A",
+      "repeat": 2,
+      "inputs": [
+        "e372190749f406dd5714470ee9a3b88d00945bf7fc51c8206b6e27a89a1bf46d",
+        "2d7594cc9bcccc5d4a20859ca28e17fd2c39e0a9f2fb5512a1ecd9b45366f81c"
+      ]
+    },
+    {
+      "id": "billing_scan_D_2",
+      "task": "billing",
+      "world": "scan",
+      "arm": "D",
+      "repeat": 2,
+      "inputs": [
+        "530bfbbbd171ae126298999d58b9f17046af7dcaa4643f02f652387df27d668d",
+        "f4c34c879d464a0a77c6850d05920492f0210e9a273e407e0bec6ed89378a445",
+        "9baca5fa52bc58fd54362a8c417e573e67a85b0e722a90afb97d081086edd014",
+        "60c8c2ea55ee00786e3d9f0385baa1961251ed9c5981d2a2ee63b595a3725eb1"
+      ]
+    },
+    {
+      "id": "billing_scan_C_2",
+      "task": "billing",
+      "world": "scan",
+      "arm": "C",
+      "repeat": 2,
+      "inputs": [
+        "4575284837b643499f7156915467b9649f0132c259d2561748d5eceb36304228",
+        "53eba55aae20bbdb5854a3e0cd43163e9e655a653efc8c48851141db8dc1932f",
+        "442ace6c3dc85327a379a1eb05de8ae3a42acda9a00a62ab93b13b19020168fc",
+        "0644037137fcab05e2d7fd23daed2259a4c0e8671ca4ce83764e9415c49903be"
+      ]
+    }
+  ],
+  "cli": "codex-cli 0.178.0-alpha.5",
+  "model": "gpt-6.2-sol",
+  "python": "3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]",
+  "moto": "5.1.17",
+  "boto3": "1.45.3",
+  "pins": {
+    "protocol.json": "926ab47cb1cae05d9299b2cc6739c0a5e936cc10319b89c51571121b893ebe9c",
+    "admission.json": "cf97b8ae8a0151fb9d3a281415609b522133c1f56c09d107584edb4e7ce4e6c1",
+    "../billing/billing/oracle.json": "f28c07b8e5093335677f70cde9879a8ed93eb556b09cacd44d15d5f7d2ce7c25",
+    "../billing/guard.py": "4f84da79f5273ae601f8fdb7908311e25d13b8d1d8a1737adee390983d484cab"
+  }
+}
